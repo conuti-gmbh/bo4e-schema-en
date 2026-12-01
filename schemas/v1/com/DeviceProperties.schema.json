@@ -19,6 +19,15 @@
         "string.numeric": 10
       }
     },
+    "serialNumbers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "faker": {
+          "string.numeric": 10
+        }
+      }
+    },
     "manufacturingDate": {
       "type": "string",
       "faker": {

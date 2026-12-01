@@ -1,241 +1,241 @@
 {
   "boType": "BALANCING",
   "structureVersion": "1",
-  "marketLocationId": "29031076378",
+  "marketLocationId": "24694195179",
   "aggregationResponsibility": "VNB",
-  "timeSeriesType": "DIFFERENCE_TIME_SERIES",
+  "timeSeriesType": "SLS_TLS",
   "forecastBasis": "PROFILES",
-  "balancingStart": "1890-10-09T21:46:45.0Z",
-  "balancingEnd": "1963-04-11T08:40:16.0Z",
-  "balancingGroup": "qui",
+  "balancingStart": "1942-09-08T08:35:15.0Z",
+  "balancingEnd": "1910-01-31T05:09:30.0Z",
+  "balancingGroup": "enim anim consectetur non fugiat",
   "balancingGroups": [
     {
       "boType": "BALANCING_GROUP",
       "structureVersion": "1",
-      "designation": "ex",
-      "priority": 3,
-      "balancingGroupPurpose": "CONSUMING_MARKET_LOCATION"
+      "designation": "elit",
+      "priority": 7,
+      "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_CHP"
     }
   ],
-  "caseGroupAssignment": "GABI_RLMNEV",
+  "caseGroupAssignment": "GABI_RLMoT",
   "temperatureWork": {
-    "value": 4.5,
-    "unit": "W",
-    "startDate": "1939-03-10T16:16:01.0Z",
-    "endDate": "1939-01-19T06:20:41.0Z"
+    "value": 7,
+    "unit": "KWH",
+    "startDate": "1938-06-30T09:58:52.0Z",
+    "endDate": "1960-05-20T14:22:56.0Z"
   },
   "annualConsumptionForecast": {
     "value": 4.75,
-    "unit": "MW",
-    "startDate": "1908-05-30T23:37:37.0Z",
-    "endDate": "1903-06-26T11:13:27.0Z"
+    "unit": "VAR",
+    "startDate": "1964-01-26T01:17:46.0Z",
+    "endDate": "1895-05-13T05:01:21.0Z"
   },
   "customerValue": {
-    "value": 2.75,
-    "unit": "KW",
-    "startDate": "1892-03-27T03:32:59.0Z",
-    "endDate": "1946-10-08T10:58:42.0Z"
+    "value": 4.75,
+    "unit": "KWHK",
+    "startDate": "1948-01-31T02:30:03.0Z",
+    "endDate": "1968-10-12T19:52:18.0Z"
   },
   "consumptionAllocation": {
-    "value": 1.75,
-    "unit": "W",
-    "startDate": "1901-10-24T16:13:44.0Z",
-    "endDate": "1907-10-11T02:59:22.0Z"
+    "value": 7,
+    "unit": "HOUR",
+    "startDate": "1898-09-09T04:31:12.0Z",
+    "endDate": "1963-09-21T15:09:36.0Z"
   },
   "forecastBasisChoiceRight": "NOT_DUE_TO_ENWG",
-  "forecastBasisChoiceRightReason": "NOT_DUE_TO_ENWG",
+  "forecastBasisChoiceRightReason": "BY_SUPPLIER_NOT_GIVEN",
   "settlementModel": "MODEL_2_BALANCING_IN_BALANCING_AREA",
   "priorYearConsumption": {
-    "value": 3.75,
-    "unit": "KWHK",
-    "startDate": "1957-01-17T20:30:24.0Z",
-    "endDate": "1893-11-12T05:04:53.0Z"
+    "value": 1.5,
+    "unit": "MONTH",
+    "startDate": "1897-04-26T05:34:03.0Z",
+    "endDate": "1896-08-13T01:57:10.0Z"
   },
-  "dataQuality": "EXPECTED_DATA",
+  "dataQuality": "DIFFERENCE_SYSTEM_PRESENT_DATA",
   "validityPeriod": {
-    "timeUnit": "WEEK",
-    "duration": 6,
-    "startDate": "1902-09-06T07:06:26.0Z",
-    "endDate": "1959-03-20T04:04:08.0Z",
-    "unit": "DAY",
-    "readingPeriod": "855987",
-    "billingPeriod": "138094",
-    "periodText": "dolor",
-    "periodId": 6
+    "timeUnit": "YEAR",
+    "duration": 7,
+    "startDate": "1926-11-16T10:25:01.0Z",
+    "endDate": "1923-12-01T08:30:01.0Z",
+    "unit": "QUARTER_HOUR",
+    "readingPeriod": "861616",
+    "billingPeriod": "550000",
+    "periodText": "ut",
+    "periodId": 2
   },
   "dataStatusUENB": {
     "annualConsumptionForecast": {
-      "value": 5.25,
-      "unit": "PIECE",
-      "startDate": "1911-03-18T03:41:32.0Z",
-      "endDate": "1923-10-02T21:20:43.0Z"
+      "value": 2,
+      "unit": "KWH",
+      "startDate": "1917-06-07T13:47:07.0Z",
+      "endDate": "1910-04-23T12:51:11.0Z"
     },
     "actuallyBalancedEnergyQuantity": {
-      "value": 3,
-      "unit": "PERCENT",
-      "startDate": "1911-12-18T23:59:19.0Z",
-      "endDate": "1892-10-01T16:27:53.0Z"
+      "value": 2.5,
+      "unit": "W",
+      "startDate": "1905-09-15T02:26:17.0Z",
+      "endDate": "1919-05-20T16:28:27.0Z"
     },
     "toBeBalancedEnergyQuantity": {
-      "value": 5.5,
-      "unit": "MONTH",
-      "startDate": "1935-10-14T12:23:20.0Z",
-      "endDate": "1902-03-19T08:54:16.0Z"
+      "value": 5.75,
+      "unit": "KWH",
+      "startDate": "1947-12-01T14:27:37.0Z",
+      "endDate": "1931-06-03T07:03:12.0Z"
     },
-    "balancingGroup": "aute qui voluptate id fugiat",
-    "balancingArea": "et velit magna ipsum occaecat",
+    "balancingGroup": "cillum amet nisi Excepteur eu",
+    "balancingArea": "dolor voluptate veniam aliquip",
     "loadProfiles": [
       {
-        "designation": "ea dolore eu",
-        "procedure": "ANALYTICAL",
+        "designation": "aliqua veniam exercitation occaecat",
+        "procedure": "SYNTHETIC",
         "profileType": "TYPE_STANDARD_LOAD_PROFILE",
-        "profileFamily": "voluptate velit et amet deserunt",
+        "profileFamily": "laborum do in aliquip",
         "feedIn": true,
-        "publisher": "eiusmod",
+        "publisher": "aute anim esse",
         "dailyParameters": {
-          "climateZone": "aliquip",
-          "temperatureMeasuringPoint": "ad dolor",
-          "serviceProvider": "deserunt minim aliqua dolore dolore",
-          "publisher": "BDEW"
+          "climateZone": "aute in laboris labore incididunt",
+          "temperatureMeasuringPoint": "culpa in labore dolore Ut",
+          "serviceProvider": "Ut non ut",
+          "publisher": "NB"
         },
-        "referenceProfileDesignation": "occaecat",
-        "referenceProfile": "irure laborum",
-        "loadProfileType": "AGRICULTURE_WITHOUT_DAIRY_CATTLE",
-        "normalizationFactor": "NORMALIZATION_FACTOR_1_000_000_KWH_A",
+        "referenceProfileDesignation": "aliquip",
+        "referenceProfile": "id ut non enim sit",
+        "loadProfileType": "COMMERCIAL_WEEKEND_OPERATION",
+        "normalizationFactor": "NORMALIZATION_FACTOR_1_000_000_KW",
         "dailyAverageTemperature": {
-          "dailyAverageTemperatureCalculation": "EQUIVALENT_DAILY_AVERAGE_TEMPERATURE",
-          "shareA": -5241456.49002707,
-          "shareB": 55414686.97412574,
-          "shareC": -98675471.72237821,
-          "shareD": 69371202.55011022,
-          "limitingTemperature": "do magna ut dolore laborum"
+          "dailyAverageTemperatureCalculation": "AVERAGE_24H",
+          "shareA": 56202864.07501277,
+          "shareB": 28120617.51308748,
+          "shareC": 95569887.60395017,
+          "shareD": -7403464.692146406,
+          "limitingTemperature": 99130331.18396005
         },
-        "limitingConstant": "LIMITING_CONSTANT_1"
+        "limitingConstant": "LIMITING_CONSTANT_0"
       }
     ],
-    "aggregationResponsibility": "VNB"
+    "aggregationResponsibility": "UENB"
   },
   "dataStatusNB": {
     "annualConsumptionForecast": {
-      "value": 2,
-      "unit": "VAR",
-      "startDate": "1968-07-21T01:47:47.0Z",
-      "endDate": "1931-06-25T11:03:13.0Z"
+      "value": 3.75,
+      "unit": "KWH",
+      "startDate": "1932-03-12T15:28:18.0Z",
+      "endDate": "1932-03-25T01:02:18.0Z"
     },
     "actuallyBalancedEnergyQuantity": {
-      "value": 6.75,
-      "unit": "CUBIC_METER",
-      "startDate": "1940-01-24T23:01:09.0Z",
-      "endDate": "1909-05-19T16:47:50.0Z"
+      "value": 4.5,
+      "unit": "MONTH",
+      "startDate": "1956-10-10T10:14:42.0Z",
+      "endDate": "1898-09-04T07:36:39.0Z"
     },
     "toBeBalancedEnergyQuantity": {
-      "value": 10,
-      "unit": "W",
-      "startDate": "1966-12-17T02:24:06.0Z",
-      "endDate": "1896-04-12T10:42:47.0Z"
+      "value": 4.25,
+      "unit": "HOUR",
+      "startDate": "1950-12-21T05:34:03.0Z",
+      "endDate": "1932-11-16T03:23:08.0Z"
     },
-    "balancingGroup": "commodo ea do in",
-    "balancingArea": "dolor magna",
+    "balancingGroup": "voluptate fugiat pariatur magna culpa",
+    "balancingArea": "in non reprehenderit est",
     "loadProfiles": [
       {
-        "designation": "quis aute sunt exercitation qui",
-        "procedure": "SYNTHETIC",
-        "profileType": "TYPE_STANDARD_LOAD_PROFILE",
-        "profileFamily": "do",
-        "feedIn": true,
-        "publisher": "cupidatat sed non nulla dolor",
+        "designation": "est in sint",
+        "procedure": "ANALYTICAL",
+        "profileType": "TYPE_DAILY_PARAMETER_DEPENDENT_LOAD_PROFILE",
+        "profileFamily": "cillum minim aliqua",
+        "feedIn": false,
+        "publisher": "in fugiat aliquip",
         "dailyParameters": {
-          "climateZone": "occaecat in do consectetur",
-          "temperatureMeasuringPoint": "aute dolore officia deserunt",
-          "serviceProvider": "ullamco pariatur proident incididunt",
-          "publisher": "BDEW"
+          "climateZone": "sint enim non incididunt",
+          "temperatureMeasuringPoint": "consequat est aute",
+          "serviceProvider": "adipisicing",
+          "publisher": "NB"
         },
-        "referenceProfileDesignation": "mollit nulla Excepteur veniam",
-        "referenceProfile": "laboris officia minim culpa",
-        "loadProfileType": "AGRICULTURAL_BUSINESSES_WITH_DAIRY_FARMING_PART_TIME_LIVESTOCK_BREEDING",
-        "normalizationFactor": "NORMALIZATION_FACTOR_1_000_000_KWH_A",
+        "referenceProfileDesignation": "veniam",
+        "referenceProfile": "commodo non",
+        "loadProfileType": "BASE_LOAD",
+        "normalizationFactor": "NORMALIZATION_FACTOR_1_000_000_KW",
         "dailyAverageTemperature": {
           "dailyAverageTemperatureCalculation": "EQUIVALENT_DAILY_AVERAGE_TEMPERATURE_PROVIDED_BY_SUPPLIER",
-          "shareA": -67085904.824834764,
-          "shareB": 26156017.989841014,
-          "shareC": -25475219.9865755,
-          "shareD": -38172919.93271681,
-          "limitingTemperature": "occaecat tempor ex esse sit"
+          "shareA": -16591098.969345808,
+          "shareB": -50817273.65295108,
+          "shareC": 92824784.1917808,
+          "shareD": -12179095.269809186,
+          "limitingTemperature": 2534604.587432161
         },
         "limitingConstant": "LIMITING_CONSTANT_1"
       }
     ],
-    "aggregationResponsibility": "VNB"
+    "aggregationResponsibility": "UENB"
   },
   "dataOfInvolvedMarketRole": {
-    "balancingStart": "1937-02-25T08:29:58.0Z",
-    "balancingEnd": "1922-08-27T22:30:33.0Z"
+    "balancingStart": "1946-06-06T14:19:16.0Z",
+    "balancingEnd": "1902-11-04T12:46:10.0Z"
   },
   "balancedEnergyQuantity": {
-    "value": 3.25,
+    "value": 9.25,
     "unit": "VARH",
-    "startDate": "1948-12-10T07:52:29.0Z",
-    "endDate": "1948-11-07T14:43:54.0Z"
+    "startDate": "1935-11-23T10:16:13.0Z",
+    "endDate": "1915-10-19T20:14:50.0Z"
   },
   "loadProfiles": [
     {
-      "designation": "mollit eu id elit",
-      "procedure": "SYNTHETIC",
-      "profileType": "TYPE_LOAD_PROFILE",
-      "profileFamily": "veniam Ut Lorem",
+      "designation": "dolor velit nulla consequat",
+      "procedure": "ANALYTICAL",
+      "profileType": "TYPE_STANDARD_LOAD_PROFILE",
+      "profileFamily": "ullamco cillum adipisicing",
       "feedIn": false,
-      "publisher": "consequat officia velit",
+      "publisher": "sit esse",
       "dailyParameters": {
-        "climateZone": "culpa mollit elit",
-        "temperatureMeasuringPoint": "enim eu in officia",
-        "serviceProvider": "ullamco anim ea culpa",
-        "publisher": "BDEW"
+        "climateZone": "non",
+        "temperatureMeasuringPoint": "qui anim deserunt nostrud",
+        "serviceProvider": "minim ad",
+        "publisher": "TUM"
       },
-      "referenceProfileDesignation": "in esse in amet",
-      "referenceProfile": "aute voluptate elit amet",
-      "loadProfileType": "HEAT_STORAGE",
-      "normalizationFactor": "NORMALIZATION_FACTOR_300_KWH_K",
+      "referenceProfileDesignation": "dolore nostrud irure amet officia",
+      "referenceProfile": "dolor sunt est esse",
+      "loadProfileType": "HOUSEHOLD",
+      "normalizationFactor": "NORMALIZATION_FACTOR_1_000_000_KW",
       "dailyAverageTemperature": {
-        "dailyAverageTemperatureCalculation": "24H_AVERAGE",
-        "shareA": 96574677.69649014,
-        "shareB": 6335191.732415214,
-        "shareC": 43936605.35402146,
-        "shareD": -24400870.41958718,
-        "limitingTemperature": "sint"
+        "dailyAverageTemperatureCalculation": "AVERAGE_24H",
+        "shareA": -17080608.54920484,
+        "shareB": 58195222.84376788,
+        "shareC": 41623713.55104938,
+        "shareD": -86864556.38010621,
+        "limitingTemperature": 23969083.579539016
       },
       "limitingConstant": "LIMITING_CONSTANT_0"
     }
   ],
   "loadProfilesBalancingParty": [
     {
-      "designation": "consectetur ea proident",
-      "procedure": "ANALYTICAL",
+      "designation": "anim",
+      "procedure": "SYNTHETIC",
       "profileType": "TYPE_DAILY_PARAMETER_DEPENDENT_LOAD_PROFILE",
-      "profileFamily": "ea",
-      "feedIn": true,
-      "publisher": "ea consequat",
+      "profileFamily": "eu exercitation dolor",
+      "feedIn": false,
+      "publisher": "quis nostrud ex dolor non",
       "dailyParameters": {
-        "climateZone": "pariatur ex",
-        "temperatureMeasuringPoint": "deserunt nisi velit",
-        "serviceProvider": "veniam dolore aliqua aute ex",
-        "publisher": "BDEW"
+        "climateZone": "deserunt",
+        "temperatureMeasuringPoint": "fugiat Ut aute",
+        "serviceProvider": "commodo eiusmod eu",
+        "publisher": "TUM"
       },
-      "referenceProfileDesignation": "elit",
-      "referenceProfile": "tempor",
-      "loadProfileType": "HOUSEHOLD",
-      "normalizationFactor": "NORMALIZATION_FACTOR_300_KWH_K",
+      "referenceProfileDesignation": "exercitation Excepteur adipisicing dolore ut",
+      "referenceProfile": "Lorem velit est labore esse",
+      "loadProfileType": "AGRICULTURE_WITHOUT_DAIRY_CATTLE",
+      "normalizationFactor": "NORMALIZATION_FACTOR_1_000_000_KWH_A",
       "dailyAverageTemperature": {
         "dailyAverageTemperatureCalculation": "EQUIVALENT_DAILY_AVERAGE_TEMPERATURE",
-        "shareA": -72118854.77876127,
-        "shareB": 593315.7630490214,
-        "shareC": -98277625.32283972,
-        "shareD": -77662763.1504199,
-        "limitingTemperature": "sunt sit officia adipisicing est"
+        "shareA": -89990966.30546343,
+        "shareB": 11662946.884253904,
+        "shareC": -16587426.429548785,
+        "shareD": 58313827.081706464,
+        "limitingTemperature": -54503879.47617412
       },
-      "limitingConstant": "LIMITING_CONSTANT_1"
+      "limitingConstant": "LIMITING_CONSTANT_0"
     }
   ],
   "forecastBasisDetails": [
-    "E_MOBILITY_CHARGING_POINT_OF_A_BUSINESS"
+    "AGRICULTURAL_BUSINESSES_GENERAL"
   ]
 }

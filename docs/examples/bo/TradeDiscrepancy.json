@@ -1,22 +1,22 @@
 {
   "boType": "TRADE_DISCREPANCY",
   "structureVersion": "1",
-  "number": "641579",
-  "typeValue": "DELIVERY_NOTE_ENERGY_POWER_PRICE",
+  "number": "823817",
+  "typeValue": "DELIVERY_NOTE_BASE_ENERGY_PRICE",
   "justification": {
-    "correctness": "ORDCHG",
-    "referenceDar": "DAR010111",
-    "referenceNumber": "REF100001",
-    "confirmationDar": "DAR011101",
-    "acknowledgmentNotification": "magna labore dolor",
-    "reason": "CORRECT_PRICE_TO_VALID_PRICE_SHEET_IN_INVOICE",
-    "hint": "tempor reprehenderit",
+    "correctness": "ORDERS",
+    "referenceDar": "DAR111111",
+    "referenceNumber": "REF110010",
+    "confirmationDar": "DAR111100",
+    "acknowledgmentNotification": "ex",
+    "reason": "INVOICE_CORRECT_A11",
+    "hint": "ea pariatur magna qui voluptate",
     "references": [
-      "REF100001"
+      "REF100100"
     ]
   },
   "toPay": {
-    "value": 9.5,
-    "currency": "cillum incididunt"
+    "value": 6.5,
+    "currency": "Ut eiusmod Duis adipisicing dolore"
   }
 }

@@ -24,7 +24,8 @@
       "format": "float"
     },
     "limitingTemperature": {
-      "type": "string"
+      "type": "number",
+      "format": "float"
     }
   }
 }
