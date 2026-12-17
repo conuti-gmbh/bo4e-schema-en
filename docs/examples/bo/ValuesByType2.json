@@ -1,86 +1,86 @@
 {
   "boType": "VALUES_BY_TYPE2",
   "structureVersion": "1",
-  "configurationProduct": "velit consectetur culpa nisi",
-  "meteringProduct": "esse cupidatat minim",
+  "configurationProduct": "sint esse laboris",
+  "meteringProduct": "minim voluptate sint",
   "targetAddress": {
-    "targetAddress1": "cupidatat ea",
-    "targetAddress2": "qui eiusmod quis Excepteur",
-    "targetAddress3": "culpa id proident",
-    "targetAddress4": "cupidatat eu incididunt sunt",
-    "targetAddress5": "veniam"
+    "targetAddress1": "officia nisi magna",
+    "targetAddress2": "in ut adipisicing",
+    "targetAddress3": "id",
+    "targetAddress4": "deserunt",
+    "targetAddress5": "commodo"
   },
   "issuer": {
-    "issuer1": "est dolor anim",
-    "issuer2": "nostrud dolor nisi nulla",
-    "issuer3": "esse elit Duis",
-    "issuer4": "sint aute",
-    "issuer5": "eu esse aute"
+    "issuer1": "nisi",
+    "issuer2": "id veniam dolore esse",
+    "issuer3": "sit velit",
+    "issuer4": "consequat",
+    "issuer5": "magna anim qui"
   },
   "certificateUser": {
-    "certificateUser1": "amet quis",
-    "certificateUser2": "sed Lorem cillum dolore",
-    "certificateUser3": "velit",
-    "certificateUser4": "ullamco non consectetur pariatur est",
-    "certificateUser5": "qui in"
+    "certificateUser1": "sint minim cillum",
+    "certificateUser2": "in",
+    "certificateUser3": "elit Lorem",
+    "certificateUser4": "aute Lorem non Duis",
+    "certificateUser5": "Excepteur et"
   },
   "configurationChangeOption": "REQUIRED",
   "thresholds": [
     {
-      "upperThreshold": 14.5,
-      "lowerThreshold": 3,
-      "configurationProduct": "KONF_0010"
+      "upperThreshold": 13,
+      "lowerThreshold": 6.5,
+      "configurationProduct": "KONF_0101"
     }
   ],
   "meterRegisters": [
     {
-      "meterRegisterId": "102690316",
-      "designation": "aliquip aliqua",
+      "meterRegisterId": "357767569",
+      "designation": "aliquip ex est",
       "direction": "FEED_OUT",
-      "obisCode": "esse Duis ut",
-      "transformerFactor": 4.5,
-      "unit": "HOUR",
-      "offPeakCapable": "OFF_PEAK_CAPABLE",
+      "obisCode": "sunt proident Excepteur",
+      "transformerFactor": 1,
+      "unit": "METER_PER_SECOND",
+      "offPeakCapable": "NOT_OFF_PEAK_CAPABLE",
       "consumptionType": [
-        "SB"
+        "WK"
       ],
-      "interruptibility": "NUV",
+      "interruptibility": "UV",
       "heatUsage": "HEAT_PUMP_HEATING",
       "concessionFee": {
-        "rate": "TKS",
-        "costs": -92514257.18452193,
-        "category": "aliquip laboris sed ipsum non"
+        "rate": "TA",
+        "costs": -6757616.21186544,
+        "category": "Ut dolore tempor ut exercitation"
       },
-      "taxExempt": true,
-      "integerDigits": 9,
-      "decimalPlaces": 8,
+      "taxExempt": false,
+      "integerDigits": 5,
+      "decimalPlaces": 6,
       "billingRelevant": false,
-      "numberOfReadings": 2,
+      "numberOfReadings": 1,
       "meteringTimes": {
-        "register": "sint quis sunt",
-        "meteringTimeDefinition": "ea amet",
-        "offPeakCapable": "NOT_OFF_PEAK_CAPABLE"
+        "register": "tempor sunt ad magna",
+        "meteringTimeDefinition": "irure Excepteur non ut",
+        "offPeakCapable": "OFF_PEAK_CAPABLE"
       },
-      "configuration": "Ut irure",
-      "meteringProduct": "ad dolor",
+      "configuration": "laboris et proident",
+      "meteringProduct": "pariatur elit dolor do",
       "valueGranularity": "MONTHLY",
-      "necessitySecondMeasurement": "NOT_PRESENT",
+      "necessitySecondMeasurement": "PRESENT",
       "valueTransmissionPurpose": "PRESENT",
-      "typeElectricMobility": "WB",
-      "configurationProduct": "ipsum aliquip cillum occaecat tempor",
+      "typeElectricMobility": "LS",
+      "configurationProduct": "in minim sit",
       "noConfigurationProduct": true,
-      "loadCurveDefinition": "exercitation dolor Excepteur aliquip dolor",
+      "loadCurveDefinition": "laboris",
       "purposesOfUse": [
         {
-          "marketRole": "MDL",
+          "marketRole": "MSBA",
           "purpose": [
-            "REACTIVE_ENERGY_BILLING_OPERATIONS_MANAGEMENT"
+            "BALANCING_GROUP_BILLING"
           ]
         }
       ],
-      "usagePurposeNB": "pariatur eiusmod laborum est do",
-      "usagePurposeLF": "ullamco est ipsum anim",
-      "usagePurposeUENB": "aute nostrud",
+      "usagePurposeNB": "esse dolor",
+      "usagePurposeLF": "reprehenderit",
+      "usagePurposeUENB": "irure laboris aliqua quis",
       "noProduct": false
     }
   ]

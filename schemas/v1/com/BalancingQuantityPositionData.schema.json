@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema-en/main/schemas/v1/com/BalancingQuantityPositionData.schema.json",
+  "title": "BalancingQuantityPositionData",
+  "type": "object",
+  "properties": {
+    "positionNumber": {
+      "type": "integer"
+    },
+    "gasQuality": {
+      "$ref": "../enum/GasQuality.schema.json"
+    },
+    "optimizationShare": {
+      "$ref": "../com/OptimizationShare.schema.json"
+    },
+    "locationData": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "../com/BalancingQuantityLocationData.schema.json"
+      }
+    },
+    "identification": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "../com/Identification.schema.json"
+      }
+    }
+  }
+}

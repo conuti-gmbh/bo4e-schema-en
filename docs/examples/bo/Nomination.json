@@ -1,0 +1,50 @@
+{
+  "boType": "NOMINATION",
+  "structureVersion": "1",
+  "validityDuration": {
+    "timeUnit": "DAY",
+    "duration": 8,
+    "startDate": "1960-01-17T02:39:36.0Z",
+    "endDate": "1913-09-18T13:08:37.0Z",
+    "unit": "QUARTER",
+    "readingPeriod": "182197",
+    "billingPeriod": "800900",
+    "periodText": "sed",
+    "periodId": 1
+  },
+  "positionData": [
+    {
+      "positionNumber": 49451410,
+      "deliveryPositionCharacterization": [
+        "CONFIRMED"
+      ],
+      "capacityProduct": [
+        "TEMPERATURE_DEPENDENT_CAPACITY"
+      ],
+      "locationData": [
+        {
+          "locationId": "labore consectetur in aliquip deserunt",
+          "locationType": "CONTROLLABLE_RESOURCE",
+          "roleCodeType": "DVGW",
+          "startDate": "1935-05-03T10:34:35.0Z",
+          "endDate": "1908-01-18T14:20:49.0Z",
+          "quantityData": [
+            {
+              "energyDirection": "FEED_IN",
+              "value": 28607340.201146185,
+              "unit": "CUBIC_METER",
+              "capacityType": "FIRM_CAPACITY_WITHOUT_DAY_AHEAD"
+            }
+          ]
+        }
+      ],
+      "identification": [
+        {
+          "identificationType": "BALANCING_GROUP",
+          "code": "officia cillum exercitation proident",
+          "roleCodeType": "BDEW"
+        }
+      ]
+    }
+  ]
+}

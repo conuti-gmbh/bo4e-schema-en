@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema-en/main/schemas/v1/enum/IdentificationType.schema.json",
+  "title": "IdentificationType",
+  "type": "string",
+  "enum": [
+    "VIRTUAL_TRADING_POINT",
+    "BALANCING_GROUP_EXTERNAL",
+    "GRID_ACCOUNT_UPSTREAM",
+    "BALANCING_GROUP",
+    "ORIGIN_BALANCING_GROUP",
+    "TARGET_BALANCING_GROUP",
+    "BALANCING_GROUP_INTERNAL",
+    "GRID_ACCOUNT",
+    "GRID_OPERATOR",
+    "GRID_ACCOUNT_DOWNSTREAM"
+  ]
+}

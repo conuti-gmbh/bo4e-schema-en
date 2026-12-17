@@ -1,0 +1,16 @@
+components:
+  schemas:
+    IdentificationType:
+      title: IdentificationType
+      type: string
+      enum:
+        - VIRTUAL_TRADING_POINT
+        - BALANCING_GROUP_EXTERNAL
+        - GRID_ACCOUNT_UPSTREAM
+        - BALANCING_GROUP
+        - ORIGIN_BALANCING_GROUP
+        - TARGET_BALANCING_GROUP
+        - BALANCING_GROUP_INTERNAL
+        - GRID_ACCOUNT
+        - GRID_OPERATOR
+        - GRID_ACCOUNT_DOWNSTREAM

@@ -1,66 +1,66 @@
 {
   "boType": "OFFER",
   "structureVersion": "1",
-  "offerNumber": "499",
-  "requestReference": "REF010001",
-  "offerDate": "1893-12-29T08:53:03.0Z",
-  "sector": "LOCAL_HEATING",
-  "bindingPeriod": "1894-03-15T08:06:08.0Z",
+  "offerNumber": "933",
+  "requestReference": "REF110011",
+  "offerDate": "1910-06-02T05:24:43.0Z",
+  "sector": "GAS",
+  "bindingPeriod": "1896-02-01T16:24:27.0Z",
   "offerGiver": {
     "boType": "BUSINESS_PARTNER",
     "structureVersion": "1",
     "salutation": "Herr",
-    "name1": "Kölotzei",
-    "name2": "Arda",
-    "name3": "cupidatat ut Duis",
-    "name4": "ea consequat aliqua",
-    "vatId": "DE010000011",
-    "creditorId": "079115",
-    "emailAddress": "Alyssa52@hotmail.com",
-    "website": "https://sachverstandig-stuhl.info",
-    "commercialClassification": true,
-    "commercialRegisterNumber": "864536",
-    "courtOfRegistration": "Ost Cedric",
+    "name1": "Da",
+    "name2": "Felix",
+    "name3": "et laborum laboris",
+    "name4": "laborum",
+    "vatId": "DE010100111",
+    "creditorId": "364376",
+    "emailAddress": "Cassandra35@gmail.com",
+    "website": "https://ausschlaggebend-realitat.ch",
+    "commercialClassification": false,
+    "commercialRegisterNumber": "059984",
+    "courtOfRegistration": "Alt Elea",
     "partnerAddress": {
-      "postalCode": "01941",
-      "city": "Bad Alenastadt",
-      "street": "Ludwig-Knorr-Str.",
-      "houseNumber": "9",
-      "poBox": "occaecat Lorem eu",
-      "addressSupplement": "velit ut",
-      "coSupplement": "est proident do in id",
-      "countryCode": "NC",
-      "district": "Pingpankstadt",
+      "postalCode": "66883",
+      "city": "Neu Joey",
+      "street": "Am Benthal",
+      "houseNumber": "8",
+      "poBox": "aliquip amet",
+      "addressSupplement": "exercitation",
+      "coSupplement": "ea Excepteur",
+      "countryCode": "QA",
+      "district": "Görlitz",
       "additionalInformation": {
-        "supplement1": "sunt",
-        "supplement2": "nulla",
-        "supplement3": "ad ipsum cupidatat eiusmod",
-        "supplement4": "ex officia dolore",
-        "supplement5": "enim"
+        "supplement1": "laboris labore cupidatat ipsum",
+        "supplement2": "id in nostrud",
+        "supplement3": "esse enim",
+        "supplement4": "magna consequat nulla consectetur ex",
+        "supplement5": "dolor labore id"
       }
     },
-    "externalCustomerNumberSupplier": "104307",
+    "externalCustomerNumberSupplier": "575445",
     "externalReferences": [
       {
-        "externalReferenceName": "Kundennummer beim Altlieferanten",
-        "externalReferenceValue": "6240646363"
+        "externalReferenceName": "Kundennummer beim Lieferanten",
+        "externalReferenceValue": "6544177239"
       }
     ],
     "businessPartnerRole": [
-      "READING_CARD_RECIPIENT"
+      "CORRESPONDENCE_RECIPIENT"
     ],
     "contactChannel": [
-      "WRITTEN_LETTER"
+      "FAX"
     ],
     "contactPerson": {
       "boType": "CONTACT_PERSON",
       "structureVersion": "1",
-      "lastName": "Ehrig",
-      "eMailAddress": "Youssef63@gmail.com",
+      "lastName": "Urban",
+      "eMailAddress": "Roman_Mockenhaupt51@yahoo.com",
       "phoneNumbers": [
         {
-          "numberType": "DEPARTMENT_PHONE",
-          "phoneNumber": "+49-867-0017888"
+          "numberType": "MOBILE_NUMBER",
+          "phoneNumber": "+49-5028-85248397"
         }
       ]
     }
@@ -69,57 +69,57 @@
     "boType": "BUSINESS_PARTNER",
     "structureVersion": "1",
     "salutation": "Frau",
-    "name1": "Schönenberger",
-    "name2": "Carmen",
-    "name3": "officia ipsum id pariatur",
-    "name4": "laboris proident deserunt minim aliqua",
-    "vatId": "DE111011011",
-    "creditorId": "836551",
-    "emailAddress": "Rocco_Kutscherauer@hotmail.com",
-    "website": "https://intelligent-religion.org",
+    "name1": "Kampf",
+    "name2": "Hussein",
+    "name3": "in anim adipisicing",
+    "name4": "Excepteur dolore deserunt Duis aliquip",
+    "vatId": "DE101011001",
+    "creditorId": "388512",
+    "emailAddress": "Milan82@gmail.com",
+    "website": "https://traditionell-elektron.org",
     "commercialClassification": false,
-    "commercialRegisterNumber": "535252",
-    "courtOfRegistration": "Kiel",
+    "commercialRegisterNumber": "662746",
+    "courtOfRegistration": "Heidelberg",
     "partnerAddress": {
-      "postalCode": "33205",
-      "city": "Miraland",
-      "street": "Auf der Ohmer",
-      "houseNumber": "78a",
-      "poBox": "adipisicing",
-      "addressSupplement": "in ut nisi dolore ex",
-      "coSupplement": "Excepteur dolore consequat",
-      "countryCode": "MM",
-      "district": "Julienscheid",
+      "postalCode": "90162",
+      "city": "Pajonkdorf",
+      "street": "Leichlinger Str.",
+      "houseNumber": "9",
+      "poBox": "ad incididunt reprehenderit occaecat",
+      "addressSupplement": "exercitation dolor",
+      "coSupplement": "Duis reprehenderit id qui",
+      "countryCode": "IR",
+      "district": "Alt Alfredstadt",
       "additionalInformation": {
-        "supplement1": "nisi ut eu",
-        "supplement2": "Excepteur in laborum labore nostrud",
-        "supplement3": "veniam in in cupidatat est",
-        "supplement4": "Ut",
-        "supplement5": "aliquip"
+        "supplement1": "proident Lorem",
+        "supplement2": "magna",
+        "supplement3": "nisi Excepteur",
+        "supplement4": "tempor ex aliquip",
+        "supplement5": "eu consectetur aliquip veniam"
       }
     },
-    "externalCustomerNumberSupplier": "462259",
+    "externalCustomerNumberSupplier": "694610",
     "externalReferences": [
       {
-        "externalReferenceName": "Kundennummer beim Altlieferanten",
-        "externalReferenceValue": "5291192837"
+        "externalReferenceName": "Kundennummer beim Lieferanten",
+        "externalReferenceValue": "8112049183"
       }
     ],
     "businessPartnerRole": [
       "OWNER"
     ],
     "contactChannel": [
-      "SMS"
+      "EMAIL"
     ],
     "contactPerson": {
       "boType": "CONTACT_PERSON",
       "structureVersion": "1",
-      "lastName": "Decker",
-      "eMailAddress": "Christiano_Agostini92@yahoo.com",
+      "lastName": "Bahl",
+      "eMailAddress": "Chiara_Holinski@gmail.com",
       "phoneNumbers": [
         {
-          "numberType": "FAX_CENTRAL",
-          "phoneNumber": "+49-5518-43100987"
+          "numberType": "FAX_EXTENSION",
+          "phoneNumber": "+49-032-9462554"
         }
       ]
     }
@@ -127,156 +127,156 @@
   "signatoryOfferRecipient": {
     "boType": "CONTACT_PERSON",
     "structureVersion": "1",
-    "lastName": "Ritter",
-    "eMailAddress": "Maria.Schwandke@yahoo.com",
+    "lastName": "Mohrhard",
+    "eMailAddress": "Vera_Panzig@gmail.com",
     "phoneNumbers": [
       {
-        "numberType": "PHONE_EXTENSION",
-        "phoneNumber": "(0509) 106597272"
+        "numberType": "COLLECTIVE_FAX",
+        "phoneNumber": "(0159) 436689526"
       }
     ]
   },
   "signatoryOfferGiver": {
     "boType": "CONTACT_PERSON",
     "structureVersion": "1",
-    "lastName": "Thieke",
-    "eMailAddress": "Emirhan.Rother0@gmail.com",
+    "lastName": "Köseoglu",
+    "eMailAddress": "Tiago.Dethloff@yahoo.com",
     "phoneNumbers": [
       {
-        "numberType": "DEPARTMENT_PHONE",
-        "phoneNumber": "+49-971-4283094"
+        "numberType": "FAX_EXTENSION",
+        "phoneNumber": "(0535) 904814898"
       }
     ]
   },
   "setupTransmissionPeriod": {
-    "timeUnit": "HALF_YEAR",
-    "duration": 0,
-    "startDate": "1926-09-18T09:21:29.0Z",
-    "endDate": "1908-06-25T22:36:49.0Z",
-    "unit": "HALF_YEAR",
-    "readingPeriod": "613663",
-    "billingPeriod": "758979",
-    "periodText": "Lorem",
-    "periodId": 2
+    "timeUnit": "MONTH",
+    "duration": 7,
+    "startDate": "1894-11-07T11:11:55.0Z",
+    "endDate": "1967-10-27T06:34:15.0Z",
+    "unit": "HOUR",
+    "readingPeriod": "219801",
+    "billingPeriod": "814446",
+    "periodText": "sed proident do laboris",
+    "periodId": 8
   },
   "offerBindingPeriod": {
-    "timeUnit": "WEEK",
-    "duration": 9,
-    "startDate": "1900-09-26T17:52:22.0Z",
-    "endDate": "1947-10-24T01:39:22.0Z",
-    "unit": "WEEK",
-    "readingPeriod": "647078",
-    "billingPeriod": "762316",
-    "periodText": "pariatur consectetur ullamco",
+    "timeUnit": "MONTH",
+    "duration": 6,
+    "startDate": "1969-02-12T20:37:48.0Z",
+    "endDate": "1893-09-17T10:46:14.0Z",
+    "unit": "MINUTE",
+    "readingPeriod": "401048",
+    "billingPeriod": "498195",
+    "periodText": "commodo in sint aute dolor",
     "periodId": 2
   },
   "variants": [
     {
-      "offerStatus": "REJECTED",
-      "description": "commodo occaecat Excepteur elit nulla",
-      "creationDate": "1913-04-25T05:39:10.0Z",
-      "bindingPeriod": "1931-08-20T14:47:42.0Z",
+      "offerStatus": "COMMISSIONED",
+      "description": "ex sint",
+      "creationDate": "1966-03-17T15:46:36.0Z",
+      "bindingPeriod": "1926-07-12T17:39:47.0Z",
       "totalQuantity": {
-        "value": 1.25,
-        "unit": "METER_PER_SECOND",
-        "startDate": "1964-08-21T03:58:42.0Z",
-        "endDate": "1938-04-05T22:28:19.0Z"
+        "value": 6.5,
+        "unit": "WH",
+        "startDate": "1902-01-23T21:07:50.0Z",
+        "endDate": "1963-02-17T17:12:05.0Z"
       },
       "totalCosts": {
-        "value": 1.75,
-        "currency": "cupidatat cillum Ut"
+        "value": 7.5,
+        "currency": "est veniam"
       },
       "parts": [
         {
-          "requestSubReference": "ANSUBREF1010",
+          "requestSubReference": "ANSUBREF0010",
           "offerPartTotalQuantity": {
-            "value": 2,
-            "unit": "WATT_PER_SQUARE_METER",
-            "startDate": "1922-03-13T02:02:23.0Z",
-            "endDate": "1953-01-04T16:35:55.0Z"
+            "value": 2.25,
+            "unit": "YEAR",
+            "startDate": "1943-11-24T23:33:05.0Z",
+            "endDate": "1922-04-04T02:31:46.0Z"
           },
           "offerPartTotalCosts": {
-            "value": 1.25,
-            "currency": "nostrud"
+            "value": 3.25,
+            "currency": "ad qui sint"
           },
           "deliveryPeriod": {
-            "timeUnit": "HALF_YEAR",
-            "duration": 0,
-            "startDate": "1932-08-30T22:44:24.0Z",
-            "endDate": "1911-08-26T13:43:52.0Z",
-            "unit": "YEAR",
-            "readingPeriod": "755357",
-            "billingPeriod": "301645",
+            "timeUnit": "MONTH",
+            "duration": 5,
+            "startDate": "1927-04-20T17:06:01.0Z",
+            "endDate": "1952-12-29T01:44:12.0Z",
+            "unit": "MONTH",
+            "readingPeriod": "123181",
+            "billingPeriod": "639453",
             "periodText": "mollit",
-            "periodId": 3
+            "periodId": 1
           },
           "referenceCatalogNumber": {
-            "catalogNumber": "95341",
-            "lineNumber": "52589",
-            "versionNumber": "29632"
+            "catalogNumber": "10476",
+            "lineNumber": "49119",
+            "versionNumber": "71167"
           },
           "deliveryPointOfferPart": [
             {
               "boType": "MARKET_LOCATION",
               "structureVersion": "1",
-              "marketLocationId": "93452318279",
-              "sector": "culpa",
+              "marketLocationId": "49211702777",
+              "sector": "culpa ipsum velit",
               "energyDirection": "FEED_OUT",
-              "balancingMethod": "TLP_SEPARATE",
+              "balancingMethod": "TLP_SHARED",
               "consumptionType": [
-                "SW"
+                "W"
               ],
-              "interruptible": true,
-              "gridLevel": "ND",
+              "interruptible": false,
+              "gridLevel": "MSP",
               "transformation": "HSP",
-              "gridOperatorCodeNumber": "8050032811",
-              "areaType": "AREA_GRID",
-              "gridAreaNumber": "7066199345",
-              "balancingArea": "sit enim",
-              "defaultSupplierCodeNumber": "3672032855",
+              "gridOperatorCodeNumber": "2817744528",
+              "areaType": "MARKET_AREA",
+              "gridAreaNumber": "1104797531",
+              "balancingArea": "aute anim esse",
+              "defaultSupplierCodeNumber": "0380176099",
               "gasQuality": "H_GAS",
               "endCustomer": {
                 "boType": "BUSINESS_PARTNER",
                 "structureVersion": "1",
-                "salutation": "Prof. Dr.",
-                "name1": "Seidel",
-                "name2": "Jaron",
-                "name3": "in pariatur velit nulla",
-                "name4": "est",
-                "vatId": "DE101000100",
-                "creditorId": "244064",
-                "emailAddress": "Tore_Buchrucker61@hotmail.com",
-                "website": "https://resistent-schwangerschaft.com",
-                "commercialClassification": true,
-                "commercialRegisterNumber": "412620",
-                "courtOfRegistration": "Trauthdorf",
+                "salutation": "Dr.",
+                "name1": "Kohlmann",
+                "name2": "Ann",
+                "name3": "reprehenderit aute fugiat",
+                "name4": "cupidatat laborum Lorem ipsum ex",
+                "vatId": "DE101011011",
+                "creditorId": "127485",
+                "emailAddress": "Patrizia33@yahoo.com",
+                "website": "https://geubt-kind.ch/",
+                "commercialClassification": false,
+                "commercialRegisterNumber": "294592",
+                "courtOfRegistration": "Matulaland",
                 "partnerAddress": {
-                  "postalCode": "71645",
-                  "city": "Alt Josephdorf",
-                  "street": "Elisenstr.",
-                  "houseNumber": "5",
-                  "poBox": "ullamco reprehenderit Lorem ad",
-                  "addressSupplement": "proident",
-                  "coSupplement": "id esse nulla labore",
-                  "countryCode": "ER",
-                  "district": "Nord Hannostadt",
+                  "postalCode": "07827",
+                  "city": "Kahlmeyerland",
+                  "street": "Schulberg",
+                  "houseNumber": "88b",
+                  "poBox": "quis exercitation",
+                  "addressSupplement": "dolor deserunt enim ut",
+                  "coSupplement": "velit amet consequat nisi laborum",
+                  "countryCode": "AL",
+                  "district": "Joliedorf",
                   "additionalInformation": {
-                    "supplement1": "ea minim",
-                    "supplement2": "tempor labore consectetur",
-                    "supplement3": "consequat nostrud",
-                    "supplement4": "in",
-                    "supplement5": "ipsum"
+                    "supplement1": "fugiat",
+                    "supplement2": "id velit",
+                    "supplement3": "eu cillum in reprehenderit",
+                    "supplement4": "fugiat",
+                    "supplement5": "mollit"
                   }
                 },
-                "externalCustomerNumberSupplier": "074381",
+                "externalCustomerNumberSupplier": "076316",
                 "externalReferences": [
                   {
                     "externalReferenceName": "Kundennummer beim Altlieferanten",
-                    "externalReferenceValue": "3853633436"
+                    "externalReferenceValue": "5784645858"
                   }
                 ],
                 "businessPartnerRole": [
-                  "PROPERTY_MANAGER"
+                  "CUSTOMER"
                 ],
                 "contactChannel": [
                   "WRITTEN_LETTER"
@@ -284,101 +284,101 @@
                 "contactPerson": {
                   "boType": "CONTACT_PERSON",
                   "structureVersion": "1",
-                  "lastName": "Uhrig",
-                  "eMailAddress": "Emanuel_Surth@yahoo.com",
+                  "lastName": "Bos",
+                  "eMailAddress": "Mads.Blank@yahoo.com",
                   "phoneNumbers": [
                     {
-                      "numberType": "FAX_CENTRAL",
-                      "phoneNumber": "(0313) 953708182"
+                      "numberType": "PHONE_EXTENSION",
+                      "phoneNumber": "+49-5924-27302409"
                     }
                   ]
                 }
               },
               "locationAddress": {
-                "postalCode": "30143",
-                "city": "Nord Mieke",
-                "street": "Philipp-Ott-Str.",
-                "houseNumber": "8",
-                "poBox": "reprehenderit ut dolor in est",
-                "addressSupplement": "in ut anim officia",
-                "coSupplement": "magna nostrud dolor officia veniam",
-                "countryCode": "CC",
-                "district": "Nikestadt",
+                "postalCode": "17768",
+                "city": "Seanburg",
+                "street": "Im Kirchfeld",
+                "houseNumber": "2",
+                "poBox": "veniam",
+                "addressSupplement": "Duis tempor labore",
+                "coSupplement": "aliqua dolor veniam",
+                "countryCode": "IL",
+                "district": "Larsdorf",
                 "additionalInformation": {
-                  "supplement1": "occaecat culpa dolor aliqua mollit",
-                  "supplement2": "amet",
-                  "supplement3": "ut adipisicing cillum in",
-                  "supplement4": "adipisicing",
-                  "supplement5": "quis fugiat ea Excepteur"
+                  "supplement1": "in anim",
+                  "supplement2": "esse in ipsum sit",
+                  "supplement3": "et minim dolore deserunt Excepteur",
+                  "supplement4": "occaecat consectetur",
+                  "supplement5": "culpa"
                 }
               },
               "cadastralInformation": {
-                "cadastralDistrict": "anim in est",
-                "parcel": "sint",
-                "parcelNumber": "consequat ut Ut"
+                "cadastralDistrict": "Duis sunt Excepteur non laboris",
+                "parcel": "ea nisi voluptate",
+                "parcelNumber": "ipsum"
               },
-              "controlZone": "fugiat",
-              "marketArea": "Duis esse",
-              "timeSeriesType": "DELTA_TIME_SERIES_CARRYOVER",
-              "meteringTechnicalClassification": "KME_MME",
-              "lockStatus": "UNLOCKED",
-              "referenceMarketLocationId": "81554586531",
-              "supplyType": "EMERGENCY_SUPPLY",
+              "controlZone": "pariatur",
+              "marketArea": "ut minim veniam Lorem",
+              "timeSeriesType": "RENEWABLE_FEED_IN_SUM_SOLAR_FEED_IN_PROFILE",
+              "meteringTechnicalClassification": "NO_MEASUREMENT",
+              "lockStatus": "LOCKED",
+              "referenceMarketLocationId": "31729396259",
+              "supplyType": "DEFAULT_SUPPLY",
               "owner": {
                 "boType": "BUSINESS_PARTNER",
                 "structureVersion": "1",
-                "salutation": "Herr",
-                "name1": "Hadwich",
-                "name2": "Tyron",
-                "name3": "labore culpa in",
-                "name4": "Ut sint dolor aliquip",
-                "vatId": "DE011011100",
-                "creditorId": "873940",
-                "emailAddress": "Ashley.Bourrouag@gmail.com",
-                "website": "https://monatlich-freiheit.com",
+                "salutation": "Frau",
+                "name1": "Kampschulte",
+                "name2": "Alicia",
+                "name3": "ut dolore irure",
+                "name4": "proident cupidatat",
+                "vatId": "DE111011011",
+                "creditorId": "622068",
+                "emailAddress": "Janna_Grossheim35@hotmail.com",
+                "website": "https://funkelnd-mathematiker.de",
                 "commercialClassification": true,
-                "commercialRegisterNumber": "572892",
-                "courtOfRegistration": "Süd Lenjascheid",
+                "commercialRegisterNumber": "232707",
+                "courtOfRegistration": "Linadorf",
                 "partnerAddress": {
-                  "postalCode": "51983",
-                  "city": "Süd Bela",
-                  "street": "Am Silbersee",
-                  "houseNumber": "66a",
-                  "poBox": "fugiat",
-                  "addressSupplement": "ipsum Ut",
-                  "coSupplement": "enim laborum ullamco voluptate",
-                  "countryCode": "SM",
-                  "district": "Alt Alexis",
+                  "postalCode": "03537",
+                  "city": "West Sophiascheid",
+                  "street": "Eifgenstr.",
+                  "houseNumber": "55b",
+                  "poBox": "Duis quis in",
+                  "addressSupplement": "Lorem adipisicing",
+                  "coSupplement": "dolor",
+                  "countryCode": "YU",
+                  "district": "Arnestadt",
                   "additionalInformation": {
-                    "supplement1": "deserunt nostrud dolor consequat id",
-                    "supplement2": "qui",
-                    "supplement3": "irure dolor non",
-                    "supplement4": "ex",
-                    "supplement5": "commodo ad"
+                    "supplement1": "id sed",
+                    "supplement2": "amet in eiusmod",
+                    "supplement3": "in",
+                    "supplement4": "quis nostrud id nisi do",
+                    "supplement5": "exercitation laborum mollit"
                   }
                 },
-                "externalCustomerNumberSupplier": "128821",
+                "externalCustomerNumberSupplier": "492578",
                 "externalReferences": [
                   {
                     "externalReferenceName": "Kundennummer beim Altlieferanten",
-                    "externalReferenceValue": "9772248787"
+                    "externalReferenceValue": "9822663357"
                   }
                 ],
                 "businessPartnerRole": [
-                  "PROSPECT"
+                  "SERVICE_PROVIDER"
                 ],
                 "contactChannel": [
-                  "SMS"
+                  "EMAIL"
                 ],
                 "contactPerson": {
                   "boType": "CONTACT_PERSON",
                   "structureVersion": "1",
-                  "lastName": "Fietz",
-                  "eMailAddress": "Ayleen2@gmail.com",
+                  "lastName": "Peselman",
+                  "eMailAddress": "Leandro.Normann98@gmail.com",
                   "phoneNumbers": [
                     {
-                      "numberType": "DEPARTMENT_PHONE",
-                      "phoneNumber": "(0509) 040742284"
+                      "numberType": "COLLECTIVE_PHONE",
+                      "phoneNumber": "(04995) 4372701"
                     }
                   ]
                 }
@@ -386,306 +386,306 @@
               "propertyManager": {
                 "boType": "BUSINESS_PARTNER",
                 "structureVersion": "1",
-                "salutation": "Frau",
-                "name1": "Rücker",
-                "name2": "Maximilian",
-                "name3": "tempor aute ex",
-                "name4": "consectetur Duis",
-                "vatId": "DE011110101",
-                "creditorId": "150869",
-                "emailAddress": "Talia66@hotmail.com",
-                "website": "https://tiefgrundig-mineral.name/",
+                "salutation": "Herr",
+                "name1": "Jung",
+                "name2": "Nikolas",
+                "name3": "in eiusmod Lorem",
+                "name4": "veniam",
+                "vatId": "DE001100011",
+                "creditorId": "555010",
+                "emailAddress": "Matthis_Pajonk67@gmail.com",
+                "website": "https://frei-see.com/",
                 "commercialClassification": true,
-                "commercialRegisterNumber": "667391",
-                "courtOfRegistration": "Lucialand",
+                "commercialRegisterNumber": "915058",
+                "courtOfRegistration": "Düren",
                 "partnerAddress": {
-                  "postalCode": "26666",
-                  "city": "Neu Stella",
-                  "street": "Siemensstr.",
-                  "houseNumber": "12",
-                  "poBox": "elit aliquip Ut consequat",
-                  "addressSupplement": "tempor",
-                  "coSupplement": "Ut culpa veniam amet",
-                  "countryCode": "BA",
-                  "district": "Doblerdorf",
+                  "postalCode": "90174",
+                  "city": "Kowalickdorf",
+                  "street": "Bogenstr.",
+                  "houseNumber": "1",
+                  "poBox": "ut aliqua ea",
+                  "addressSupplement": "ex aliqua",
+                  "coSupplement": "irure voluptate",
+                  "countryCode": "TZ",
+                  "district": "Nord Edgarstadt",
                   "additionalInformation": {
-                    "supplement1": "Ut deserunt anim aliquip",
-                    "supplement2": "consectetur cupidatat",
-                    "supplement3": "sunt cillum Ut ut amet",
-                    "supplement4": "mollit",
-                    "supplement5": "cupidatat"
+                    "supplement1": "mollit proident minim est nostrud",
+                    "supplement2": "deserunt aute",
+                    "supplement3": "in proident laboris veniam",
+                    "supplement4": "reprehenderit cillum",
+                    "supplement5": "ut consectetur"
                   }
                 },
-                "externalCustomerNumberSupplier": "583166",
+                "externalCustomerNumberSupplier": "001664",
                 "externalReferences": [
                   {
-                    "externalReferenceName": "Kundennummer beim Lieferanten",
-                    "externalReferenceValue": "9735692246"
+                    "externalReferenceName": "Kundennummer beim Altlieferanten",
+                    "externalReferenceValue": "6485838328"
                   }
                 ],
                 "businessPartnerRole": [
-                  "CORRESPONDENCE_RECIPIENT"
+                  "MARKET_PARTNER"
                 ],
                 "contactChannel": [
-                  "SMS"
+                  "FAX"
                 ],
                 "contactPerson": {
                   "boType": "CONTACT_PERSON",
                   "structureVersion": "1",
-                  "lastName": "Motchebon",
-                  "eMailAddress": "Armin_Walz@hotmail.com",
+                  "lastName": "Lutz",
+                  "eMailAddress": "Phoebe_Kochan63@yahoo.com",
                   "phoneNumbers": [
                     {
-                      "numberType": "FAX_CENTRAL",
-                      "phoneNumber": "+49-341-7861809"
+                      "numberType": "DEPARTMENT_PHONE",
+                      "phoneNumber": "+49-8284-22320835"
                     }
                   ]
                 }
               },
-              "compensationRecipient": "CUSTOMER",
-              "statusGeneratingMalo": "FEED_IN_REMUNERATION_PARAGRAPH_38_FALLBACK_REMUNERATION",
-              "remoteControllability": "TECHNICALLY_NOT_REMOTE_CONTROLLABLE",
-              "promotionCountry": "aute laborum",
-              "redispatch": false,
+              "compensationRecipient": "SUPPLIER",
+              "statusGeneratingMalo": "MARKETING_WITHOUT_STATUTORY_REMUNERATION",
+              "remoteControllability": "REMOTELY_CONTROLLABLE_BY_SUPPLIER",
+              "promotionCountry": "dolor tempor elit",
+              "redispatch": true,
               "futureReportingPoint": true,
               "locationAssignment": "UNCHANGED",
-              "configurationProduct": "ut officia irure minim",
-              "loadCurveDefinition": "in Lorem",
-              "productDataRelevantRole": "PROSPECT",
+              "configurationProduct": "eiusmod velit ea nulla aliqua",
+              "loadCurveDefinition": "officia anim",
+              "productDataRelevantRole": "RB",
               "involvedMarketPartner": {
                 "boType": "MARKET_PARTICIPANT",
                 "structureVersion": "1",
-                "businessPartnerRole": "SERVICE_PROVIDER",
-                "salutation": "Dr.",
+                "businessPartnerRole": "PROSPECT",
+                "salutation": "Herr",
                 "name1": "Ryzih",
-                "name2": "Yunus",
-                "name3": "pariatur elit",
-                "name4": "adipisicing",
+                "name2": "Santino",
+                "name3": "dolore do tempor",
+                "name4": "dolore",
                 "partnerAddress": {
-                  "postalCode": "74200",
-                  "city": "Jesseburg",
-                  "street": "Felderstr.",
-                  "houseNumber": "37",
-                  "poBox": "voluptate magna qui",
-                  "addressSupplement": "velit dolore et",
-                  "coSupplement": "adipisicing labore",
-                  "countryCode": "HM",
-                  "district": "West Luca",
+                  "postalCode": "82646",
+                  "city": "Bad Arda",
+                  "street": "Annette-Kolb-Str.",
+                  "houseNumber": "4",
+                  "poBox": "nulla in",
+                  "addressSupplement": "ad dolore quis mollit",
+                  "coSupplement": "Excepteur incididunt ut ut anim",
+                  "countryCode": "SC",
+                  "district": "Rheine",
                   "additionalInformation": {
-                    "supplement1": "laborum minim Excepteur ex pariatur",
-                    "supplement2": "labore",
-                    "supplement3": "labore",
-                    "supplement4": "in",
-                    "supplement5": "mollit do consectetur id"
+                    "supplement1": "in aliqua amet ea",
+                    "supplement2": "eu",
+                    "supplement3": "id",
+                    "supplement4": "Lorem exercitation Excepteur ut ut",
+                    "supplement5": "nostrud"
                   }
                 },
                 "commercialClassification": false,
-                "externalCustomerNumberSupplier": "tempor ea fugiat elit eiusmod",
-                "marketRole": "CUSTOMER_SELF_NN",
-                "roleCodeNumber": "896943981",
+                "externalCustomerNumberSupplier": "deserunt",
+                "marketRole": "MSB",
+                "roleCodeNumber": "646707523",
                 "roleCodeType": "BDEW",
-                "vatId": "DE000010110",
-                "taxNumber": "202756365",
+                "vatId": "DE010000100",
+                "taxNumber": "968866355",
                 "contactPerson": {
                   "boType": "CONTACT_PERSON",
                   "structureVersion": "1",
-                  "lastName": "Wolff",
-                  "eMailAddress": "Ina_Gierisch92@gmail.com",
+                  "lastName": "Schima",
+                  "eMailAddress": "Samira8@hotmail.com",
                   "phoneNumbers": [
                     {
-                      "numberType": "PHONE_EXTENSION",
-                      "phoneNumber": "+49-8888-44355428"
+                      "numberType": "FAX_CENTRAL",
+                      "phoneNumber": "+49-382-6926261"
                     }
                   ]
                 },
-                "makoAddress": "irure elit",
-                "certificateDownloadLink": "https://mageschneidert-bein.de/",
-                "courtOfRegistration": "Ost Lukstadt",
-                "commercialRegisterNumber": "958390",
-                "website": "https://betriebsam-herz.de",
-                "faxNumber": "+49-4498-22111444",
-                "communicationRole": "FEED_IN_PROCESSES",
+                "makoAddress": "et ullamco labore",
+                "certificateDownloadLink": "https://qualifiziert-pop.org",
+                "courtOfRegistration": "Millastadt",
+                "commercialRegisterNumber": "094002",
+                "website": "https://selbstandig-lepra.ch",
+                "faxNumber": "+49-449-2364376",
+                "communicationRole": "CHANGE_PROCESSES",
                 "subContracted": false,
                 "communicationParameters": {
                   "targetAddress": {
-                    "targetAddress1": "magna elit enim eu est",
-                    "targetAddress2": "in Excepteur",
-                    "targetAddress3": "exercitation nisi consequat",
-                    "targetAddress4": "elit ad",
-                    "targetAddress5": "nostrud Lorem incididunt"
+                    "targetAddress1": "labore magna proident in",
+                    "targetAddress2": "magna est anim incididunt laborum",
+                    "targetAddress3": "proident consequat",
+                    "targetAddress4": "qui id ea",
+                    "targetAddress5": "irure nulla non proident sed"
                   },
                   "certificateIssuer": {
-                    "certificateIssuer1": "pariatur nisi",
-                    "certificateIssuer2": "Duis aliquip culpa aute cillum",
-                    "certificateIssuer3": "in",
-                    "certificateIssuer4": "esse",
-                    "certificateIssuer5": "consectetur exercitation elit deserunt reprehenderit"
+                    "certificateIssuer1": "ea in",
+                    "certificateIssuer2": "aliquip in ut",
+                    "certificateIssuer3": "ullamco",
+                    "certificateIssuer4": "in deserunt aute proident",
+                    "certificateIssuer5": "Duis anim dolor"
                   },
                   "certificateUser": {
-                    "certificateUser1": "aliquip et irure quis",
-                    "certificateUser2": "Lorem velit ad mollit veniam",
-                    "certificateUser3": "labore in ut nisi",
-                    "certificateUser4": "dolor",
-                    "certificateUser5": "cillum nostrud pariatur ullamco tempor"
+                    "certificateUser1": "ut velit",
+                    "certificateUser2": "esse in consectetur Lorem deserunt",
+                    "certificateUser3": "deserunt in officia",
+                    "certificateUser4": "dolor exercitation",
+                    "certificateUser5": "non elit"
                   }
                 },
                 "meteringPointOperatorAttribute": "FALLBACK_METERING_POINT_OPERATOR",
                 "bankAccount": [
                   {
-                    "purposeOfUse": "BV_PAYMENT_MSB_BILLING",
-                    "iban": "BR0270502580430087095005558Y8",
-                    "accountHolder": "Darian Weigel",
-                    "bic": "IQDFCCV0",
-                    "creditInstitution": "Rohländer GmbH"
+                    "purposeOfUse": "BV_OTHER",
+                    "iban": "QA46QFFN39392718268C509496784",
+                    "accountHolder": "Monique Schottmann",
+                    "bic": "DZYBGDGYXXX",
+                    "creditInstitution": "Streese OHG"
                   }
                 ],
                 "reachability": [
                   {
-                    "availability": "FRIDAY",
-                    "time": "consectetur culpa ea sit labore"
+                    "availability": "MONDAY",
+                    "time": "Ut"
                   }
                 ],
-                "ipAddress": "9bac:4f59:ee3c:e1ab:2446:d20c:c3ce:7a33",
+                "ipAddress": "70.59.19.69",
                 "ipRange": {
-                  "lowerLimit": "ace2:b54f:fcaf:749b:1dea:de0f:a5f3:26f0",
-                  "upperLimit": "52.235.241.38"
+                  "lowerLimit": "49.231.184.161",
+                  "upperLimit": "183.91.94.143"
                 },
-                "assignmentFrom": "1916-02-03T18:48:46.0Z",
-                "assignmentTo": "1940-04-16T06:55:57.0Z",
-                "balancingGroup": "pariatur",
-                "balancingGroupPurpose": "OTHER_GENERATING_MARKET_LOCATION",
+                "assignmentFrom": "1934-04-25T10:44:15.0Z",
+                "assignmentTo": "1891-05-08T01:28:20.0Z",
+                "balancingGroup": "in in",
+                "balancingGroupPurpose": "CONSUMING_MARKET_LOCATION",
                 "balancingGroups": [
                   {
                     "boType": "BALANCING_GROUP",
                     "structureVersion": "1",
-                    "designation": "dolore exercitation proident ut",
-                    "priority": 3,
-                    "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_CHP"
+                    "designation": "fugiat nostrud adipisicing",
+                    "priority": 2,
+                    "balancingGroupPurpose": "OTHER_GENERATING_MARKET_LOCATION"
                   }
                 ]
               },
-              "gridFeeModule": "PERCENTAGE_REDUCTION_ENERGY_PRICE_MODULE_2",
-              "dataQuality": "DIFFERENCE_DATA",
+              "gridFeeModule": "FLAT_RATE_GRID_FEE_REDUCTION_MODULE_1",
+              "dataQuality": "DIFFERENCE_SYSTEM_PRESENT_DATA",
               "validityPeriod": {
-                "timeUnit": "HOUR",
-                "duration": 1,
-                "startDate": "1909-06-13T05:04:23.0Z",
-                "endDate": "1925-10-22T07:05:45.0Z",
-                "unit": "MINUTE",
-                "readingPeriod": "384944",
-                "billingPeriod": "363430",
-                "periodText": "ea eiusmod consequat esse",
-                "periodId": 8
+                "timeUnit": "QUARTER",
+                "duration": 7,
+                "startDate": "1921-03-26T03:34:38.0Z",
+                "endDate": "1890-05-31T17:52:47.0Z",
+                "unit": "MONTH",
+                "readingPeriod": "439120",
+                "billingPeriod": "079023",
+                "periodText": "in eu dolore sit",
+                "periodId": 2
               },
               "marketRoles": [
                 {
                   "boType": "MARKET_PARTICIPANT",
                   "structureVersion": "1",
-                  "businessPartnerRole": "SERVICE_PROVIDER",
-                  "salutation": "Frau",
-                  "name1": "Hoffman",
-                  "name2": "Lucian",
-                  "name3": "enim ullamco dolor",
-                  "name4": "amet ex officia culpa fugiat",
+                  "businessPartnerRole": "OWNER",
+                  "salutation": "Dr.",
+                  "name1": "Gunther",
+                  "name2": "Ansgar",
+                  "name3": "eu ut cillum consequat Lorem",
+                  "name4": "et exercitation minim occaecat",
                   "partnerAddress": {
-                    "postalCode": "09752",
-                    "city": "Nussbeckdorf",
-                    "street": "Mozartstr.",
-                    "houseNumber": "91",
-                    "poBox": "tempor ipsum",
-                    "addressSupplement": "sint",
-                    "coSupplement": "magna",
-                    "countryCode": "LR",
-                    "district": "Alt Helin",
+                    "postalCode": "03185",
+                    "city": "Ferdinandstadt",
+                    "street": "Hirzenberg",
+                    "houseNumber": "8",
+                    "poBox": "aute enim pariatur officia",
+                    "addressSupplement": "consequat",
+                    "coSupplement": "commodo veniam aliquip",
+                    "countryCode": "CV",
+                    "district": "Bad Emmelyburg",
                     "additionalInformation": {
-                      "supplement1": "Excepteur enim ex",
-                      "supplement2": "commodo",
-                      "supplement3": "elit velit sint officia deserunt",
-                      "supplement4": "aute Duis sint",
-                      "supplement5": "dolore ut nulla eiusmod"
+                      "supplement1": "sint nisi",
+                      "supplement2": "velit irure amet dolor cillum",
+                      "supplement3": "pariatur",
+                      "supplement4": "aliquip",
+                      "supplement5": "culpa"
                     }
                   },
-                  "commercialClassification": true,
-                  "externalCustomerNumberSupplier": "Ut magna mollit minim",
-                  "marketRole": "NB",
-                  "roleCodeNumber": "959008507",
+                  "commercialClassification": false,
+                  "externalCustomerNumberSupplier": "esse",
+                  "marketRole": "ESA",
+                  "roleCodeNumber": "658851655",
                   "roleCodeType": "DVGW",
-                  "vatId": "DE111010000",
-                  "taxNumber": "765668828",
+                  "vatId": "DE011010101",
+                  "taxNumber": "606061545",
                   "contactPerson": {
                     "boType": "CONTACT_PERSON",
                     "structureVersion": "1",
-                    "lastName": "Emmelmann",
-                    "eMailAddress": "Elea.Siewert@gmail.com",
+                    "lastName": "Ackermann",
+                    "eMailAddress": "Peter45@hotmail.com",
                     "phoneNumbers": [
                       {
-                        "numberType": "DEPARTMENT_PHONE",
-                        "phoneNumber": "+49-4822-85774257"
+                        "numberType": "FAX_CENTRAL",
+                        "phoneNumber": "(06637) 5745332"
                       }
                     ]
                   },
-                  "makoAddress": "tempor occaecat dolor Ut ea",
-                  "certificateDownloadLink": "https://sanguinisch-christentum.de/",
-                  "courtOfRegistration": "Aryeestadt",
-                  "commercialRegisterNumber": "116103",
-                  "website": "https://durchtrieben-geist.net/",
-                  "faxNumber": "+49-5604-23191497",
-                  "communicationRole": "BILLING_PROCESSES",
+                  "makoAddress": "aliquip occaecat",
+                  "certificateDownloadLink": "https://gewaltig-zimmer.info",
+                  "courtOfRegistration": "Blankburg",
+                  "commercialRegisterNumber": "071468",
+                  "website": "https://entschlussfreudig-wahrheit.org/",
+                  "faxNumber": "(0378) 867487932",
+                  "communicationRole": "MMMA_PROCESSES",
                   "subContracted": false,
                   "communicationParameters": {
                     "targetAddress": {
-                      "targetAddress1": "anim ex dolor non",
-                      "targetAddress2": "occaecat anim",
-                      "targetAddress3": "fugiat",
-                      "targetAddress4": "tempor Lorem anim",
-                      "targetAddress5": "sit nostrud"
+                      "targetAddress1": "enim ullamco proident veniam aliqua",
+                      "targetAddress2": "Excepteur",
+                      "targetAddress3": "Ut laborum cupidatat esse",
+                      "targetAddress4": "ut commodo",
+                      "targetAddress5": "cillum"
                     },
                     "certificateIssuer": {
-                      "certificateIssuer1": "exercitation",
-                      "certificateIssuer2": "do nulla id",
-                      "certificateIssuer3": "cupidatat labore do in",
-                      "certificateIssuer4": "exercitation",
-                      "certificateIssuer5": "enim officia velit proident"
+                      "certificateIssuer1": "ullamco",
+                      "certificateIssuer2": "eiusmod ut",
+                      "certificateIssuer3": "exercitation sed laboris quis fugiat",
+                      "certificateIssuer4": "Duis",
+                      "certificateIssuer5": "ad fugiat adipisicing dolore"
                     },
                     "certificateUser": {
-                      "certificateUser1": "cupidatat Excepteur sit ut",
-                      "certificateUser2": "aliqua incididunt velit",
-                      "certificateUser3": "dolore ut cupidatat anim in",
-                      "certificateUser4": "elit",
-                      "certificateUser5": "et adipisicing"
+                      "certificateUser1": "sit ipsum",
+                      "certificateUser2": "aute reprehenderit",
+                      "certificateUser3": "proident magna quis",
+                      "certificateUser4": "deserunt et cupidatat",
+                      "certificateUser5": "id commodo quis proident elit"
                     }
                   },
                   "meteringPointOperatorAttribute": "DEFAULT_METERING_POINT_OPERATOR",
                   "bankAccount": [
                     {
                       "purposeOfUse": "BV_PAYMENT_MMMA",
-                      "iban": "DO45DDHK62003020840090023867",
-                      "accountHolder": "Romy Hanniske",
-                      "bic": "XOWOESR5QMC",
-                      "creditInstitution": "Schondelmaier, Lauinger und Gerbennow"
+                      "iban": "QA43LGNO126933228050485E85657",
+                      "accountHolder": "Hannah Zeidler",
+                      "bic": "VFESKRAE",
+                      "creditInstitution": "Strutz, Heinke und Trampeli"
                     }
                   ],
                   "reachability": [
                     {
-                      "availability": "FRIDAY",
-                      "time": "veniam"
+                      "availability": "TUESDAY",
+                      "time": "occaecat ullamco"
                     }
                   ],
-                  "ipAddress": "198.127.2.163",
+                  "ipAddress": "50ca:c07c:edc2:d1d7:556c:ba50:a454:0bbb",
                   "ipRange": {
-                    "lowerLimit": "119.104.229.137",
-                    "upperLimit": "122.32.236.224"
+                    "lowerLimit": "167.215.15.18",
+                    "upperLimit": "251.190.64.223"
                   },
-                  "assignmentFrom": "1917-04-15T03:32:14.0Z",
-                  "assignmentTo": "1933-01-27T05:45:18.0Z",
-                  "balancingGroup": "in anim deserunt",
-                  "balancingGroupPurpose": "OTHER_GENERATING_MARKET_LOCATION",
+                  "assignmentFrom": "1931-11-04T08:09:07.0Z",
+                  "assignmentTo": "1908-02-27T07:45:41.0Z",
+                  "balancingGroup": "ut cillum Excepteur eiusmod dolore",
+                  "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_CHP",
                   "balancingGroups": [
                     {
                       "boType": "BALANCING_GROUP",
                       "structureVersion": "1",
-                      "designation": "in exercitation in mollit dolor",
-                      "priority": 9,
+                      "designation": "commodo sint",
+                      "priority": 8,
                       "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_CHP"
                     }
                   ]
@@ -693,341 +693,341 @@
               ],
               "meterRegisters": [
                 {
-                  "meterRegisterId": "968042343",
-                  "designation": "eu incididunt enim",
-                  "direction": "FEED_IN",
-                  "obisCode": "minim ullamco",
-                  "transformerFactor": 2,
-                  "unit": "PERCENT",
+                  "meterRegisterId": "519913591",
+                  "designation": "eiusmod incididunt aliqua amet",
+                  "direction": "FEED_OUT",
+                  "obisCode": "sint anim Excepteur aliquip",
+                  "transformerFactor": 1.5,
+                  "unit": "MONTH",
                   "offPeakCapable": "NOT_OFF_PEAK_CAPABLE",
                   "consumptionType": [
-                    "KL"
+                    "WK"
                   ],
-                  "interruptibility": "UV",
-                  "heatUsage": "HEAT_PUMP",
+                  "interruptibility": "NUV",
+                  "heatUsage": "HEAT_PUMP_COOLING",
                   "concessionFee": {
-                    "rate": "SA",
-                    "costs": 38638326.13619959,
-                    "category": "mollit dolore ad incididunt quis"
+                    "rate": "TK",
+                    "costs": -95635947.03217669,
+                    "category": "commodo ipsum fugiat"
                   },
                   "taxExempt": true,
-                  "integerDigits": 2,
-                  "decimalPlaces": 1,
+                  "integerDigits": 8,
+                  "decimalPlaces": 3,
                   "billingRelevant": true,
-                  "numberOfReadings": 7,
+                  "numberOfReadings": 4,
                   "meteringTimes": {
-                    "register": "commodo voluptate cillum qui",
-                    "meteringTimeDefinition": "incididunt non ipsum ut",
-                    "offPeakCapable": "OFF_PEAK_CAPABLE"
+                    "register": "sed ipsum in labore",
+                    "meteringTimeDefinition": "tempor",
+                    "offPeakCapable": "NOT_OFF_PEAK_CAPABLE"
                   },
-                  "configuration": "in ullamco ad culpa",
-                  "meteringProduct": "consectetur voluptate sunt ipsum mollit",
+                  "configuration": "in sint tempor labore",
+                  "meteringProduct": "esse velit enim ut consequat",
                   "valueGranularity": "MONTHLY",
                   "necessitySecondMeasurement": "NOT_PRESENT",
                   "valueTransmissionPurpose": "NOT_PRESENT",
-                  "typeElectricMobility": "LP",
-                  "configurationProduct": "occaecat aliquip",
+                  "typeElectricMobility": "WB",
+                  "configurationProduct": "et consectetur do ut",
                   "noConfigurationProduct": true,
-                  "loadCurveDefinition": "ut",
+                  "loadCurveDefinition": "dolore tempor dolor minim Lorem",
                   "purposesOfUse": [
                     {
-                      "marketRole": "UENB",
+                      "marketRole": "MGV",
                       "purpose": [
-                        "REACTIVE_ENERGY_BILLING_OPERATIONS_MANAGEMENT"
+                        "DETERMINATION_OF_BALANCING_GROUP_BALANCE"
                       ]
                     }
                   ],
-                  "usagePurposeNB": "ad",
-                  "usagePurposeLF": "enim in",
-                  "usagePurposeUENB": "sit",
-                  "noProduct": false
+                  "usagePurposeNB": "culpa et eiusmod",
+                  "usagePurposeLF": "tempor non",
+                  "usagePurposeUENB": "consequat exercitation aliquip officia",
+                  "noProduct": true
                 }
               ],
               "meterRegistersInvolvedMarketRole": [
-                "BIKO"
+                "ESA"
               ],
               "consumptionQuantity": [
                 {
-                  "startDate": "1902-09-26T17:19:12.0Z",
-                  "endDate": "1943-06-22T01:20:45.0Z",
+                  "startDate": "1939-12-11T06:24:57.0Z",
+                  "endDate": "1892-12-04T02:03:14.0Z",
                   "valueDeterminationMethod": "MEASUREMENT",
-                  "measurementValueStatus": "SPECIFICATION_FOR_DELIVERY_NOTE",
-                  "obisNumber": "ut ullamco cupidatat in Lorem",
-                  "value": 12.5,
-                  "unit": "KWHK",
-                  "type": "ENERGY_POWER_DAILY_PARAMETER_DEPENDENT_MALO",
-                  "tariffLevel": "TARIFF_LEVEL_4",
-                  "usageTimestamp": "1939-12-02T06:10:38.0Z",
-                  "executionTimestamp": "1939-12-03T09:08:46.0Z",
-                  "position": 4705408526,
-                  "readingDate": "1893-12-24T14:18:56.0Z",
-                  "servicePeriod": "006249",
+                  "measurementValueStatus": "FORECAST_VALUE",
+                  "obisNumber": "Lorem",
+                  "value": 19.25,
+                  "unit": "KVAR",
+                  "type": "ESTIMATED_ANNUAL_QUANTITY",
+                  "tariffLevel": "TARIFF_LEVEL_0",
+                  "usageTimestamp": "1910-12-15T19:22:24.0Z",
+                  "executionTimestamp": "1896-09-01T19:06:16.0Z",
+                  "position": 3433219075,
+                  "readingDate": "1945-07-27T17:01:30.0Z",
+                  "servicePeriod": "086963",
                   "statusAdditionalInformation": [
                     {
-                      "kind": "GAS_QUALITY",
-                      "status": "HISTORICAL_MEASUREMENT_VALUES"
+                      "kind": "PLAUSIBILITY_HINT",
+                      "status": "BASIS_MME"
                     }
                   ]
                 }
               ],
               "associatedMeteringLocations": [
                 {
-                  "meteringLocationId": "648312209048561115067829590688686",
-                  "arithmetic": "DIVISION",
-                  "validSince": "1944-10-03T09:56:03.0Z",
-                  "validTo": "1903-03-12T02:30:20.0Z"
+                  "meteringLocationId": "654825068133982009770804259903019",
+                  "arithmetic": "POSITIVE_VALUE",
+                  "validSince": "1903-01-17T12:49:22.0Z",
+                  "validTo": "1964-04-01T18:11:36.0Z"
                 }
               ],
               "gridAccessBillingData": [
                 {
-                  "articleId": "1642879555",
+                  "articleId": "6419394665",
                   "articleIdType": "GROUP_ARTICLE_ID",
-                  "quantity": 10,
-                  "municipalDiscount": 9.25,
-                  "surcharge": 3.5,
-                  "installment": 5.5,
+                  "quantity": 1,
+                  "municipalDiscount": 8.5,
+                  "surcharge": 1.25,
+                  "installment": 8.25,
                   "singularEquipment": {
-                    "value": 9,
-                    "unit": "KWHK",
-                    "startDate": "1900-08-21T01:38:25.0Z",
-                    "endDate": "1921-10-14T04:45:59.0Z"
+                    "value": 6.75,
+                    "unit": "KVARH",
+                    "startDate": "1943-02-12T20:15:37.0Z",
+                    "endDate": "1895-01-21T22:06:53.0Z"
                   },
                   "priceSingularEquipment": {
-                    "value": 4.75,
-                    "amount": 83256972,
+                    "value": 8,
+                    "amount": 85552140,
                     "minimumAmount": 9,
-                    "maximumAmount": 3,
+                    "maximumAmount": 1,
                     "unit": "EUR",
-                    "referenceValue": "PERCENT",
-                    "status": "PROVISIONAL",
+                    "referenceValue": "KVAR",
+                    "status": "FINAL",
                     "priceType": "TRANSACTION_PRICE"
                   },
                   "billingReactivePower": false,
-                  "payerReactivePower": "CONNECTION_USER",
+                  "payerReactivePower": "SUPPLIER",
                   "payerReactivePowerSupplier": false,
                   "differenceData": true,
                   "meteringTimes": {
-                    "register": "nulla Duis irure do cupidatat",
-                    "meteringTimeDefinition": "pariatur in ipsum nostrud anim",
+                    "register": "fugiat",
+                    "meteringTimeDefinition": "fugiat do sunt ullamco",
                     "offPeakCapable": "NOT_OFF_PEAK_CAPABLE"
                   }
                 }
               ],
               "meteringPointOperationBillingData": [
                 {
-                  "meteringPointOperationBilling": true,
-                  "articleId": "7501909685",
-                  "articleIdType": "GROUP_ARTICLE_ID",
-                  "quantity": 10,
-                  "surcharge": 7.25,
-                  "installment": 4
+                  "meteringPointOperationBilling": false,
+                  "articleId": "0800889606",
+                  "articleIdType": "ARTICLE_ID",
+                  "quantity": 9,
+                  "surcharge": 4,
+                  "installment": 1
                 }
               ],
               "energyOrigin": [
                 {
-                  "generationType": "OTHER_EEG",
-                  "sharePercent": 83.5
+                  "generationType": "BIOMASS",
+                  "sharePercent": 88
                 }
               ],
               "requiredProductPackage": [
                 {
-                  "productPackageId": -80816205,
+                  "productPackageId": 70770880,
                   "product": [
                     {
-                      "productCode": "CODE_100101",
-                      "productAttributeCode": "CODE_110000",
-                      "valueDetails": "017095"
+                      "productCode": "CODE_000011",
+                      "productAttributeCode": "CODE_000000",
+                      "valueDetails": "902228"
                     }
                   ],
                   "implementationLevelRequirement": "ASSIGNMENT_EVEN_IF_PRODUCT_PACKAGE_NOT_IMPLEMENTABLE",
-                  "prioritization": "PRIORITY5"
+                  "prioritization": "PRIORITY4"
                 }
               ],
               "geoCoordinates": {
-                "latitude": "dolor",
-                "longitude": "laboris pariatur mollit adipisicing nulla",
-                "eastingValue": "aute in",
-                "northValue": "cupidatat dolore incididunt nisi aliquip",
+                "latitude": "est pariatur",
+                "longitude": "nostrud est ipsum",
+                "eastingValue": "qui",
+                "northValue": "sint est ea",
                 "zone": "UTMZone32",
-                "northing": "irure Lorem dolor",
-                "easting": "irure anim mollit dolore"
+                "northing": "sed fugiat in",
+                "easting": "adipisicing in amet"
               },
-              "packageId": "incididunt esse Excepteur eu veniam",
-              "operationalState": "LOCKED_NO_UNLOCK",
+              "packageId": "proident minim enim",
+              "operationalState": "NORMAL_OPERATION",
               "marketLocationType": [
                 {
-                  "typeValue": "DORMANT_MARKET_LOCATION",
-                  "validFrom": "1908-09-06T14:01:37.0Z",
-                  "validTo": "1917-03-10T22:10:12.0Z"
+                  "typeValue": "CUSTOMER_FACILITY",
+                  "validFrom": "1961-03-08T17:25:52.0Z",
+                  "validTo": "1899-08-15T05:47:11.0Z"
                 }
               ],
               "associatedMarketLocations": [
                 {
-                  "marketLocationId": "55895244437",
+                  "marketLocationId": "63847456815",
                   "typeValue": "CUSTOMER_FACILITY"
                 }
               ],
               "technicalInstallations": [
                 {
-                  "technicalInstallationsPresent": true,
-                  "consumptionType": "SB"
+                  "technicalInstallationsPresent": false,
+                  "consumptionType": "KL"
                 }
               ]
             }
           ],
           "positions": [
             {
-              "positionDesignation": "reprehenderit Ut eu labore aute",
+              "positionDesignation": "irure",
               "itemQuantity": {
-                "value": 8.5,
-                "unit": "MWH",
-                "startDate": "1899-09-06T04:02:08.0Z",
-                "endDate": "1966-11-08T04:09:45.0Z"
+                "value": 8.75,
+                "unit": "KVAR",
+                "startDate": "1932-02-28T14:41:28.0Z",
+                "endDate": "1927-02-04T11:07:17.0Z"
               },
               "positionPrice": [
                 {
-                  "value": 6.5,
-                  "amount": 14293391,
-                  "minimumAmount": 7,
-                  "maximumAmount": 9,
+                  "value": 6.25,
+                  "amount": 28594460,
+                  "minimumAmount": 9,
+                  "maximumAmount": 1,
                   "unit": "CT",
-                  "referenceValue": "COUNT",
-                  "status": "PROVISIONAL",
-                  "priceType": "OPERATING_PRICE"
+                  "referenceValue": "CUBIC_METER",
+                  "status": "FINAL",
+                  "priceType": "TRANSACTION_PRICE"
                 }
               ],
               "positionAmount": {
-                "value": 8.25,
-                "currency": "sed deserunt"
+                "value": 2.75,
+                "currency": "nulla sed cupidatat"
               },
-              "priceKeyMaster": "ipsum aute veniam",
-              "articleNumber": "BALANCING_ENERGY_POWER",
+              "priceKeyMaster": "minim magna anim veniam sint",
+              "articleNumber": "TECHNICAL_CONTROL_DEVICE",
               "articleId": [
-                "consequat id ut"
+                "proident"
               ],
               "offerable": true,
-              "freeText": "consectetur",
+              "freeText": "nostrud",
               "referenceCatalogNumber": {
-                "catalogNumber": "96135",
-                "lineNumber": "42056",
-                "versionNumber": "68261"
+                "catalogNumber": "68303",
+                "lineNumber": "03464",
+                "versionNumber": "82068"
               },
               "involvedMarketPartner": {
                 "boType": "MARKET_PARTICIPANT",
                 "structureVersion": "1",
-                "businessPartnerRole": "OWNER",
+                "businessPartnerRole": "CORRESPONDENCE_RECIPIENT",
                 "salutation": "Herr",
-                "name1": "Hönig",
-                "name2": "Lisann",
-                "name3": "in nulla",
-                "name4": "aliquip cillum in",
+                "name1": "Bringmann",
+                "name2": "Catrin",
+                "name3": "nostrud ut amet",
+                "name4": "et",
                 "partnerAddress": {
-                  "postalCode": "55482",
-                  "city": "Alt Angeliquescheid",
-                  "street": "Lucasstr.",
-                  "houseNumber": "53c",
-                  "poBox": "amet",
-                  "addressSupplement": "cillum proident commodo culpa",
-                  "coSupplement": "magna officia amet laboris sunt",
-                  "countryCode": "LA",
-                  "district": "Süd Lynn",
+                  "postalCode": "14766",
+                  "city": "Reinkeburg",
+                  "street": "Eschenallee",
+                  "houseNumber": "89a",
+                  "poBox": "magna occaecat",
+                  "addressSupplement": "sunt consequat commodo ex ipsum",
+                  "coSupplement": "proident irure aliquip et incididunt",
+                  "countryCode": "JE",
+                  "district": "Erhardtscheid",
                   "additionalInformation": {
-                    "supplement1": "in",
-                    "supplement2": "minim",
-                    "supplement3": "do",
-                    "supplement4": "in dolore sed dolor mollit",
-                    "supplement5": "tempor incididunt"
+                    "supplement1": "dolore ut pariatur ad",
+                    "supplement2": "Lorem id Ut nostrud",
+                    "supplement3": "occaecat",
+                    "supplement4": "sint Lorem Ut",
+                    "supplement5": "enim sunt ut"
                   }
                 },
-                "commercialClassification": true,
-                "externalCustomerNumberSupplier": "non ad",
-                "marketRole": "RB",
-                "roleCodeNumber": "876899194",
-                "roleCodeType": "DVGW",
-                "vatId": "DE111011011",
-                "taxNumber": "122543995",
+                "commercialClassification": false,
+                "externalCustomerNumberSupplier": "qui dolore ut do veniam",
+                "marketRole": "PROSPECT",
+                "roleCodeNumber": "198191702",
+                "roleCodeType": "GS1",
+                "vatId": "DE000100010",
+                "taxNumber": "953063656",
                 "contactPerson": {
                   "boType": "CONTACT_PERSON",
                   "structureVersion": "1",
-                  "lastName": "Striezel",
-                  "eMailAddress": "Teresa.Schneider78@gmail.com",
+                  "lastName": "Schulze",
+                  "eMailAddress": "Selma7@yahoo.com",
                   "phoneNumbers": [
                     {
-                      "numberType": "FAX_EXTENSION",
-                      "phoneNumber": "(06282) 9836394"
+                      "numberType": "PHONE_EXTENSION",
+                      "phoneNumber": "(06253) 5047491"
                     }
                   ]
                 },
-                "makoAddress": "amet",
-                "certificateDownloadLink": "https://glaubwurdig-bier.org",
-                "courtOfRegistration": "Alt Bent",
-                "commercialRegisterNumber": "282791",
-                "website": "https://vornehm-agnostizismus.ch",
-                "faxNumber": "(02391) 7200010",
-                "communicationRole": "FRAMEWORK_CONTRACTS",
+                "makoAddress": "elit ut cupidatat proident eiusmod",
+                "certificateDownloadLink": "https://verehrt-sexismus.ch/",
+                "courtOfRegistration": "Ellidorf",
+                "commercialRegisterNumber": "755486",
+                "website": "https://stilbewusst-optik.de",
+                "faxNumber": "+49-5143-17687239",
+                "communicationRole": "FEED_IN_PROCESSES",
                 "subContracted": false,
                 "communicationParameters": {
                   "targetAddress": {
-                    "targetAddress1": "incididunt nostrud proident in eu",
-                    "targetAddress2": "culpa cillum dolor",
-                    "targetAddress3": "consequat laboris do",
-                    "targetAddress4": "anim dolor cupidatat Lorem exercitation",
-                    "targetAddress5": "adipisicing"
+                    "targetAddress1": "Excepteur ipsum eu qui Ut",
+                    "targetAddress2": "ea esse",
+                    "targetAddress3": "velit amet incididunt aliquip occaecat",
+                    "targetAddress4": "Ut",
+                    "targetAddress5": "sit sunt Excepteur aliqua velit"
                   },
                   "certificateIssuer": {
-                    "certificateIssuer1": "sed Lorem cupidatat officia",
-                    "certificateIssuer2": "quis irure",
-                    "certificateIssuer3": "incididunt elit cillum aute nostrud",
-                    "certificateIssuer4": "in eu ut laborum",
-                    "certificateIssuer5": "ut proident"
+                    "certificateIssuer1": "velit laboris occaecat",
+                    "certificateIssuer2": "dolor pariatur Excepteur nostrud nulla",
+                    "certificateIssuer3": "mollit sit aute Duis est",
+                    "certificateIssuer4": "nostrud culpa occaecat officia",
+                    "certificateIssuer5": "Ut laboris sed in sint"
                   },
                   "certificateUser": {
-                    "certificateUser1": "adipisicing irure ut aliqua",
-                    "certificateUser2": "et",
-                    "certificateUser3": "ullamco sint",
-                    "certificateUser4": "laboris sit deserunt",
-                    "certificateUser5": "minim consectetur ullamco aliquip Lorem"
+                    "certificateUser1": "pariatur eu Duis proident",
+                    "certificateUser2": "sint Duis ut proident",
+                    "certificateUser3": "laborum incididunt ea",
+                    "certificateUser4": "quis",
+                    "certificateUser5": "quis Ut"
                   }
                 },
                 "meteringPointOperatorAttribute": "DEFAULT_METERING_POINT_OPERATOR",
                 "bankAccount": [
                   {
-                    "purposeOfUse": "BV_OTHER",
-                    "iban": "GE65MK7411004869074617",
-                    "accountHolder": "Arvid Blume",
-                    "bic": "GXQBTWT3",
-                    "creditInstitution": "Kutscherauer, Gratzky und Voelkel"
+                    "purposeOfUse": "BV_PAYMENT_MSB_BILLING",
+                    "iban": "CR94407680080500100601",
+                    "accountHolder": "Devin Eckhardt",
+                    "bic": "UEJNCWHIXXX",
+                    "creditInstitution": "Spiegelburg OHG"
                   }
                 ],
                 "reachability": [
                   {
                     "availability": "WEDNESDAY",
-                    "time": "exercitation culpa ut"
+                    "time": "nostrud enim dolore in aliqua"
                   }
                 ],
-                "ipAddress": "71.231.145.130",
+                "ipAddress": "203.190.58.127",
                 "ipRange": {
-                  "lowerLimit": "139.162.173.1",
-                  "upperLimit": "97.154.135.105"
+                  "lowerLimit": "c5bc:fdc3:7c8a:bcde:6cc9:468f:1923:fc77",
+                  "upperLimit": "139.220.237.81"
                 },
-                "assignmentFrom": "1894-02-14T03:52:42.0Z",
-                "assignmentTo": "1917-03-11T16:29:16.0Z",
-                "balancingGroup": "occaecat dolor nisi",
-                "balancingGroupPurpose": "OTHER_GENERATING_MARKET_LOCATION",
+                "assignmentFrom": "1903-02-17T20:49:05.0Z",
+                "assignmentTo": "1963-11-24T22:02:50.0Z",
+                "balancingGroup": "ut reprehenderit dolor et",
+                "balancingGroupPurpose": "CONSUMING_MARKET_LOCATION",
                 "balancingGroups": [
                   {
                     "boType": "BALANCING_GROUP",
                     "structureVersion": "1",
-                    "designation": "id est ipsum qui nostrud",
-                    "priority": 3,
-                    "balancingGroupPurpose": "OTHER_GENERATING_MARKET_LOCATION"
+                    "designation": "Lorem amet sed aute",
+                    "priority": 9,
+                    "balancingGroupPurpose": "CONSUMING_MARKET_LOCATION"
                   }
                 ]
               },
               "referenceMarketLocationIds": [
-                "proident dolore Excepteur"
+                "in officia consectetur laboris mollit"
               ],
-              "configurationProduct": "KONF_0110"
+              "configurationProduct": "KONF_1010"
             }
           ]
         }
@@ -1036,157 +1036,157 @@
   ],
   "positionData": [
     {
-      "positionDesignation": "laboris esse",
+      "positionDesignation": "eu quis dolor",
       "itemQuantity": {
-        "value": 6,
-        "unit": "KVARH",
-        "startDate": "1927-08-05T02:29:05.0Z",
-        "endDate": "1894-07-18T18:14:11.0Z"
+        "value": 4.5,
+        "unit": "KVAR",
+        "startDate": "1963-02-12T22:57:04.0Z",
+        "endDate": "1898-01-15T09:53:20.0Z"
       },
       "positionPrice": [
         {
-          "value": 6.25,
-          "amount": 85819653,
-          "minimumAmount": 4,
-          "maximumAmount": 1,
+          "value": 7,
+          "amount": 4491583,
+          "minimumAmount": 2,
+          "maximumAmount": 4,
           "unit": "EUR",
-          "referenceValue": "MWH",
+          "referenceValue": "PERCENT",
           "status": "FINAL",
-          "priceType": "TRANSACTION_PRICE"
+          "priceType": "OPERATING_PRICE"
         }
       ],
       "positionAmount": {
-        "value": 10,
-        "currency": "aliquip aliqua deserunt nulla mollit"
+        "value": 5.5,
+        "currency": "sed consectetur Ut in sit"
       },
-      "priceKeyMaster": "id proident",
-      "articleNumber": "ADDITIONAL_SERVICE_PARAGRAPH_35_2_1_MSBG",
+      "priceKeyMaster": "ut pariatur",
+      "articleNumber": "FIXED_POWER_FEE_COMPONENT",
       "articleId": [
-        "dolor commodo ex"
+        "cillum"
       ],
       "offerable": true,
-      "freeText": "in Lorem nulla quis amet",
+      "freeText": "enim irure",
       "referenceCatalogNumber": {
-        "catalogNumber": "07142",
-        "lineNumber": "99665",
-        "versionNumber": "81531"
+        "catalogNumber": "19705",
+        "lineNumber": "49583",
+        "versionNumber": "44498"
       },
       "involvedMarketPartner": {
         "boType": "MARKET_PARTICIPANT",
         "structureVersion": "1",
-        "businessPartnerRole": "READING_CARD_RECIPIENT",
-        "salutation": "Herr",
-        "name1": "Knoll",
-        "name2": "Celia",
-        "name3": "deserunt ullamco nulla ea",
-        "name4": "esse deserunt",
+        "businessPartnerRole": "SUPPLIER",
+        "salutation": "Frau",
+        "name1": "Pogorzelski",
+        "name2": "Caitlin",
+        "name3": "magna Excepteur labore officia ea",
+        "name4": "aliquip cillum",
         "partnerAddress": {
-          "postalCode": "00966",
-          "city": "Schaffarzikscheid",
-          "street": "Im Staderfeld",
-          "houseNumber": "21a",
-          "poBox": "qui id amet mollit",
-          "addressSupplement": "non dolor ipsum nisi voluptate",
-          "coSupplement": "sint mollit ad",
-          "countryCode": "CW",
-          "district": "West Colin",
+          "postalCode": "03746",
+          "city": "Görlichland",
+          "street": "Friedlieb-Ferdinand-Runge-Str.",
+          "houseNumber": "48a",
+          "poBox": "pariatur non dolore",
+          "addressSupplement": "culpa",
+          "coSupplement": "sint",
+          "countryCode": "LV",
+          "district": "Mächtigscheid",
           "additionalInformation": {
-            "supplement1": "est commodo",
-            "supplement2": "magna quis",
-            "supplement3": "sunt qui",
-            "supplement4": "cillum commodo do anim",
-            "supplement5": "ex laboris amet"
+            "supplement1": "enim pariatur ut dolor est",
+            "supplement2": "incididunt consectetur",
+            "supplement3": "consectetur proident laboris mollit",
+            "supplement4": "sunt",
+            "supplement5": "occaecat ullamco dolor nulla"
           }
         },
-        "commercialClassification": false,
-        "externalCustomerNumberSupplier": "mollit et",
-        "marketRole": "BIKO",
-        "roleCodeNumber": "087654473",
-        "roleCodeType": "DVGW",
-        "vatId": "DE101100101",
-        "taxNumber": "126518762",
+        "commercialClassification": true,
+        "externalCustomerNumberSupplier": "labore sit dolore tempor eu",
+        "marketRole": "RB",
+        "roleCodeNumber": "386769838",
+        "roleCodeType": "GS1",
+        "vatId": "DE100101010",
+        "taxNumber": "074660556",
         "contactPerson": {
           "boType": "CONTACT_PERSON",
           "structureVersion": "1",
-          "lastName": "Fincke",
-          "eMailAddress": "Jule_Walter87@gmail.com",
+          "lastName": "Krueger",
+          "eMailAddress": "Sarah14@gmail.com",
           "phoneNumbers": [
             {
-              "numberType": "COLLECTIVE_FAX",
-              "phoneNumber": "(04324) 6104239"
+              "numberType": "FAX_CENTRAL",
+              "phoneNumber": "(0577) 495113782"
             }
           ]
         },
-        "makoAddress": "mollit sint",
-        "certificateDownloadLink": "https://wohlklingend-vulkan.name/",
-        "courtOfRegistration": "Esmaland",
-        "commercialRegisterNumber": "673936",
-        "website": "https://geschmeidig-autor.info",
-        "faxNumber": "(08115) 3121576",
-        "communicationRole": "GRID_CONNECTION_FACILITIES",
-        "subContracted": false,
+        "makoAddress": "laboris Lorem voluptate tempor",
+        "certificateDownloadLink": "https://entspannt-wissenschaft.org/",
+        "courtOfRegistration": "Süd Juliedorf",
+        "commercialRegisterNumber": "691692",
+        "website": "https://bestimmt-krieg.name",
+        "faxNumber": "+49-867-5602300",
+        "communicationRole": "UNLOCK_LOCK_PROCESSES",
+        "subContracted": true,
         "communicationParameters": {
           "targetAddress": {
-            "targetAddress1": "velit fugiat mollit consectetur aliquip",
-            "targetAddress2": "deserunt sit enim",
-            "targetAddress3": "qui magna Duis enim",
-            "targetAddress4": "non sunt",
-            "targetAddress5": "amet veniam"
+            "targetAddress1": "aliqua Ut dolore laborum",
+            "targetAddress2": "eu",
+            "targetAddress3": "eu ut Ut ex",
+            "targetAddress4": "Duis",
+            "targetAddress5": "do ex"
           },
           "certificateIssuer": {
-            "certificateIssuer1": "commodo et",
-            "certificateIssuer2": "Duis",
-            "certificateIssuer3": "incididunt tempor adipisicing labore dolor",
-            "certificateIssuer4": "amet tempor veniam",
-            "certificateIssuer5": "exercitation esse consequat"
+            "certificateIssuer1": "ut pariatur",
+            "certificateIssuer2": "dolore Lorem pariatur ut irure",
+            "certificateIssuer3": "anim do",
+            "certificateIssuer4": "cupidatat ullamco eu pariatur est",
+            "certificateIssuer5": "dolore"
           },
           "certificateUser": {
-            "certificateUser1": "ad deserunt ea consectetur",
-            "certificateUser2": "cupidatat eu eiusmod reprehenderit et",
-            "certificateUser3": "veniam",
-            "certificateUser4": "commodo fugiat do officia in",
-            "certificateUser5": "aute tempor ut dolore fugiat"
+            "certificateUser1": "sint Lorem ipsum adipisicing",
+            "certificateUser2": "fugiat exercitation ad dolor",
+            "certificateUser3": "laboris",
+            "certificateUser4": "fugiat",
+            "certificateUser5": "nulla quis sit elit ullamco"
           }
         },
         "meteringPointOperatorAttribute": "FALLBACK_METERING_POINT_OPERATOR",
         "bankAccount": [
           {
-            "purposeOfUse": "BV_PAYMENT_MSB_BILLING",
-            "iban": "MC7590680079767081151658E64",
-            "accountHolder": "Felina Pfeiffer",
-            "bic": "BPLOGNN0",
-            "creditInstitution": "Brüggmann, Sagonas und Günther"
+            "purposeOfUse": "BV_PAYMENT_UNLOCK_BILLING",
+            "iban": "FR276830049159605072S9E7615",
+            "accountHolder": "Ina Orthmann",
+            "bic": "XARTMNIGXXX",
+            "creditInstitution": "Tegethof-Wagner"
           }
         ],
         "reachability": [
           {
-            "availability": "THURSDAY",
-            "time": "dolore occaecat sit"
+            "availability": "MONDAY",
+            "time": "Duis aliquip"
           }
         ],
-        "ipAddress": "d1e2:dd0c:3123:cd7f:3528:55a1:cbaf:8afc",
+        "ipAddress": "23.28.187.88",
         "ipRange": {
-          "lowerLimit": "cd27:d2fd:e4ce:74e2:1112:ff39:65fe:d80a",
-          "upperLimit": "142.231.168.254"
+          "lowerLimit": "19.247.189.69",
+          "upperLimit": "e008:3d0a:fc31:aa9f:e9fc:1921:2c3c:ca4a"
         },
-        "assignmentFrom": "1959-03-25T04:31:50.0Z",
-        "assignmentTo": "1927-03-21T02:59:28.0Z",
-        "balancingGroup": "pariatur exercitation",
-        "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_CHP",
+        "assignmentFrom": "1925-01-11T12:55:05.0Z",
+        "assignmentTo": "1900-01-07T20:05:27.0Z",
+        "balancingGroup": "et dolore",
+        "balancingGroupPurpose": "OTHER_GENERATING_MARKET_LOCATION",
         "balancingGroups": [
           {
             "boType": "BALANCING_GROUP",
             "structureVersion": "1",
-            "designation": "ut mollit do veniam consectetur",
-            "priority": 5,
-            "balancingGroupPurpose": "CONSUMING_MARKET_LOCATION"
+            "designation": "culpa officia sint qui non",
+            "priority": 4,
+            "balancingGroupPurpose": "OTHER_GENERATING_MARKET_LOCATION"
           }
         ]
       },
       "referenceMarketLocationIds": [
-        "aliqua laboris irure proident elit"
+        "in"
       ],
-      "configurationProduct": "KONF_1000"
+      "configurationProduct": "KONF_1101"
     }
   ]
 }

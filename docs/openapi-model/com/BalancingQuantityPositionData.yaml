@@ -1,0 +1,21 @@
+components:
+  schemas:
+    BalancingQuantityPositionData:
+      title: BalancingQuantityPositionData
+      type: object
+      properties:
+        positionNumber:
+          $ref: >-
+            ../fields/com/BalancingQuantityPositionData/positionNumber.yaml#/components/schemas/positionNumber
+        gasQuality:
+          $ref: >-
+            ../fields/com/BalancingQuantityPositionData/gasQuality.yaml#/components/schemas/gasQuality
+        optimizationShare:
+          $ref: >-
+            ../fields/com/BalancingQuantityPositionData/optimizationShare.yaml#/components/schemas/optimizationShare
+        locationData:
+          $ref: >-
+            ../fields/com/BalancingQuantityPositionData/locationData.yaml#/components/schemas/locationData
+        identification:
+          $ref: >-
+            ../fields/com/BalancingQuantityPositionData/identification.yaml#/components/schemas/identification

@@ -1,0 +1,8 @@
+components:
+  schemas:
+    locationData:
+      type: array
+      items:
+        $ref: >-
+          ../../../com/BalancingQuantityLocationData.yaml#/components/schemas/BalancingQuantityLocationData
+      nullable: true

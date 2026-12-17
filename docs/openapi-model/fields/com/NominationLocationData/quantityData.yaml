@@ -1,0 +1,8 @@
+components:
+  schemas:
+    quantityData:
+      type: array
+      items:
+        $ref: >-
+          ../../../com/NominationQuantityData.yaml#/components/schemas/NominationQuantityData
+      nullable: true

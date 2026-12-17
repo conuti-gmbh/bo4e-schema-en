@@ -1,0 +1,21 @@
+components:
+  schemas:
+    NominationPositionData:
+      title: NominationPositionData
+      type: object
+      properties:
+        positionNumber:
+          $ref: >-
+            ../fields/com/NominationPositionData/positionNumber.yaml#/components/schemas/positionNumber
+        deliveryPositionCharacterization:
+          $ref: >-
+            ../fields/com/NominationPositionData/deliveryPositionCharacterization.yaml#/components/schemas/deliveryPositionCharacterization
+        capacityProduct:
+          $ref: >-
+            ../fields/com/NominationPositionData/capacityProduct.yaml#/components/schemas/capacityProduct
+        locationData:
+          $ref: >-
+            ../fields/com/NominationPositionData/locationData.yaml#/components/schemas/locationData
+        identification:
+          $ref: >-
+            ../fields/com/NominationPositionData/identification.yaml#/components/schemas/identification

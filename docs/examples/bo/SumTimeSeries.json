@@ -1,68 +1,68 @@
 {
   "boType": "SUM_TIME_SERIES",
   "structureVersion": "1",
-  "meteringPointId": "ut laborum Duis",
-  "timeSeriesVersion": "dolore laboris",
-  "balancingGroup": "in ea culpa minim",
-  "balancingGroupTo": "consectetur",
-  "balancingGroupFrom": "consequat in laborum eiusmod mollit",
+  "meteringPointId": "consectetur",
+  "timeSeriesVersion": "anim et sed",
+  "balancingGroup": "aute et Excepteur",
+  "balancingGroupTo": "est dolore",
+  "balancingGroupFrom": "irure mollit",
   "balancedEnergyQuantity": {
-    "value": 9.5,
-    "unit": "COUNT",
-    "startDate": "1956-09-03T09:58:50.0Z",
-    "endDate": "1952-06-19T08:34:19.0Z"
+    "value": 4.75,
+    "unit": "VARH",
+    "startDate": "1901-07-06T07:48:54.0Z",
+    "endDate": "1917-08-05T01:12:59.0Z"
   },
   "balancedOutageQuantity": {
-    "value": 4.25,
-    "unit": "COUNT",
-    "startDate": "1955-08-27T04:36:18.0Z",
-    "endDate": "1926-08-16T15:09:06.0Z"
+    "value": 5,
+    "unit": "PERCENT",
+    "startDate": "1921-11-12T03:54:08.0Z",
+    "endDate": "1927-02-26T03:07:48.0Z"
   },
-  "balancingStart": "1901-01-03T18:43:27.0Z",
+  "balancingStart": "1918-09-25T15:12:34.0Z",
   "balancingArea": [
-    "in"
+    "Duis qui Lorem sed sit"
   ],
-  "designation": "NGZ",
-  "responsibleMarketRole": "MGV",
-  "controlZone": "ut minim",
-  "timeSeriesKind": "TRANSFER_TIME_SERIES",
-  "timeSeriesType": "EEG_TRANSFER_LANDFILL_SEWAGE_MINE_GAS_STANDARD_FEED_IN_PROFILE",
-  "referencePeriod": "DAY",
-  "gridLevel": "HSP",
-  "transformation": "MD",
-  "dataStatusTimeSeries": "BILLED_DATA_CORRECTION_BKA",
-  "assignmentRule": "SAME_SUPPLY_DIRECTION",
+  "designation": "BK_SZR_A",
+  "responsibleMarketRole": "NB",
+  "controlZone": "dolore irure in anim ad",
+  "timeSeriesKind": "SUM_TIME_SERIES",
+  "timeSeriesType": "TES",
+  "referencePeriod": "MONTH",
+  "gridLevel": "HSS_HSP_UMSP",
+  "transformation": "NSP",
+  "dataStatusTimeSeries": "BILLING_DATA_CORRECTION_BKA",
+  "assignmentRule": "OPPOSITE_SUPPLY_DIRECTION",
   "timeSeriesProduct": [
     {
-      "identification": "in Duis",
-      "correctionFactor": 10.25,
+      "identification": "esse",
+      "correctionFactor": 14.5,
       "energyQuantity": {
-        "startDate": "1930-02-26T22:15:01.0Z",
-        "endDate": "1950-02-04T03:24:23.0Z",
+        "startDate": "1932-12-02T13:14:37.0Z",
+        "endDate": "1947-07-16T06:43:07.0Z",
         "valueDeterminationMethod": "FORECAST",
-        "measurementValueStatus": "PROVISIONAL_VALUE",
-        "obisNumber": "laboris sit Excepteur id",
-        "value": 19.25,
-        "unit": "MWH",
-        "type": "TUM_CUSTOMER_VALUE",
-        "tariffLevel": "TARIFF_LEVEL_8",
-        "usageTimestamp": "1928-10-04T08:25:39.0Z",
-        "executionTimestamp": "1957-03-19T14:02:44.0Z",
-        "position": 8285896246,
-        "readingDate": "1963-09-13T11:35:39.0Z",
-        "servicePeriod": "534252",
+        "measurementValueStatus": "NOT_USABLE",
+        "obisNumber": "anim",
+        "value": 10.25,
+        "unit": "KVARH",
+        "type": "ENERGY_POWER_DAILY_PARAMETER_DEPENDENT_MALO",
+        "tariffLevel": "TARIFF_LEVEL_9",
+        "usageTimestamp": "1958-12-30T23:54:46.0Z",
+        "executionTimestamp": "1946-05-05T22:51:31.0Z",
+        "position": 8398645436,
+        "readingDate": "1921-11-27T17:07:20.0Z",
+        "servicePeriod": "305202",
         "statusAdditionalInformation": [
           {
-            "kind": "PLAUSIBILITY_HINT",
-            "status": "CALCULATION_CHANGE"
+            "kind": "REASON_SUBSTITUTE_VALUE_FORMATION_METHOD",
+            "status": "PULSE_RESOLUTION_NOT_SUFFICIENT"
           }
         ]
       },
       "annualConsumptionForecast": {
-        "value": 6.5,
-        "unit": "KWHK",
-        "startDate": "1906-01-30T07:47:54.0Z",
-        "endDate": "1906-12-03T15:37:15.0Z"
+        "value": 4.5,
+        "unit": "VARH",
+        "startDate": "1941-10-06T19:13:04.0Z",
+        "endDate": "1945-09-24T23:01:25.0Z"
       }
     }
   ]

@@ -1,0 +1,13 @@
+components:
+  schemas:
+    DeliveryPositionCharacterization:
+      title: DeliveryPositionCharacterization
+      type: string
+      enum:
+        - ACCEPTED_GRID_OPERATOR
+        - ACCEPTED_ADJACENT_GRID_OPERATOR
+        - PROCESSED_GRID_OPERATOR
+        - PROCESSED_ADJACENT_GRID_OPERATOR
+        - CONFIRMED
+        - NOMINATED_RECIPIENT
+        - NOMINATED_BUSINESS_PARTNER

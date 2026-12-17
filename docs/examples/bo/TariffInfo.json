@@ -4,250 +4,250 @@
   "provider": {
     "boType": "MARKET_PARTICIPANT",
     "structureVersion": "1",
-    "businessPartnerRole": "CUSTOMER",
-    "salutation": "Frau",
-    "name1": "Gastel",
-    "name2": "Konstantin",
-    "name3": "culpa",
-    "name4": "ipsum anim mollit proident enim",
+    "businessPartnerRole": "SERVICE_PROVIDER",
+    "salutation": "Prof. Dr.",
+    "name1": "Ludolf",
+    "name2": "Ian",
+    "name3": "nisi dolor fugiat",
+    "name4": "occaecat Duis eu ex laborum",
     "partnerAddress": {
-      "postalCode": "97836",
-      "city": "Celle",
-      "street": "Auf dem Bohnbüchel",
-      "houseNumber": "45c",
-      "poBox": "aliqua consequat dolore",
-      "addressSupplement": "magna quis exercitation ut qui",
-      "coSupplement": "sunt",
-      "countryCode": "SK",
-      "district": "Urbaniakdorf",
+      "postalCode": "17928",
+      "city": "Bad Emmely",
+      "street": "Hans-Arp-Str.",
+      "houseNumber": "6",
+      "poBox": "velit sit",
+      "addressSupplement": "enim",
+      "coSupplement": "pariatur ut occaecat sit aute",
+      "countryCode": "DK",
+      "district": "Ost Jens",
       "additionalInformation": {
-        "supplement1": "magna elit cillum laborum",
-        "supplement2": "anim qui sit Duis",
-        "supplement3": "in in sunt",
-        "supplement4": "ullamco veniam officia",
-        "supplement5": "in ut Lorem sunt dolore"
+        "supplement1": "dolor",
+        "supplement2": "qui consequat velit",
+        "supplement3": "proident nostrud ut eu",
+        "supplement4": "dolor",
+        "supplement5": "laborum reprehenderit"
       }
     },
     "commercialClassification": false,
-    "externalCustomerNumberSupplier": "in labore tempor cillum",
-    "marketRole": "EIV",
-    "roleCodeNumber": "347794891",
+    "externalCustomerNumberSupplier": "in consequat qui exercitation",
+    "marketRole": "CUSTOMER",
+    "roleCodeNumber": "224115729",
     "roleCodeType": "BDEW",
-    "vatId": "DE001101110",
-    "taxNumber": "057339354",
+    "vatId": "DE110001101",
+    "taxNumber": "097439564",
     "contactPerson": {
       "boType": "CONTACT_PERSON",
       "structureVersion": "1",
-      "lastName": "Kahlmeyer",
-      "eMailAddress": "Matilda.Waschbusch@yahoo.com",
+      "lastName": "Schaffarzik",
+      "eMailAddress": "Efe87@gmail.com",
       "phoneNumbers": [
         {
-          "numberType": "PHONE_CENTRAL",
-          "phoneNumber": "(0935) 231112763"
+          "numberType": "FAX_EXTENSION",
+          "phoneNumber": "(09001) 2221973"
         }
       ]
     },
-    "makoAddress": "ut ex magna ullamco proident",
-    "certificateDownloadLink": "https://wahlerisch-gemuse.de",
-    "courtOfRegistration": "Rädlerburg",
-    "commercialRegisterNumber": "016176",
-    "website": "https://heldenhaft-energie.com/",
-    "faxNumber": "(0699) 160594133",
-    "communicationRole": "GRID_CONNECTION_FACILITIES",
+    "makoAddress": "sunt ad anim aliqua qui",
+    "certificateDownloadLink": "https://taub-zinn.net",
+    "courtOfRegistration": "West John",
+    "commercialRegisterNumber": "250152",
+    "website": "https://panisch-malaria.net",
+    "faxNumber": "+49-1318-89196876",
+    "communicationRole": "BALANCING_PROCESSES",
     "subContracted": true,
     "communicationParameters": {
       "targetAddress": {
-        "targetAddress1": "consectetur non",
-        "targetAddress2": "proident aliquip est laborum tempor",
-        "targetAddress3": "ut reprehenderit anim",
-        "targetAddress4": "do ullamco magna commodo",
-        "targetAddress5": "in"
+        "targetAddress1": "in ad sint dolor",
+        "targetAddress2": "laboris elit sit",
+        "targetAddress3": "Lorem consectetur",
+        "targetAddress4": "amet",
+        "targetAddress5": "proident veniam ullamco incididunt consectetur"
       },
       "certificateIssuer": {
-        "certificateIssuer1": "ad",
-        "certificateIssuer2": "Excepteur aliquip esse",
-        "certificateIssuer3": "Excepteur deserunt labore ipsum",
-        "certificateIssuer4": "quis officia laboris in nisi",
-        "certificateIssuer5": "cupidatat voluptate"
+        "certificateIssuer1": "aute reprehenderit mollit ea fugiat",
+        "certificateIssuer2": "enim",
+        "certificateIssuer3": "tempor commodo pariatur elit labore",
+        "certificateIssuer4": "dolore mollit velit nisi",
+        "certificateIssuer5": "mollit commodo ex ut sit"
       },
       "certificateUser": {
-        "certificateUser1": "consequat fugiat laborum nulla",
-        "certificateUser2": "in Ut sit",
-        "certificateUser3": "fugiat in consectetur sit enim",
-        "certificateUser4": "do aliquip consectetur et anim",
-        "certificateUser5": "in incididunt"
+        "certificateUser1": "ut amet irure occaecat",
+        "certificateUser2": "amet officia Duis ut cupidatat",
+        "certificateUser3": "officia incididunt",
+        "certificateUser4": "enim ea ad eu quis",
+        "certificateUser5": "mollit non dolor aliquip ullamco"
       }
     },
-    "meteringPointOperatorAttribute": "DEFAULT_METERING_POINT_OPERATOR",
+    "meteringPointOperatorAttribute": "COMPETITIVE_METERING_POINT_OPERATOR",
     "bankAccount": [
       {
-        "purposeOfUse": "BV_PAYMENT_UNLOCK_BILLING",
-        "iban": "NL27WKVR9008005208",
-        "accountHolder": "Jonah Wollenberg",
-        "bic": "FTBYTNS0",
-        "creditInstitution": "Maczey-Kaiser"
+        "purposeOfUse": "BV_PAYMENT_NNA",
+        "iban": "QA06PKKJ214554B90R218RY87U6N5",
+        "accountHolder": "Carlo Roba",
+        "bic": "GQKLSSO0",
+        "creditInstitution": "Busse, Sischka und Henkel"
       }
     ],
     "reachability": [
       {
-        "availability": "WEDNESDAY",
-        "time": "ullamco"
+        "availability": "MONDAY",
+        "time": "reprehenderit qui"
       }
     ],
-    "ipAddress": "bef9:32ed:c3b6:ca84:56db:b6ce:bb0f:80cb",
+    "ipAddress": "34.116.184.248",
     "ipRange": {
-      "lowerLimit": "238.171.90.63",
-      "upperLimit": "27.135.254.118"
+      "lowerLimit": "f13a:fc7e:3f85:9adf:7bba:3eff:f8cf:3a6d",
+      "upperLimit": "187.236.65.252"
     },
-    "assignmentFrom": "1892-03-23T08:57:36.0Z",
-    "assignmentTo": "1954-08-16T01:17:34.0Z",
-    "balancingGroup": "dolor",
-    "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_EEG",
+    "assignmentFrom": "1967-05-13T05:39:31.0Z",
+    "assignmentTo": "1928-10-27T12:34:55.0Z",
+    "balancingGroup": "anim proident exercitation pariatur qui",
+    "balancingGroupPurpose": "CONSUMING_MARKET_LOCATION",
     "balancingGroups": [
       {
         "boType": "BALANCING_GROUP",
         "structureVersion": "1",
-        "designation": "Duis exercitation",
-        "priority": 10,
-        "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_EEG"
+        "designation": "aliqua ea dolor officia",
+        "priority": 6,
+        "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_CHP"
       }
     ]
   },
-  "providerName": "incididunt Ut officia elit ut",
-  "applicableFrom": "1950-08-07T06:09:58.0Z",
-  "remark": "et Ut proident aliqua fugiat",
-  "designation": "minim esse consectetur amet",
+  "providerName": "Excepteur cillum in",
+  "applicableFrom": "1895-04-16T16:58:05.0Z",
+  "remark": "elit",
+  "designation": "dolore Excepteur non minim",
   "energyMix": {
     "share": [
       {
-        "generationType": "CHP",
-        "sharePercent": 66
+        "generationType": "OTHER_EEG",
+        "sharePercent": 18.5
       }
     ],
     "nuclearWaste": 18.25,
-    "remark": "magna sed ea aliqua",
-    "designation": "cupidatat aute",
-    "co2Emission": 12,
-    "energyType": "WATER",
-    "energyMixNumber": 4,
-    "validityYear": 2030,
-    "isInEcoTopTen": false,
+    "remark": "nisi",
+    "designation": "ut amet adipisicing",
+    "co2Emission": 17,
+    "energyType": "DISTRICT_HEATING",
+    "energyMixNumber": 6,
+    "validityYear": 2025,
+    "isInEcoTopTen": true,
     "ecoLabel": [
-      "OK_POWER"
+      "GREEN_GAS"
     ],
     "ecoCertificates": [
-      "LGA"
+      "TUEV_SUED"
     ],
-    "website": "ullamco sed"
+    "website": "et adipisicing laboris"
   },
   "customerTypes": [
-    "STREET_LIGHTING"
+    "STORAGE_HEATING"
   ],
-  "numberOfRegisters": "TWO_TARIFF",
-  "sector": "DISTRICT_HEATING",
+  "numberOfRegisters": "SINGLE_TARIFF",
+  "sector": "LOCAL_HEATING",
   "tariffAttributes": [
-    "HEATING_ELECTRICITY"
+    "FIXED_PRICE"
   ],
   "tariffCategory": "SPECIAL_TARIFF",
   "contractConditions": {
     "gridAccessPayer": "CUSTOMER",
-    "gridAccessContract": "SUPPLIER_GRID_OPERATOR",
+    "gridAccessContract": "CUSTOMER_GRID_OPERATOR",
     "gridAccessBilling": {
-      "timeUnit": "WEEK",
-      "duration": 0,
-      "startDate": "1890-12-26T01:44:24.0Z",
-      "endDate": "1921-02-11T19:14:16.0Z",
-      "unit": "YEAR",
-      "readingPeriod": "792354",
-      "billingPeriod": "642681",
-      "periodText": "tempor irure minim",
-      "periodId": 5
+      "timeUnit": "HOUR",
+      "duration": 2,
+      "startDate": "1910-10-28T03:55:48.0Z",
+      "endDate": "1914-09-30T01:59:25.0Z",
+      "unit": "DAY",
+      "readingPeriod": "668796",
+      "billingPeriod": "264668",
+      "periodText": "occaecat commodo sunt",
+      "periodId": 7
     },
     "includesSingularlyUsedEquipment": true,
-    "gridAccessBillingBasis": "DEVIATING_BASIS",
-    "gridAccessBillingVariant": "ENERGY_PRICE_BASE_PRICE",
-    "householdCustomer": false,
-    "billingViaNna": true,
+    "gridAccessBillingBasis": "DELIVERY_NOTE",
+    "gridAccessBillingVariant": "ENERGY_PRICE_POWER_PRICE",
+    "householdCustomer": true,
+    "billingViaNna": false,
     "municipalDiscount": {
-      "value": 17.75,
-      "unit": "culpa ut voluptate dolor occaecat",
-      "typeValue": "adipisicing do cillum ut",
-      "assessmentBase": 10.75
+      "value": 16.25,
+      "unit": "exercitation Excepteur incididunt eiusmod magna",
+      "typeValue": "cupidatat eiusmod et occaecat Duis",
+      "assessmentBase": 20
     },
-    "billingYearStart": "1965-06-04T11:27:25.0Z",
-    "nextGridAccessBilling": "5372",
+    "billingYearStart": "1936-03-12T01:10:42.0Z",
+    "nextGridAccessBilling": "8106",
     "billingInterval": 2,
-    "gridAccessBillingInterval": 1,
+    "gridAccessBillingInterval": 3,
     "plannedScheduledReading": {
-      "timeUnit": "SECOND",
-      "duration": 10,
-      "startDate": "1910-06-19T23:15:33.0Z",
-      "endDate": "1919-01-12T05:28:31.0Z",
-      "unit": "MINUTE",
-      "readingPeriod": "806455",
-      "billingPeriod": "617551",
-      "periodText": "consectetur sunt ut",
-      "periodId": 8
+      "timeUnit": "HALF_YEAR",
+      "duration": 6,
+      "startDate": "1926-09-17T14:10:06.0Z",
+      "endDate": "1926-04-18T05:26:54.0Z",
+      "unit": "DAY",
+      "readingPeriod": "711672",
+      "billingPeriod": "167184",
+      "periodText": "laboris",
+      "periodId": 5
     },
-    "msbCommissioning": "CONTRACT_TO_MSB",
+    "msbCommissioning": "CONTRACT_TERMINATION_MSB",
     "terminationNotice": {
-      "timeUnit": "DAY",
-      "duration": 0,
-      "startDate": "1907-07-23T03:08:26.0Z",
-      "endDate": "1945-01-16T23:04:01.0Z",
-      "unit": "WEEK",
-      "readingPeriod": "342832",
-      "billingPeriod": "117691",
-      "periodText": "laborum commodo ad ullamco",
-      "periodId": 8
-    },
-    "contractDuration": {
-      "timeUnit": "QUARTER",
-      "duration": 0,
-      "startDate": "1894-08-16T09:27:11.0Z",
-      "endDate": "1900-12-19T01:36:49.0Z",
-      "unit": "WEEK",
-      "readingPeriod": "744312",
-      "billingPeriod": "615778",
-      "periodText": "ullamco ex officia velit nisi",
+      "timeUnit": "WEEK",
+      "duration": 4,
+      "startDate": "1943-10-25T19:28:40.0Z",
+      "endDate": "1894-02-14T23:49:20.0Z",
+      "unit": "MONTH",
+      "readingPeriod": "897253",
+      "billingPeriod": "807674",
+      "periodText": "qui non",
       "periodId": 9
     },
-    "terminationDate": "laboris ad",
-    "installmentCycle": {
-      "timeUnit": "QUARTER_HOUR",
-      "duration": 0,
-      "startDate": "1961-01-19T09:02:58.0Z",
-      "endDate": "1911-02-04T16:14:34.0Z",
-      "unit": "YEAR",
-      "readingPeriod": "077275",
-      "billingPeriod": "854130",
-      "periodText": "velit esse dolor in",
-      "periodId": 4
-    },
-    "numberOfInstallments": 7,
-    "description": "esse aliquip",
-    "contractExtension": {
+    "contractDuration": {
       "timeUnit": "WEEK",
-      "duration": 6,
-      "startDate": "1920-07-08T17:43:58.0Z",
-      "endDate": "1949-08-31T12:31:05.0Z",
+      "duration": 0,
+      "startDate": "1964-01-31T05:02:25.0Z",
+      "endDate": "1933-08-21T05:50:03.0Z",
       "unit": "QUARTER",
-      "readingPeriod": "986146",
-      "billingPeriod": "655745",
-      "periodText": "consectetur elit",
+      "readingPeriod": "224566",
+      "billingPeriod": "216238",
+      "periodText": "aliqua",
+      "periodId": 9
+    },
+    "terminationDate": "in elit velit minim",
+    "installmentCycle": {
+      "timeUnit": "HOUR",
+      "duration": 8,
+      "startDate": "1923-07-31T21:08:01.0Z",
+      "endDate": "1908-10-13T04:04:09.0Z",
+      "unit": "QUARTER_HOUR",
+      "readingPeriod": "778901",
+      "billingPeriod": "766046",
+      "periodText": "aute qui in",
       "periodId": 1
+    },
+    "numberOfInstallments": 8,
+    "description": "aute consectetur dolore",
+    "contractExtension": {
+      "timeUnit": "QUARTER",
+      "duration": 2,
+      "startDate": "1935-08-31T12:12:04.0Z",
+      "endDate": "1938-02-03T04:56:35.0Z",
+      "unit": "YEAR",
+      "readingPeriod": "407496",
+      "billingPeriod": "030510",
+      "periodText": "enim proident",
+      "periodId": 3
     }
   },
-  "website": "culpa dolor aliquip est",
+  "website": "deserunt ut pariatur amet",
   "temporalValidity": {
-    "timeUnit": "DAY",
-    "duration": 10,
-    "startDate": "1929-03-08T05:10:06.0Z",
-    "endDate": "1951-07-12T14:46:24.0Z",
-    "unit": "HOUR",
-    "readingPeriod": "871957",
-    "billingPeriod": "960970",
-    "periodText": "aliquip nisi in Lorem officia",
-    "periodId": 9
+    "timeUnit": "SECOND",
+    "duration": 0,
+    "startDate": "1915-08-30T12:07:15.0Z",
+    "endDate": "1894-02-08T12:40:27.0Z",
+    "unit": "QUARTER_HOUR",
+    "readingPeriod": "473238",
+    "billingPeriod": "080476",
+    "periodText": "eu aliquip ut",
+    "periodId": 6
   }
 }

@@ -1,19 +1,19 @@
 {
   "boType": "SWITCHING_TIME_DEFINITION",
   "structureVersion": "1",
-  "beginDate": "1961-02-14T15:48:02.0Z",
-  "closingDate": "1934-09-01T08:01:37.0Z",
-  "version": "1949-10-10T18:57:47.0Z",
-  "code": "CODE_101000",
-  "necessity": "DEFINITIONS_USED",
+  "beginDate": "1892-05-01T16:15:35.0Z",
+  "closingDate": "1912-10-24T18:04:53.0Z",
+  "version": "1934-09-24T22:33:45.0Z",
+  "code": "CODE_100101",
+  "necessity": "DEFINITIONS_NOT_USED",
   "switchingTimes": [
     {
-      "code": "CODE_000101",
-      "changeTimestamp": "1961-10-19T05:35:24.0Z",
+      "code": "CODE_001010",
+      "changeTimestamp": "1945-06-27T01:05:01.0Z",
       "frequency": "ONE_TIME",
       "transmissibility": "NON_ELECTRONIC",
       "switchingAction": "POWER_OFF",
-      "configurationProduct": "in fugiat Lorem"
+      "configurationProduct": "laborum eiusmod qui voluptate"
     }
   ]
 }

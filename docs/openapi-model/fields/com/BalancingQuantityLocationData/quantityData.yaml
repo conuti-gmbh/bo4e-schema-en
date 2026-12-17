@@ -1,0 +1,8 @@
+components:
+  schemas:
+    quantityData:
+      type: array
+      items:
+        $ref: >-
+          ../../../com/BalancingQuantityQuantityData.yaml#/components/schemas/BalancingQuantityQuantityData
+      nullable: true

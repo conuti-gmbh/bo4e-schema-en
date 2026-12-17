@@ -1,143 +1,143 @@
 {
   "boType": "INVOICE",
   "structureVersion": "1",
-  "isSelfIssued": false,
-  "processingDate": "1893-06-10T22:20:23.0Z",
-  "invoiceDate": "1935-10-31T08:31:48.0Z",
-  "dueDate": "1967-05-27T22:27:38.0Z",
-  "invoiceStatus": "CANCELLED",
+  "isSelfIssued": true,
+  "processingDate": "1919-07-27T06:21:08.0Z",
+  "invoiceDate": "1957-03-27T07:01:46.0Z",
+  "dueDate": "1899-08-04T12:25:57.0Z",
+  "invoiceStatus": "ORIGINAL",
   "provisionalBillingPeriod": {
-    "timeUnit": "MONTH",
-    "duration": 7,
-    "startDate": "1939-07-23T02:21:48.0Z",
-    "endDate": "1953-02-25T03:33:37.0Z",
-    "unit": "WEEK",
-    "readingPeriod": "678358",
-    "billingPeriod": "125596",
-    "periodText": "aliquip est commodo Ut",
-    "periodId": 8
+    "timeUnit": "SECOND",
+    "duration": 3,
+    "startDate": "1953-03-18T11:27:51.0Z",
+    "endDate": "1968-12-12T22:32:34.0Z",
+    "unit": "QUARTER",
+    "readingPeriod": "122678",
+    "billingPeriod": "616261",
+    "periodText": "ad do ea Lorem",
+    "periodId": 6
   },
   "invoicePeriod": {
-    "timeUnit": "WEEK",
-    "duration": 8,
-    "startDate": "1938-11-30T16:11:04.0Z",
-    "endDate": "1902-05-19T17:05:13.0Z",
-    "unit": "WEEK",
-    "readingPeriod": "442522",
-    "billingPeriod": "948031",
-    "periodText": "dolor irure magna commodo",
-    "periodId": 8
+    "timeUnit": "SECOND",
+    "duration": 7,
+    "startDate": "1933-04-01T19:08:52.0Z",
+    "endDate": "1927-04-25T13:57:03.0Z",
+    "unit": "QUARTER_HOUR",
+    "readingPeriod": "434584",
+    "billingPeriod": "519189",
+    "periodText": "nisi Excepteur",
+    "periodId": 4
   },
-  "invoiceType": "DISCONNECTION_COMMISSIONING",
+  "invoiceType": "INTEGRATED_13TH_INVOICE",
   "isReverseCharge": false,
   "totalGrossAmount": {
-    "value": 4.5,
-    "currency": "eiusmod Duis nulla"
+    "value": 8.5,
+    "currency": "mollit minim labore ad"
   },
   "toPay": {
-    "value": 7.75,
-    "currency": "et"
+    "value": 3.25,
+    "currency": "in dolore"
   },
-  "originalInvoiceNumber": "RN_011100",
-  "referenceMessageDate": "REF_110011",
-  "referenceDocumentNumber": "DOC_011111",
-  "referencePredecessorInvoice": "RN_110110",
-  "predecessorInvoiceDate": "1911-07-18T07:56:24.0Z",
-  "priceGridOperatorCodeNumber": "in dolore amet",
-  "gridAccount": "mollit reprehenderit do nisi cillum",
+  "originalInvoiceNumber": "RN_011111",
+  "referenceMessageDate": "REF_001000",
+  "referenceDocumentNumber": "DOC_111011",
+  "referencePredecessorInvoice": "RN_111000",
+  "predecessorInvoiceDate": "1897-09-06T05:03:08.0Z",
+  "priceGridOperatorCodeNumber": "in sunt cillum",
+  "gridAccount": "ea amet sit nisi",
   "prepaid": {
-    "value": 7,
-    "currency": "officia id est irure Ut"
+    "value": 10,
+    "currency": "ut quis in"
   },
   "prepayments": [
     {
-      "value": 6,
+      "value": 8.25,
       "currency": "CT",
-      "referencePredecessorInvoice": "RN_000101",
-      "predecessorInvoiceDate": "1957-03-10T22:28:48.0Z"
+      "referencePredecessorInvoice": "RN_011101",
+      "predecessorInvoiceDate": "1906-06-04T09:08:41.0Z"
     }
   ],
   "municipalDiscount": {
-    "value": 11.5,
-    "unit": "dolore irure",
-    "typeValue": "laboris aliquip",
+    "value": 17.75,
+    "unit": "elit adipisicing",
+    "typeValue": "eiusmod nulla",
     "assessmentBase": 18.5
   },
-  "executionDate": "1897-04-19T22:20:44.0Z",
-  "specialBillingType": "INDIVIDUAL_SINGULAR",
+  "executionDate": "1902-10-26T08:36:01.0Z",
+  "specialBillingType": "CONCESSION_FEE_FORWARDED_QUANTITIES",
   "specialBillingTypes": [
-    "INDIVIDUAL_SINGULAR"
+    "CONCESSION_FEE_ATTESTATION"
   ],
   "energyDirection": "FEED_IN",
-  "balancingPeriodStart": "1928-12-07T13:12:03.0Z",
-  "gridAccessPeriodEnd": "1963-05-16T15:11:29.0Z",
+  "balancingPeriodStart": "1925-02-07T17:32:32.0Z",
+  "gridAccessPeriodEnd": "1902-02-17T13:54:28.0Z",
   "taxAmounts": [
     {
-      "taxCode": "cupidatat laborum",
-      "baseValue": 15.25,
-      "taxValue": 19.25,
-      "currency": "sit exercitation sunt velit sint",
-      "baseValuePrepaid": 10.25,
-      "taxValuePrepaid": 12.25
+      "taxCode": "Ut sint eiusmod do velit",
+      "baseValue": 10.75,
+      "taxValue": 10.75,
+      "currency": "sit nisi culpa",
+      "baseValuePrepaid": 17.25,
+      "taxValuePrepaid": 12.75
     }
   ],
   "invoicePositions": [
     {
       "individualPrice": {
-        "value": 8.25,
-        "amount": -36225342,
-        "minimumAmount": 7,
-        "maximumAmount": 7,
+        "value": 7.75,
+        "amount": 50739375,
+        "minimumAmount": 10,
+        "maximumAmount": 4,
         "unit": "CT",
-        "referenceValue": "VARH",
+        "referenceValue": "PERCENT",
         "status": "PROVISIONAL",
-        "priceType": "TRANSACTION_PRICE"
+        "priceType": "SETUP_PRICE"
       },
-      "deliveryUntil": "1934-06-07T13:52:29.0Z",
-      "deliveryFrom": "1917-07-14T12:08:53.0Z",
+      "deliveryUntil": "1940-02-20T01:59:43.0Z",
+      "deliveryFrom": "1899-05-10T06:21:50.0Z",
       "positionQuantity": {
-        "value": 2.5,
-        "unit": "YEAR",
-        "startDate": "1964-02-11T02:57:25.0Z",
-        "endDate": "1962-06-15T21:22:59.0Z"
+        "value": 4,
+        "unit": "KWT",
+        "startDate": "1900-05-23T20:02:46.0Z",
+        "endDate": "1907-09-15T05:24:22.0Z"
       },
-      "positionNumber": 10,
-      "articleNumber": "5709028563",
+      "positionNumber": 1,
+      "articleNumber": "9692115755",
       "subtotalNet": {
-        "value": 6,
-        "currency": "officia elit"
+        "value": 8.75,
+        "currency": "ut qui consequat"
       },
       "subtotalTax": {
-        "taxCode": "quis",
-        "baseValue": 13.25,
-        "taxValue": 13.5,
-        "currency": "aute reprehenderit adipisicing do eu",
-        "baseValuePrepaid": 11.5,
-        "taxValuePrepaid": 16
+        "taxCode": "irure aute consequat est",
+        "baseValue": 11,
+        "taxValue": 17,
+        "currency": "ut enim est et",
+        "baseValuePrepaid": 11.75,
+        "taxValuePrepaid": 13.75
       },
       "timeRelatedQuantity": {
-        "value": 9,
-        "unit": "METER_PER_SECOND",
-        "startDate": "1942-09-03T08:30:59.0Z",
-        "endDate": "1890-12-25T10:42:06.0Z"
+        "value": 3,
+        "unit": "Z16",
+        "startDate": "1895-08-31T18:42:18.0Z",
+        "endDate": "1948-03-23T02:56:46.0Z"
       },
       "installment": {
         "typeValue": "ADJUSTMENT_P19_ELECTRICITY_NEV",
-        "percent": 15.25
+        "percent": 20
       },
       "surcharge": {
-        "typeValue": "EQUIPMENT_P19_ELECTRICITY_NEV",
-        "percent": 18.25
+        "typeValue": "ADJUSTMENT_FLAT_RATE_GRID_FEE_REDUCTION_P14A_ENWG_AT_LEVEL_OF_NNE",
+        "percent": 10.75
       },
       "municipalDiscount": {
-        "value": 12.75,
-        "unit": "proident dolor Lorem",
-        "typeValue": "dolor",
-        "assessmentBase": 18.5
+        "value": 14.5,
+        "unit": "reprehenderit proident in cupidatat eiusmod",
+        "typeValue": "labore laborum anim",
+        "assessmentBase": 16.5
       },
-      "totalSurchargeDiscountAmount": 17.5,
-      "correctionFactor": 11.5,
-      "executionDate": "1945-07-31T22:40:22.0Z"
+      "totalSurchargeDiscountAmount": 14.75,
+      "correctionFactor": 10.5,
+      "executionDate": "1915-05-04T03:14:15.0Z"
     }
   ]
 }

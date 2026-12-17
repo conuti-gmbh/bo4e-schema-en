@@ -200,6 +200,18 @@
       "items": {
         "$ref": "../bo/SumTimeSeries.schema.json"
       }
+    },
+    "BALANCING_QUANTITY": {
+      "type": "array",
+      "items": {
+        "$ref": "../bo/BalancingQuantity.schema.json"
+      }
+    },
+    "NOMINATION": {
+      "type": "array",
+      "items": {
+        "$ref": "../bo/Nomination.schema.json"
+      }
     }
   }
 }

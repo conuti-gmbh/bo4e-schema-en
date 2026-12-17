@@ -1,0 +1,11 @@
+components:
+  schemas:
+    CapacityType:
+      title: CapacityType
+      type: string
+      enum:
+        - INTERRUPTIBLE_CAPACITY
+        - FIRM_CAPACITY_WITHOUT_DAY_AHEAD
+        - FIRM_DAY_AHEAD_CAPACITY
+        - LOWER_LIMIT_RENOMINATION_RESTRICTION
+        - UPPER_LIMIT_RENOMINATION_RESTRICTION

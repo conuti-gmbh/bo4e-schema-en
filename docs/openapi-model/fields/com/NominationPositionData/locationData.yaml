@@ -1,0 +1,8 @@
+components:
+  schemas:
+    locationData:
+      type: array
+      items:
+        $ref: >-
+          ../../../com/NominationLocationData.yaml#/components/schemas/NominationLocationData
+      nullable: true

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema-en/main/schemas/v1/com/BalancingQuantityQuantityData.schema.json",
+  "title": "BalancingQuantityQuantityData",
+  "type": "object",
+  "properties": {
+    "energyDirection": {
+      "$ref": "../enum/EnergyDirection.schema.json"
+    },
+    "quantitySpecification": {
+      "$ref": "../enum/QuantitySpecification.schema.json"
+    },
+    "value": {
+      "type": "number"
+    },
+    "unit": {
+      "$ref": "../enum/QuantityUnit.schema.json"
+    },
+    "timeSeriesType": {
+      "$ref": "../enum/TimeSeriesType.schema.json"
+    },
+    "measurementValueStatus": {
+      "$ref": "../enum/MeasurementValueStatus.schema.json"
+    },
+    "dailyBand": {
+      "type": "boolean"
+    },
+    "balancingMethod": {
+      "$ref": "../enum/BalancingMethod.schema.json"
+    },
+    "startDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "endDate": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

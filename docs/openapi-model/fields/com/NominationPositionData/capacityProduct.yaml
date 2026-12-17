@@ -1,0 +1,7 @@
+components:
+  schemas:
+    capacityProduct:
+      type: array
+      items:
+        $ref: ../../../enum/CapacityProduct.yaml#/components/schemas/CapacityProduct
+      nullable: true

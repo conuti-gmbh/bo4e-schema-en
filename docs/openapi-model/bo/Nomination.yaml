@@ -1,0 +1,23 @@
+components:
+  schemas:
+    Nomination:
+      title: Nomination
+      type: object
+      required:
+        - boTyp
+        - versionStruktur
+      example:
+        $ref: >-
+          https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema-en/main/docs/examples/bo/Nomination.json
+      properties:
+        boType:
+          $ref: ../fields/bo/Nomination/boType.yaml#/components/schemas/boType
+        structureVersion:
+          $ref: >-
+            ../fields/bo/Nomination/structureVersion.yaml#/components/schemas/structureVersion
+        validityDuration:
+          $ref: >-
+            ../fields/bo/Nomination/validityDuration.yaml#/components/schemas/validityDuration
+        positionData:
+          $ref: >-
+            ../fields/bo/Nomination/positionData.yaml#/components/schemas/positionData

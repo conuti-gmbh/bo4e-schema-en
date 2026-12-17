@@ -309,3 +309,12 @@ components:
         allocationListCompletionDate:
           $ref: >-
             ../fields/cdoc/TransactionData/allocationListCompletionDate.yaml#/components/schemas/allocationListCompletionDate
+        clearingNumber:
+          $ref: >-
+            ../fields/cdoc/TransactionData/clearingNumber.yaml#/components/schemas/clearingNumber
+        nominationReference:
+          $ref: >-
+            ../fields/cdoc/TransactionData/nominationReference.yaml#/components/schemas/nominationReference
+        processingTimestamp:
+          $ref: >-
+            ../fields/cdoc/TransactionData/processingTimestamp.yaml#/components/schemas/processingTimestamp

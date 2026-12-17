@@ -1,0 +1,13 @@
+components:
+  schemas:
+    CapacityProduct:
+      title: CapacityProduct
+      type: string
+      enum:
+        - SUM_FIRM_CAPACITY_PRODUCTS
+        - FREELY_ALLOCABLE_CAPACITY
+        - CONDITIONALLY_FIRM_FREELY_ALLOCABLE_CAPACITY
+        - RESTRICTED_ALLOCABLE_CAPACITY
+        - DYNAMICALLY_ALLOCABLE_CAPACITY
+        - TEMPERATURE_DEPENDENT_CAPACITY
+        - INTERRUPTIBLE_CAPACITY

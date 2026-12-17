@@ -348,6 +348,16 @@
     "allocationListCompletionDate": {
       "type": "string",
       "format": "date-time"
+    },
+    "clearingNumber": {
+      "type": "string"
+    },
+    "nominationReference": {
+      "type": "string"
+    },
+    "processingTimestamp": {
+      "type": "string",
+      "format": "date-time"
     }
   }
 }

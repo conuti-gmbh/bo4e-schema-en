@@ -1,75 +1,75 @@
 {
   "boType": "PRICE_SHEET",
   "structureVersion": "1",
-  "designation": "ullamco mollit",
+  "designation": "non amet",
   "validity": {
-    "timeUnit": "YEAR",
-    "duration": 0,
-    "startDate": "1897-10-19T08:37:52.0Z",
-    "endDate": "1919-09-26T02:57:58.0Z",
-    "unit": "WEEK",
-    "readingPeriod": "402540",
-    "billingPeriod": "718500",
-    "periodText": "minim officia quis dolore",
-    "periodId": 6
+    "timeUnit": "HOUR",
+    "duration": 7,
+    "startDate": "1937-09-06T02:55:49.0Z",
+    "endDate": "1892-11-22T08:58:41.0Z",
+    "unit": "MINUTE",
+    "readingPeriod": "486155",
+    "billingPeriod": "899756",
+    "periodText": "cillum pariatur",
+    "periodId": 9
   },
   "priceStatus": "FINAL",
   "sector": "WASTEWATER",
-  "priceGridOperatorCodeNumber": "et",
-  "balancingDate": "1938-09-26T08:18:11.0Z",
-  "controlZone": "ad proident Lorem do",
-  "performanceType": "BASE_PRICE",
-  "notUsed": true,
+  "priceGridOperatorCodeNumber": "dolor",
+  "balancingDate": "1895-08-02T01:47:14.0Z",
+  "controlZone": "consectetur ullamco sit ut aliqua",
+  "performanceType": "REMINDER_COSTS",
+  "notUsed": false,
   "pricePositions": [
     {
-      "calculationMethod": "PRE_ZONES_BASE_PRICE",
-      "performanceType": "LOCKING",
-      "serviceDesignation": "POG_GENERATION_IMS_OPTIONAL",
+      "calculationMethod": "LOAD_PROFILE_TRANSMISSION_OR_DISTRIBUTION_GRID_LOCAL_SIGMOID",
+      "performanceType": "ABLAV_LEVY",
+      "serviceDesignation": "POG_CONSUMPTION_IMS_4K_TO_6K",
       "priceUnit": "EUR",
-      "referenceQuantity": "MW",
-      "timeBasis": "QUARTER",
+      "referenceQuantity": "KVAR",
+      "timeBasis": "YEAR",
       "tariffTime": "TZ_NT",
-      "bdewArticleNumber": "BALANCING_ENERGY_WORK",
+      "bdewArticleNumber": "ADDITIONAL_SERVICE_PARAGRAPH_35_2_1_MSBG",
       "zoningSize": "USAGE_DURATION",
-      "priceKeyMaster": "quis aute consectetur culpa",
-      "positionNumber": 8,
-      "meteringLevel": "HSP_MSP_UMSP",
-      "description": "officia veniam",
-      "descriptionFormat": "CODE",
+      "priceKeyMaster": "ipsum sint voluptate aute",
+      "positionNumber": 6,
+      "meteringLevel": "MSP",
+      "description": "nulla",
+      "descriptionFormat": "FREE_TEXT",
       "processingPeriod": {
-        "timeUnit": "SECOND",
+        "timeUnit": "DAY",
         "duration": 2,
-        "startDate": "1930-10-07T14:14:33.0Z",
-        "endDate": "1964-08-18T18:54:38.0Z",
-        "unit": "MONTH",
-        "readingPeriod": "703786",
-        "billingPeriod": "896452",
-        "periodText": "veniam Duis dolor Excepteur",
-        "periodId": 8
+        "startDate": "1942-07-07T14:10:57.0Z",
+        "endDate": "1944-02-05T01:08:12.0Z",
+        "unit": "DAY",
+        "readingPeriod": "584708",
+        "billingPeriod": "563889",
+        "periodText": "minim",
+        "periodId": 2
       },
-      "articleId": "8429827523",
+      "articleId": "7902652065",
       "surchargesDiscounts": [
         {
-          "designation": "do tempor commodo",
-          "description": "nostrud occaecat",
-          "surchargeDiscountType": "ABSOLUTE",
-          "surchargeDiscountValue": 3.75,
-          "surchargeDiscountCurrency": "EUR"
+          "designation": "labore tempor culpa nulla",
+          "description": "commodo",
+          "surchargeDiscountType": "RELATIVE",
+          "surchargeDiscountValue": 1.75,
+          "surchargeDiscountCurrency": "CT"
         }
       ],
       "priceSteps": [
         {
-          "unitPrice": 9.5,
-          "timeBasis": "YEAR",
-          "tierLimitFrom": 1,
-          "tierLimitTo": 9,
+          "unitPrice": 5.25,
+          "timeBasis": "QUARTER",
+          "tierLimitFrom": 7,
+          "tierLimitTo": 7.5,
           "sigmoidParameter": {
-            "A": 3,
-            "B": 1.75,
-            "C": 1.25,
-            "D": 1.75
+            "A": 7,
+            "B": 1.5,
+            "C": 3,
+            "D": 6.25
           },
-          "unit": "PERCENT"
+          "unit": "YEAR"
         }
       ]
     }

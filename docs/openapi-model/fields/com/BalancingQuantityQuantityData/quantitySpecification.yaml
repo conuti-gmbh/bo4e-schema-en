@@ -1,0 +1,5 @@
+components:
+  schemas:
+    quantitySpecification:
+      $ref: >-
+        ../../../enum/QuantitySpecification.yaml#/components/schemas/QuantitySpecification

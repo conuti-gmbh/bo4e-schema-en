@@ -27,3 +27,5 @@ components:
         - KWT
         - WATT_PER_SQUARE_METER
         - METER_PER_SECOND
+        - KWH_H
+        - KWH_D

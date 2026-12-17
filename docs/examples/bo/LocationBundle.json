@@ -1,35 +1,35 @@
 {
   "boType": "LOCATION_BUNDLE",
   "structureVersion": "1",
-  "locationBundleStructureId": "03606523785",
-  "locationBundleNumber": 80912307,
+  "locationBundleStructureId": "22679117975",
+  "locationBundleNumber": 38388067,
   "standardizedLocationBundleStructure": false,
-  "dataQuality": "NO_DATA_EXPECTED",
+  "dataQuality": "EXPECTED_DATA",
   "validityPeriod": {
-    "timeUnit": "QUARTER_HOUR",
-    "duration": 0,
-    "startDate": "1895-09-01T16:37:08.0Z",
-    "endDate": "1903-12-14T22:54:38.0Z",
-    "unit": "HOUR",
-    "readingPeriod": "972638",
-    "billingPeriod": "174399",
-    "periodText": "ullamco",
-    "periodId": 9
+    "timeUnit": "SECOND",
+    "duration": 6,
+    "startDate": "1914-04-16T14:10:53.0Z",
+    "endDate": "1890-08-14T08:27:38.0Z",
+    "unit": "MINUTE",
+    "readingPeriod": "076093",
+    "billingPeriod": "596755",
+    "periodText": "consequat tempor",
+    "periodId": 2
   },
   "assignmentObjectCode": [
     {
-      "referenceLocationType": "MALO",
-      "referenceLocationId": "38328496354",
-      "upstreamLocationType": "MALO",
-      "upstreamLocationId": "60214676319",
+      "referenceLocationType": "CONTROLLABLE_RESOURCE",
+      "referenceLocationId": "01823848033",
+      "upstreamLocationType": "TRANCHE",
+      "upstreamLocationId": "78897616052",
       "objectCode": [
         {
-          "objectCode": "CODE_101011",
-          "locationBundleNumber": 10
+          "objectCode": "CODE_001110",
+          "locationBundleNumber": 6
         }
       ],
       "referenceMarketLocationTechnicalResource": [
-        "82683650808"
+        "75857387110"
       ]
     }
   ]

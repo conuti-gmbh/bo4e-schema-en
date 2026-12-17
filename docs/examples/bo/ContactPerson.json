@@ -1,12 +1,12 @@
 {
   "boType": "CONTACT_PERSON",
   "structureVersion": "1",
-  "lastName": "Hohnheiser",
-  "eMailAddress": "Leon_Adam@hotmail.com",
+  "lastName": "Stahl",
+  "eMailAddress": "Max_Schilling@hotmail.com",
   "phoneNumbers": [
     {
-      "numberType": "DEPARTMENT_FAX",
-      "phoneNumber": "(0054) 766744085"
+      "numberType": "MOBILE_NUMBER",
+      "phoneNumber": "(0955) 106554746"
     }
   ]
 }

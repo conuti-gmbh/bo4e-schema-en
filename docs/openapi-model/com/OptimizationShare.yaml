@@ -1,0 +1,12 @@
+components:
+  schemas:
+    OptimizationShare:
+      title: OptimizationShare
+      type: object
+      properties:
+        optimizationShareType:
+          $ref: >-
+            ../fields/com/OptimizationShare/optimizationShareType.yaml#/components/schemas/optimizationShareType
+        percentage:
+          $ref: >-
+            ../fields/com/OptimizationShare/percentage.yaml#/components/schemas/percentage

@@ -1,0 +1,4 @@
+components:
+  schemas:
+    percentage:
+      type: number

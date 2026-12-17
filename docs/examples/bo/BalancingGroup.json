@@ -1,7 +1,7 @@
 {
   "boType": "BALANCING_GROUP",
   "structureVersion": "1",
-  "designation": "in ut",
-  "priority": 2,
-  "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_EEG"
+  "designation": "fugiat ut ipsum in",
+  "priority": 1,
+  "balancingGroupPurpose": "CONSUMING_MARKET_LOCATION"
 }

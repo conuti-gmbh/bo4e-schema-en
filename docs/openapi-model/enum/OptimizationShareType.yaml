@@ -1,0 +1,9 @@
+components:
+  schemas:
+    OptimizationShareType:
+      title: OptimizationShareType
+      type: string
+      enum:
+        - OPTIMIZATION_SHARE_WEEKDAY
+        - OPTIMIZATION_SHARE_TEMPERATURE
+        - OPTIMIZATION_SHARE_OTHER

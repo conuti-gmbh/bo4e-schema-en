@@ -1,0 +1,7 @@
+components:
+  schemas:
+    identification:
+      type: array
+      items:
+        $ref: ../../../com/Identification.yaml#/components/schemas/Identification
+      nullable: true

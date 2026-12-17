@@ -1,0 +1,8 @@
+components:
+  schemas:
+    deliveryPositionCharacterization:
+      type: array
+      items:
+        $ref: >-
+          ../../../enum/DeliveryPositionCharacterization.yaml#/components/schemas/DeliveryPositionCharacterization
+      nullable: true

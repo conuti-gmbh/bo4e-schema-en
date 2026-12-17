@@ -1,33 +1,33 @@
 {
   "boType": "AD_HOC_CONTROL_CHANNEL",
   "structureVersion": "1",
-  "configurationProduct": "33101747933462",
+  "configurationProduct": "90020772688848",
   "targetAddress": {
-    "targetAddress1": "fugiat Duis",
-    "targetAddress2": "eiusmod non pariatur sit",
-    "targetAddress3": "exercitation quis laborum fugiat elit",
-    "targetAddress4": "qui ad irure nisi mollit",
-    "targetAddress5": "qui"
+    "targetAddress1": "consequat enim",
+    "targetAddress2": "ullamco quis anim",
+    "targetAddress3": "quis",
+    "targetAddress4": "Lorem dolore ut ipsum",
+    "targetAddress5": "adipisicing dolor Ut"
   },
   "issuer": {
-    "issuer1": "magna in tempor",
-    "issuer2": "Ut",
-    "issuer3": "consectetur proident sed ad officia",
-    "issuer4": "id",
-    "issuer5": "culpa incididunt quis"
+    "issuer1": "in minim",
+    "issuer2": "in",
+    "issuer3": "ut sint Ut",
+    "issuer4": "est sint Duis",
+    "issuer5": "consectetur"
   },
   "certificateUser": {
-    "certificateUser1": "ad enim ex aliqua elit",
-    "certificateUser2": "tempor laborum non dolore",
-    "certificateUser3": "dolor",
-    "certificateUser4": "id nulla culpa",
-    "certificateUser5": "consectetur dolor"
+    "certificateUser1": "consequat",
+    "certificateUser2": "aliquip sit consequat",
+    "certificateUser3": "aliquip aute sint sed",
+    "certificateUser4": "eu aute quis incididunt Excepteur",
+    "certificateUser5": "esse"
   },
   "IpAddressClsDevice": {
-    "IpAddressClsDevice1": "in labore",
-    "IpAddressClsDevice2": "eu magna",
-    "IpAddressClsDevice3": "dolore ut consequat Lorem qui",
-    "IpAddressClsDevice4": "consectetur dolore",
-    "IpAddressClsDevice5": "sint laborum ex aliqua elit"
+    "IpAddressClsDevice1": "Duis ipsum irure eiusmod",
+    "IpAddressClsDevice2": "tempor consectetur exercitation",
+    "IpAddressClsDevice3": "dolore dolore officia exercitation",
+    "IpAddressClsDevice4": "qui tempor anim ipsum officia",
+    "IpAddressClsDevice5": "ad irure dolor"
   }
 }

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema-en/main/schemas/v1/com/OptimizationShare.schema.json",
+  "title": "OptimizationShare",
+  "type": "object",
+  "properties": {
+    "optimizationShareType": {
+      "$ref": "../enum/OptimizationShareType.schema.json"
+    },
+    "percentage": {
+      "type": "number"
+    }
+  }
+}

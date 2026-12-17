@@ -1,45 +1,45 @@
 {
   "boType": "BUSINESS_PARTNER",
   "structureVersion": "1",
-  "salutation": "Prof. Dr.",
-  "name1": "Swillims",
-  "name2": "Sönke",
-  "name3": "amet sunt do in ad",
-  "name4": "nostrud velit incididunt pariatur elit",
-  "vatId": "DE100110011",
-  "creditorId": "228878",
-  "emailAddress": "Till.Meloni82@gmail.com",
-  "website": "https://sachlich-klinge.net",
+  "salutation": "Dr.",
+  "name1": "Friedmann",
+  "name2": "Samuel",
+  "name3": "dolor nostrud ex aute",
+  "name4": "eiusmod do in nostrud",
+  "vatId": "DE110100010",
+  "creditorId": "148853",
+  "emailAddress": "Aliyah15@hotmail.com",
+  "website": "https://ausgelassen-sekunde.ch/",
   "commercialClassification": true,
-  "commercialRegisterNumber": "979691",
-  "courtOfRegistration": "Loganland",
+  "commercialRegisterNumber": "936735",
+  "courtOfRegistration": "Michellescheid",
   "partnerAddress": {
-    "postalCode": "95804",
-    "city": "Süd Andrea",
-    "street": "Karl-Krekeler-Str.",
-    "houseNumber": "90b",
-    "poBox": "anim ad",
-    "addressSupplement": "id",
-    "coSupplement": "incididunt sed",
-    "countryCode": "MX",
-    "district": "Scharfscheid",
+    "postalCode": "63867",
+    "city": "Nord Andreaburg",
+    "street": "Peschstr.",
+    "houseNumber": "33c",
+    "poBox": "sed ea eiusmod",
+    "addressSupplement": "nulla",
+    "coSupplement": "nulla dolore do",
+    "countryCode": "SE",
+    "district": "Doriandorf",
     "additionalInformation": {
-      "supplement1": "reprehenderit",
-      "supplement2": "esse",
-      "supplement3": "elit est fugiat aliquip",
-      "supplement4": "Excepteur",
-      "supplement5": "proident velit ut dolore non"
+      "supplement1": "exercitation enim aliquip",
+      "supplement2": "anim deserunt sed esse",
+      "supplement3": "amet sint esse irure sunt",
+      "supplement4": "enim mollit commodo sint dolore",
+      "supplement5": "tempor consectetur adipisicing"
     }
   },
-  "externalCustomerNumberSupplier": "776043",
+  "externalCustomerNumberSupplier": "250694",
   "externalReferences": [
     {
-      "externalReferenceName": "Kundennummer beim Lieferanten",
-      "externalReferenceValue": "0204977622"
+      "externalReferenceName": "Kundennummer beim Altlieferanten",
+      "externalReferenceValue": "2340194706"
     }
   ],
   "businessPartnerRole": [
-    "PROPERTY_MANAGER"
+    "CORRESPONDENCE_RECIPIENT"
   ],
   "contactChannel": [
     "EMAIL"
@@ -47,12 +47,12 @@
   "contactPerson": {
     "boType": "CONTACT_PERSON",
     "structureVersion": "1",
-    "lastName": "Uibel",
-    "eMailAddress": "Jessy.Riester@yahoo.com",
+    "lastName": "Schwerdtner",
+    "eMailAddress": "Rasmus57@hotmail.com",
     "phoneNumbers": [
       {
-        "numberType": "COLLECTIVE_FAX",
-        "phoneNumber": "+49-4627-83460179"
+        "numberType": "PHONE_EXTENSION",
+        "phoneNumber": "(04958) 8609145"
       }
     ]
   }

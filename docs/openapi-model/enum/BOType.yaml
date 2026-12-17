@@ -53,3 +53,5 @@ components:
         - USAGE_PERIOD
         - TARIFF_INFO
         - SUM_TIME_SERIES
+        - BALANCING_QUANTITY
+        - NOMINATION

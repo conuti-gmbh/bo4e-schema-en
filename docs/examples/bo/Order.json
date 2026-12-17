@@ -1,165 +1,165 @@
 {
   "boType": "ORDER",
   "structureVersion": "1",
-  "executionDate": "1947-07-20T22:49:48.0Z",
-  "completionDate": "1911-05-17T17:01:50.0Z",
-  "startDate": "1943-09-05T10:09:12.0Z",
-  "endDate": "1910-12-04T02:41:35.0Z",
+  "executionDate": "1949-08-29T15:38:50.0Z",
+  "completionDate": "1914-12-12T18:25:45.0Z",
+  "startDate": "1956-03-30T23:32:18.0Z",
+  "endDate": "1938-09-28T15:25:04.0Z",
   "sector": "WASTEWATER",
   "deliveryAddress": {
-    "postalCode": "08072",
-    "city": "Steffenstadt",
-    "street": "Kreuzkamp",
-    "houseNumber": "90c",
-    "poBox": "reprehenderit magna commodo anim",
-    "addressSupplement": "est officia dolor Lorem",
-    "coSupplement": "enim dolore aute",
-    "countryCode": "CM",
-    "district": "Ost Tyronland",
+    "postalCode": "92060",
+    "city": "Brandenburg an der Havel",
+    "street": "Peter-Neuenheuser-Str.",
+    "houseNumber": "2",
+    "poBox": "exercitation in",
+    "addressSupplement": "eu sunt",
+    "coSupplement": "labore commodo fugiat ad cupidatat",
+    "countryCode": "LB",
+    "district": "Reichelscheid",
     "additionalInformation": {
-      "supplement1": "nostrud Ut deserunt",
-      "supplement2": "consectetur enim cupidatat id",
-      "supplement3": "dolor",
-      "supplement4": "ullamco eu irure",
-      "supplement5": "anim consectetur"
+      "supplement1": "irure voluptate sed",
+      "supplement2": "aliquip",
+      "supplement3": "occaecat deserunt veniam",
+      "supplement4": "fugiat nulla sint in",
+      "supplement5": "id dolor dolore"
     }
   },
-  "marketLocationId": "01319028741",
+  "marketLocationId": "92204915829",
   "minimumPrice": {
-    "value": 8.75,
-    "amount": 7929308,
-    "minimumAmount": 4,
-    "maximumAmount": 6,
+    "value": 8.25,
+    "amount": -50833008,
+    "minimumAmount": 9,
+    "maximumAmount": 4,
     "unit": "CT",
-    "referenceValue": "KWT",
-    "status": "FINAL",
-    "priceType": "SETUP_PRICE"
+    "referenceValue": "WATT_PER_SQUARE_METER",
+    "status": "PROVISIONAL",
+    "priceType": "OPERATING_PRICE"
   },
   "maximumPrice": {
-    "value": 7.25,
-    "amount": 66277697,
-    "minimumAmount": 2,
-    "maximumAmount": 7,
-    "unit": "EUR",
-    "referenceValue": "VARH",
-    "status": "FINAL",
-    "priceType": "SETUP_PRICE"
+    "value": 2.25,
+    "amount": -86494238,
+    "minimumAmount": 8,
+    "maximumAmount": 2,
+    "unit": "CT",
+    "referenceValue": "CUBIC_METER",
+    "status": "PROVISIONAL",
+    "priceType": "OPERATING_PRICE"
   },
-  "energyDirection": "FEED_OUT",
-  "calculationPrice": 5.75,
-  "totalSum": 10.5,
-  "postponedDeregistrationDate": "1960-11-22T09:20:56.0Z",
-  "resolutionTimestamp": "1943-09-20T01:21:39.0Z",
+  "energyDirection": "FEED_IN",
+  "calculationPrice": 4.25,
+  "totalSum": 18.5,
+  "postponedDeregistrationDate": "1899-06-24T15:41:01.0Z",
+  "resolutionTimestamp": "1945-11-18T13:29:55.0Z",
   "deliveryAddressOldDevices": {
     "boType": "BUSINESS_PARTNER",
     "structureVersion": "1",
-    "salutation": "Dr.",
-    "name1": "Bloch",
-    "name2": "Gregor",
-    "name3": "cillum adipisicing nostrud nisi in",
-    "name4": "consectetur minim exercitation laboris dolore",
-    "vatId": "DE000011111",
-    "creditorId": "196198",
-    "emailAddress": "Ann.Beckmann18@yahoo.com",
-    "website": "https://wahrhaftig-fisch.ch",
-    "commercialClassification": true,
-    "commercialRegisterNumber": "176079",
-    "courtOfRegistration": "Spöttelstadt",
+    "salutation": "Herr",
+    "name1": "Vogel",
+    "name2": "Linus",
+    "name3": "tempor nisi",
+    "name4": "ad incididunt dolore",
+    "vatId": "DE000001001",
+    "creditorId": "015532",
+    "emailAddress": "Luiz79@gmail.com",
+    "website": "https://dominant-krankheiten.name",
+    "commercialClassification": false,
+    "commercialRegisterNumber": "241541",
+    "courtOfRegistration": "Theascheid",
     "partnerAddress": {
-      "postalCode": "84584",
-      "city": "Süd Skyland",
-      "street": "Rudolf-Stracke-Str.",
-      "houseNumber": "41a",
-      "poBox": "nisi et Lorem",
-      "addressSupplement": "Excepteur ex consequat aute",
-      "coSupplement": "sit proident exercitation",
-      "countryCode": "LS",
-      "district": "Kutscherauerland",
+      "postalCode": "36865",
+      "city": "Rheine",
+      "street": "Hitdorfer Str.",
+      "houseNumber": "97a",
+      "poBox": "pariatur laboris ullamco Lorem",
+      "addressSupplement": "laborum culpa ut",
+      "coSupplement": "fugiat",
+      "countryCode": "SK",
+      "district": "Bad Alenastadt",
       "additionalInformation": {
-        "supplement1": "Lorem",
-        "supplement2": "adipisicing quis cillum eiusmod",
-        "supplement3": "aliqua sunt Lorem",
-        "supplement4": "enim proident reprehenderit elit incididunt",
-        "supplement5": "Lorem esse"
+        "supplement1": "sit ut velit",
+        "supplement2": "sit ea ad dolor proident",
+        "supplement3": "minim elit eu",
+        "supplement4": "pariatur minim",
+        "supplement5": "laborum nisi sunt"
       }
     },
-    "externalCustomerNumberSupplier": "212783",
+    "externalCustomerNumberSupplier": "435175",
     "externalReferences": [
       {
         "externalReferenceName": "Kundennummer beim Lieferanten",
-        "externalReferenceValue": "8474264247"
+        "externalReferenceValue": "6952733099"
       }
     ],
     "businessPartnerRole": [
-      "PROPERTY_MANAGER"
+      "PROSPECT"
     ],
     "contactChannel": [
-      "SMS"
+      "WRITTEN_LETTER"
     ],
     "contactPerson": {
       "boType": "CONTACT_PERSON",
       "structureVersion": "1",
-      "lastName": "Schley",
-      "eMailAddress": "Lisa.Moedl@hotmail.com",
+      "lastName": "Byrd",
+      "eMailAddress": "Tamara.Huneke50@gmail.com",
       "phoneNumbers": [
         {
-          "numberType": "MOBILE_NUMBER",
-          "phoneNumber": "+49-6086-39186684"
+          "numberType": "COLLECTIVE_FAX",
+          "phoneNumber": "+49-697-6645014"
         }
       ]
     }
   },
-  "definitionType": "SWITCHING_TIME",
+  "definitionType": "METERING_TIME",
   "positionData": [
     {
-      "positionNumber": -76638140,
-      "offerPositionNumber": "855525",
-      "energyCapture": "NOT_CAPTURED_SEPARATELY",
-      "articleNumber": "MORE_LESS_QUANTITIES",
-      "positionAmount": "93",
-      "validFrom": "1907-06-26T17:35:45.0Z",
-      "startDate": "1950-10-20T19:33:02.0Z",
-      "endDate": "1964-09-30T23:05:21.0Z",
-      "isExisting": "7",
-      "obisNumber": "sunt ut nulla quis est",
-      "requestReason": "CONFIGURATION_UNCHANGED",
+      "positionNumber": 52024104,
+      "offerPositionNumber": "906087",
+      "energyCapture": "CAPTURED_SEPARATELY",
+      "articleNumber": "ENERGY_TAX",
+      "positionAmount": "01",
+      "validFrom": "1917-09-18T21:27:32.0Z",
+      "startDate": "1955-02-24T11:34:37.0Z",
+      "endDate": "1891-01-30T05:21:56.0Z",
+      "isExisting": "3",
+      "obisNumber": "cupidatat",
+      "requestReason": "DIRECT_CONTRACT_MSB_ACCEPTED",
       "generalInformation": {
-        "info1": "et sunt laboris",
-        "info2": "aute dolore ut",
-        "info3": "minim dolore dolore in",
-        "info4": "nisi consectetur",
-        "info5": "ad ea cillum"
+        "info1": "nostrud dolore cupidatat cillum",
+        "info2": "laboris dolore sit",
+        "info3": "nulla",
+        "info4": "in consequat",
+        "info5": "et ut"
       },
       "discrepancyInfo": {
-        "discrepancy1": "adipisicing Duis cillum",
-        "discrepancy2": "tempor",
-        "discrepancy3": "laborum Ut aliqua sit proident",
-        "discrepancy4": "est consequat irure incididunt",
-        "discrepancy5": "fugiat mollit"
+        "discrepancy1": "aute",
+        "discrepancy2": "sunt dolore cupidatat elit",
+        "discrepancy3": "esse minim eiusmod eu",
+        "discrepancy4": "culpa",
+        "discrepancy5": "enim minim irure eu et"
       },
-      "definitionType": "SWITCHING_TIME",
-      "locationId": "18286931935",
-      "meterRegister": 10,
+      "definitionType": "METERING_TIME",
+      "locationId": "64257263591",
+      "meterRegister": 5,
       "endpointAddress": {
-        "gwaManagement": "nisi eu Lorem",
-        "gwaAdminService": "non aliquip nostrud quis sint",
-        "gwaNTP": "cillum"
+        "gwaManagement": "officia exercitation",
+        "gwaAdminService": "proident veniam non reprehenderit",
+        "gwaNTP": "aute"
       },
       "certificateInformation": {
-        "uriSubCA": "dolore mollit reprehenderit dolor",
-        "commonNameCertificate": "et non aute in",
-        "serialNumberCertificate": "elit laborum amet dolor"
+        "uriSubCA": "pariatur",
+        "commonNameCertificate": "sunt commodo officia",
+        "serialNumberCertificate": "deserunt adipisicing incididunt"
       },
-      "wakeUpPort": "commodo mollit voluptate reprehenderit",
-      "apnCommunicationData": "laboris in",
+      "wakeUpPort": "ipsum exercitation velit",
+      "apnCommunicationData": "in incididunt",
       "apnCommunicationDataAccessParameters": {
-        "apnName": "minim Excepteur in sint id",
-        "user": "incididunt ut",
-        "password": "sunt nisi ut"
+        "apnName": "adipisicing",
+        "user": "do anim ex culpa",
+        "password": "voluptate enim proident magna nulla"
       }
     }
   ],
   "remarks": [
-    "Tempore occaecati architecto blanditiis natus."
+    "Magni ut rerum itaque iure."
   ]
 }

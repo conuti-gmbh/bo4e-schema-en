@@ -1,0 +1,4 @@
+components:
+  schemas:
+    value:
+      type: number

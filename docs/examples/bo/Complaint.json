@@ -1,30 +1,30 @@
 {
   "boType": "COMPLAINT",
   "structureVersion": "1",
-  "locationId": "20483498276",
-  "locationType": "MELO",
-  "obisNumber": "id consectetur",
+  "locationId": "77127841359",
+  "locationType": "TRANCHE",
+  "obisNumber": "ex est sit incididunt dolor",
   "obisNumbers": [
-    "exercitation mollit et"
+    "in"
   ],
   "measurementValueRequestPeriod": {
-    "timeUnit": "DAY",
-    "duration": 8,
-    "startDate": "1935-08-06T10:56:49.0Z",
-    "endDate": "1916-11-14T01:18:58.0Z",
+    "timeUnit": "MONTH",
+    "duration": 5,
+    "startDate": "1916-12-31T07:45:09.0Z",
+    "endDate": "1917-02-16T12:26:29.0Z",
     "unit": "QUARTER_HOUR",
-    "readingPeriod": "183621",
-    "billingPeriod": "238739",
-    "periodText": "in do",
-    "periodId": 6
+    "readingPeriod": "716911",
+    "billingPeriod": "769723",
+    "periodText": "eiusmod dolor voluptate",
+    "periodId": 4
   },
-  "complaintReason": "ROLLED_OUT_DEFINITION_IMPLAUSIBLE",
+  "complaintReason": "OVERVIEW_MISSING",
   "complaintReasonNote": {
-    "remark1": "dolor eu velit ipsum",
-    "remark2": "do aliquip Excepteur veniam",
-    "remark3": "esse",
-    "remark4": "ut",
-    "remark5": "dolore sed"
+    "remark1": "laboris ut qui",
+    "remark2": "ea esse laboris",
+    "remark3": "et",
+    "remark4": "anim ex deserunt nostrud",
+    "remark5": "magna dolore pariatur dolor labore"
   },
-  "configuration": "elit"
+  "configuration": "dolor cillum"
 }

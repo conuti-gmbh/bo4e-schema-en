@@ -2,27 +2,27 @@
   "boType": "DISCONNECTION_ORDER",
   "structureVersion": "1",
   "meetingPoint": {
-    "postalCode": "64677",
-    "city": "Neu Kira",
-    "street": "Regensburger Str.",
-    "houseNumber": "3",
-    "poBox": "qui exercitation laboris",
-    "addressSupplement": "sunt ex",
-    "coSupplement": "ipsum cillum sed",
-    "countryCode": "VU",
-    "district": "Wilhelmshaven",
+    "postalCode": "16431",
+    "city": "Senkelscheid",
+    "street": "Warnowstr.",
+    "houseNumber": "300",
+    "poBox": "nulla",
+    "addressSupplement": "reprehenderit exercitation anim",
+    "coSupplement": "dolor laboris Excepteur anim",
+    "countryCode": "AC",
+    "district": "Ost Beratburg",
     "additionalInformation": {
-      "supplement1": "voluptate incididunt pariatur non do",
-      "supplement2": "sunt dolore",
-      "supplement3": "deserunt sed",
-      "supplement4": "sed nisi",
-      "supplement5": "ut nulla veniam"
+      "supplement1": "et laborum eu cillum sint",
+      "supplement2": "aliquip id dolore ut reprehenderit",
+      "supplement3": "enim commodo dolor irure",
+      "supplement4": "aute culpa enim",
+      "supplement5": "magna"
     }
   },
-  "disconnectionOrderType": "UNLOCK",
-  "disconnectionOrderStatus": "AGREED",
-  "disconnectionOrderRejectionReason": "OTHER_ERROR",
-  "disconnectionPreventionReason": "TECHNICAL_PREVENTION_REASON",
-  "meterNumber": "ZAEHLER_111011",
-  "isOrderedByBailiff": false
+  "disconnectionOrderType": "LOCK",
+  "disconnectionOrderStatus": "NO_CHANGE_OF_DATA",
+  "disconnectionOrderRejectionReason": "ADDITIONAL_MARKET_LOCATION_AFFECTED",
+  "disconnectionPreventionReason": "ACTUAL_PREVENTION_REASON",
+  "meterNumber": "ZAEHLER_010000",
+  "isOrderedByBailiff": true
 }

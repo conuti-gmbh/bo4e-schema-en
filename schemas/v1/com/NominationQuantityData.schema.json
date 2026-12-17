@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema-en/main/schemas/v1/com/NominationQuantityData.schema.json",
+  "title": "NominationQuantityData",
+  "type": "object",
+  "properties": {
+    "energyDirection": {
+      "$ref": "../enum/EnergyDirection.schema.json"
+    },
+    "value": {
+      "type": "number"
+    },
+    "unit": {
+      "$ref": "../enum/QuantityUnit.schema.json"
+    },
+    "capacityType": {
+      "$ref": "../enum/CapacityType.schema.json"
+    }
+  }
+}

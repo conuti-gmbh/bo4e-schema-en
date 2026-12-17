@@ -1,0 +1,36 @@
+components:
+  schemas:
+    BalancingQuantityQuantityData:
+      title: BalancingQuantityQuantityData
+      type: object
+      properties:
+        energyDirection:
+          $ref: >-
+            ../fields/com/BalancingQuantityQuantityData/energyDirection.yaml#/components/schemas/energyDirection
+        quantitySpecification:
+          $ref: >-
+            ../fields/com/BalancingQuantityQuantityData/quantitySpecification.yaml#/components/schemas/quantitySpecification
+        value:
+          $ref: >-
+            ../fields/com/BalancingQuantityQuantityData/value.yaml#/components/schemas/value
+        unit:
+          $ref: >-
+            ../fields/com/BalancingQuantityQuantityData/unit.yaml#/components/schemas/unit
+        timeSeriesType:
+          $ref: >-
+            ../fields/com/BalancingQuantityQuantityData/timeSeriesType.yaml#/components/schemas/timeSeriesType
+        measurementValueStatus:
+          $ref: >-
+            ../fields/com/BalancingQuantityQuantityData/measurementValueStatus.yaml#/components/schemas/measurementValueStatus
+        dailyBand:
+          $ref: >-
+            ../fields/com/BalancingQuantityQuantityData/dailyBand.yaml#/components/schemas/dailyBand
+        balancingMethod:
+          $ref: >-
+            ../fields/com/BalancingQuantityQuantityData/balancingMethod.yaml#/components/schemas/balancingMethod
+        startDate:
+          $ref: >-
+            ../fields/com/BalancingQuantityQuantityData/startDate.yaml#/components/schemas/startDate
+        endDate:
+          $ref: >-
+            ../fields/com/BalancingQuantityQuantityData/endDate.yaml#/components/schemas/endDate

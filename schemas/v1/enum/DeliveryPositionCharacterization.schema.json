@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema-en/main/schemas/v1/enum/DeliveryPositionCharacterization.schema.json",
+  "title": "DeliveryPositionCharacterization",
+  "type": "string",
+  "enum": [
+    "ACCEPTED_GRID_OPERATOR",
+    "ACCEPTED_ADJACENT_GRID_OPERATOR",
+    "PROCESSED_GRID_OPERATOR",
+    "PROCESSED_ADJACENT_GRID_OPERATOR",
+    "CONFIRMED",
+    "NOMINATED_RECIPIENT",
+    "NOMINATED_BUSINESS_PARTNER"
+  ]
+}

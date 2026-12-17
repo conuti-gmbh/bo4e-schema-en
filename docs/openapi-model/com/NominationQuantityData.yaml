@@ -1,0 +1,18 @@
+components:
+  schemas:
+    NominationQuantityData:
+      title: NominationQuantityData
+      type: object
+      properties:
+        energyDirection:
+          $ref: >-
+            ../fields/com/NominationQuantityData/energyDirection.yaml#/components/schemas/energyDirection
+        value:
+          $ref: >-
+            ../fields/com/NominationQuantityData/value.yaml#/components/schemas/value
+        unit:
+          $ref: >-
+            ../fields/com/NominationQuantityData/unit.yaml#/components/schemas/unit
+        capacityType:
+          $ref: >-
+            ../fields/com/NominationQuantityData/capacityType.yaml#/components/schemas/capacityType

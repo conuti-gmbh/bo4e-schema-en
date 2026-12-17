@@ -2,34 +2,34 @@
   "boType": "STATUS_REPORT",
   "structureVersion": "1",
   "status": "ERROR",
-  "auditObject": "culpa",
-  "reviewDate": "1929-02-26T22:55:40.0Z",
+  "auditObject": "magna nulla consequat sit",
+  "reviewDate": "1934-06-08T11:44:52.0Z",
   "error": {
     "typeValue": "SYNTAX",
     "errorDetails": [
       {
-        "code": "SENDER_NOT_ASSIGNED",
+        "code": "RECEIVER_TUPLE_NOT_ASSIGNED",
         "cause": {
-          "document": "fugiat sunt non",
-          "message": "ad cupidatat dolor est",
-          "transaction": "sunt consequat ipsum",
+          "document": "culpa Duis ad eu in",
+          "message": "Lorem culpa in do",
+          "transaction": "laborum",
           "group": {
-            "group1": "nulla fugiat",
-            "group2": "ut"
+            "group1": "aute aliqua",
+            "group2": "velit Ut commodo nisi"
           },
-          "segment": "culpa ullamco",
+          "segment": "fugiat laborum",
           "description": {
-            "description1": "non nulla",
-            "description2": "elit labore consequat"
+            "description1": "velit cillum exercitation",
+            "description2": "sint"
           }
         },
         "description": {
-          "description1": "Lorem aliquip",
-          "description2": "minim dolor"
+          "description1": "sunt dolore elit",
+          "description2": "in"
         }
       }
     ]
   },
-  "senderReference": "fugiat",
-  "transactionReferenceNumber": "mollit sunt sed minim ut"
+  "senderReference": "in",
+  "transactionReferenceNumber": "in dolore eiusmod cupidatat sit"
 }

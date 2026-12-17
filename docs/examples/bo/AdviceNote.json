@@ -1,75 +1,75 @@
 {
   "boType": "ADVICE_NOTE",
   "structureVersion": "1",
-  "adviceNoteNumber": "3343625582",
+  "adviceNoteNumber": "5054239721",
   "adviceNoteType": "REJECTED_CLAIM",
   "toPay": {
-    "value": 8.75,
-    "currency": "ut elit"
+    "value": 9.75,
+    "currency": "aliqua ea"
   },
   "positions": [
     {
-      "invoiceNumber": "79312416721",
-      "billingDate": "1934-05-21T19:51:37.0Z",
+      "invoiceNumber": "87040487753",
+      "billingDate": "1910-08-23T05:49:15.0Z",
       "isCancellation": true,
       "isSelfIssued": true,
       "totalGross": {
-        "value": 3,
-        "currency": "Ut eu do dolor voluptate"
+        "value": 9.25,
+        "currency": "magna sunt ex dolore minim"
       },
       "toPay": {
-        "value": 7,
-        "currency": "culpa ex"
+        "value": 7.25,
+        "currency": "id voluptate anim mollit"
       },
-      "reference": "REF011000",
+      "reference": "REF010000",
       "discrepancy": [
         {
-          "discrepancyReason": "OTHER_DISCREPANCY_REASON",
-          "discrepancyReasonNote": "magna adipisicing ullamco eu",
-          "associatedInvoice": "RN101000",
-          "associatedOrder": "BEST101001",
-          "discrepancyReasonCode": "id dolor eiusmod",
-          "discrepancyReasonCodeList": "dolore ut esse laborum ipsum",
-          "missingPositions1": "magna ea aliqua Duis occaecat",
-          "missingPositions2": "eiusmod anim ullamco ut",
-          "missingPositions3": "ad in Lorem elit ullamco",
-          "missingPositions4": "dolore enim non",
-          "missingPositions5": "irure elit culpa",
-          "discrepancyReasonNote1": "laboris magna eu",
-          "discrepancyReasonNote2": "tempor veniam Excepteur adipisicing",
-          "discrepancyReasonNote3": "id mollit",
-          "discrepancyReasonNote4": "mollit minim esse",
-          "discrepancyReasonNote5": "aliquip voluptate cupidatat anim",
-          "reference": "REF000000",
+          "discrepancyReason": "PRICE_CALCULATION_RULE_INCORRECT",
+          "discrepancyReasonNote": "ut non nisi veniam est",
+          "associatedInvoice": "RN111010",
+          "associatedOrder": "BEST000110",
+          "discrepancyReasonCode": "qui",
+          "discrepancyReasonCodeList": "dolore",
+          "missingPositions1": "in",
+          "missingPositions2": "occaecat",
+          "missingPositions3": "aute",
+          "missingPositions4": "proident labore tempor officia",
+          "missingPositions5": "pariatur non irure",
+          "discrepancyReasonNote1": "qui sed et",
+          "discrepancyReasonNote2": "quis Excepteur ut",
+          "discrepancyReasonNote3": "anim",
+          "discrepancyReasonNote4": "cupidatat",
+          "discrepancyReasonNote5": "occaecat nostrud proident",
+          "reference": "REF001110",
           "installmentInvoices": [
-            "aliqua dolor"
+            "nostrud"
           ]
         }
       ],
       "positions": [
         {
-          "positionNumber": 64125106577,
+          "positionNumber": 64364251800,
           "discrepancy": [
             {
-              "discrepancyReason": "BALANCED_QUANTITY_MISSING",
-              "discrepancyReasonNote": "est proident",
-              "associatedInvoice": "RN000010",
-              "associatedOrder": "BEST000001",
-              "discrepancyReasonCode": "cupidatat id qui et",
-              "discrepancyReasonCodeList": "dolor nisi id",
-              "missingPositions1": "labore pariatur sit exercitation",
-              "missingPositions2": "et dolor labore voluptate ex",
-              "missingPositions3": "est",
-              "missingPositions4": "commodo dolore reprehenderit",
-              "missingPositions5": "consequat aliquip",
-              "discrepancyReasonNote1": "nulla",
-              "discrepancyReasonNote2": "qui incididunt officia",
-              "discrepancyReasonNote3": "velit",
-              "discrepancyReasonNote4": "ad in deserunt",
-              "discrepancyReasonNote5": "dolor sint adipisicing cillum",
-              "reference": "REF101101",
+              "discrepancyReason": "BILLING_END_NOT_EQUAL_CONTRACT_END",
+              "discrepancyReasonNote": "Duis non aute id laborum",
+              "associatedInvoice": "RN110100",
+              "associatedOrder": "BEST000111",
+              "discrepancyReasonCode": "reprehenderit et enim esse occaecat",
+              "discrepancyReasonCodeList": "Lorem nisi ex voluptate",
+              "missingPositions1": "irure cillum sed ullamco",
+              "missingPositions2": "Lorem",
+              "missingPositions3": "aliqua est eu consectetur",
+              "missingPositions4": "aliquip cupidatat nostrud est",
+              "missingPositions5": "consequat",
+              "discrepancyReasonNote1": "velit minim",
+              "discrepancyReasonNote2": "laboris qui",
+              "discrepancyReasonNote3": "tempor",
+              "discrepancyReasonNote4": "esse labore fugiat",
+              "discrepancyReasonNote5": "velit proident in est",
+              "reference": "REF010001",
               "installmentInvoices": [
-                "proident et id"
+                "commodo culpa non"
               ]
             }
           ]

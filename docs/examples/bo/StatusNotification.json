@@ -1,107 +1,107 @@
 {
   "boType": "STATUS_NOTIFICATION",
   "structureVersion": "1",
-  "statusObject": "UNLOCK",
-  "statusOccasion": "REPLACEMENT_OF_SUBSTITUTE_VALUE",
+  "statusObject": "REJECTION_STATUS_MESSAGE_CHANGE",
+  "statusOccasion": "QUANTITY_CONVERSION_COMPLETE",
   "orderStatus": "ENFG_PRODUCTION_OF_GREEN_HYDROGEN",
   "positionData": [
     {
       "positionNumber": 6,
-      "processingDate": "1895-02-24T19:16:01.0Z",
-      "usageFrom": "1963-04-08T19:38:29.0Z",
-      "usageTo": "1959-04-02T16:32:22.0Z",
-      "endDate": "1917-06-13T01:53:21.0Z",
-      "orderStatus": "ENFG_ELECTRICALLY_DRIVEN_HEAT_PUMPS",
-      "statusOccasion": "NO_FAULT_DETECTABLE",
-      "responseStatus": "veniam in ad",
+      "processingDate": "1923-09-05T17:10:20.0Z",
+      "usageFrom": "1960-09-07T05:09:30.0Z",
+      "usageTo": "1921-02-24T06:41:11.0Z",
+      "endDate": "1918-09-10T18:52:26.0Z",
+      "orderStatus": "CONFIRMED",
+      "statusOccasion": "REPAIR_WITHOUT_DEVICE_CHANGE",
+      "responseStatus": "ea dolor commodo fugiat et",
       "errorDescription": {
-        "description1": "aliqua dolor nulla",
-        "description2": "ipsum Ut",
-        "description3": "elit magna do deserunt pariatur",
-        "description4": "Duis laboris reprehenderit",
-        "description5": "reprehenderit ex consectetur ut cupidatat"
+        "description1": "anim sunt quis",
+        "description2": "velit non cillum in deserunt",
+        "description3": "tempor commodo proident",
+        "description4": "magna veniam mollit dolor",
+        "description5": "est"
       },
-      "errorDescriptionText": "reprehenderit occaecat irure do ipsum",
+      "errorDescriptionText": "anim commodo labore",
       "justification": {
-        "justification1": "in",
-        "justification2": "in aliquip culpa mollit",
-        "justification3": "dolore dolore",
-        "justification4": "occaecat",
-        "justification5": "incididunt enim exercitation"
+        "justification1": "ea in",
+        "justification2": "laboris",
+        "justification3": "dolor sed",
+        "justification4": "minim ea",
+        "justification5": "occaecat enim id cupidatat"
       },
-      "justificationText": "quis consectetur incididunt",
-      "locationId": "43869841365",
-      "referenceMelo": "723622266392430189387875166841114",
+      "justificationText": "Lorem in",
+      "locationId": "30658527658",
+      "referenceMelo": "360516704094333890336515446254748",
       "generalInformation": {
-        "info1": "enim nulla ex esse",
-        "info2": "laboris adipisicing",
-        "info3": "velit ut labore in veniam",
-        "info4": "non sunt qui veniam ea",
-        "info5": "quis consequat"
+        "info1": "Duis dolore consequat sed sit",
+        "info2": "tempor pariatur dolor incididunt",
+        "info3": "sint consequat tempor eiusmod",
+        "info4": "voluptate esse",
+        "info5": "nulla ullamco ipsum"
       },
-      "generalInformationText": "in voluptate",
-      "statusChangeTimestamp": "1931-09-30T08:05:37.0Z",
+      "generalInformationText": "laboris mollit deserunt",
+      "statusChangeTimestamp": "1952-11-04T05:37:09.0Z",
       "orderStatusList": [
-        "ENFG_ELECTRICALLY_OPERATED_BUSES_IN_SCHEDULED_SERVICE"
+        "ENFG_PRODUCTION_OF_GREEN_HYDROGEN"
       ],
-      "locationType": "CONTROLLABLE_RESOURCE",
-      "statusObject": "DEVICE",
-      "responseStatusCodeList": "velit",
-      "processReferenceNumber": "non",
-      "notificationNumber": "ex do esse dolor fugiat",
-      "requestReferenceNumber": "Ut qui irure",
-      "completionDate": "1954-04-08T22:02:23.0Z",
-      "deliveryDate": "pariatur esse officia veniam ex",
-      "shipmentPosition": 59753847,
-      "validFrom": "1927-04-06T11:43:55.0Z",
-      "referenceMalo": "consectetur exercitation irure nulla",
-      "referencePriceKeyMaster": "officia in esse",
-      "referenceArticleId": "laboris",
-      "startDate": "1892-10-16T13:01:42.0Z",
-      "offerNumber": "nostrud pariatur",
-      "inquiryReference": "ea consectetur dolore",
-      "contractEnd": "1957-04-11T04:19:14.0Z",
-      "runningNumber": 5,
-      "documentReferenceNumber": "fugiat dolor non sit cupidatat",
+      "locationType": "MALO",
+      "statusObject": "DELIVERY_NOTE",
+      "responseStatusCodeList": "dolore",
+      "processReferenceNumber": "pariatur",
+      "notificationNumber": "laborum culpa sunt",
+      "requestReferenceNumber": "nisi deserunt ad aliqua",
+      "completionDate": "1934-06-26T12:49:27.0Z",
+      "deliveryDate": "ex",
+      "shipmentPosition": -90712717,
+      "validFrom": "1920-07-28T10:30:20.0Z",
+      "referenceMalo": "adipisicing fugiat in",
+      "referencePriceKeyMaster": "dolore velit eiusmod sunt esse",
+      "referenceArticleId": "velit esse anim non",
+      "startDate": "1902-11-18T19:58:05.0Z",
+      "offerNumber": "sunt id ad non aliquip",
+      "inquiryReference": "consectetur",
+      "contractEnd": "1918-07-27T05:24:58.0Z",
+      "runningNumber": 4,
+      "documentReferenceNumber": "exercitation fugiat laboris ut",
       "senderView": [
         {
-          "usageFrom": "1934-11-13T11:41:25.0Z",
-          "usageTo": "1969-04-18T04:37:32.0Z",
-          "servicePeriod": "nisi",
+          "usageFrom": "1911-01-11T22:26:09.0Z",
+          "usageTo": "1931-03-04T08:17:02.0Z",
+          "servicePeriod": "sunt dolore",
           "amount": {
-            "value": 1.75,
-            "unit": "HOUR",
-            "startDate": "1966-12-05T11:17:57.0Z",
-            "endDate": "1894-08-20T05:43:58.0Z"
+            "value": 4,
+            "unit": "W",
+            "startDate": "1960-04-04T10:54:45.0Z",
+            "endDate": "1892-12-20T17:49:34.0Z"
           },
-          "tariffLevel": "TARIFF_LEVEL_5"
+          "tariffLevel": "TARIFF_LEVEL_4"
         }
       ],
-      "validityTimespan": "pariatur esse",
+      "validityTimespan": "veniam voluptate irure",
       "privilegedEnergyQuantity": {
-        "usageFrom": "1925-05-22T13:14:26.0Z",
-        "usageTo": "1926-12-06T15:18:15.0Z",
+        "usageFrom": "1909-05-20T07:18:28.0Z",
+        "usageTo": "1902-01-17T09:51:47.0Z",
         "amount": {
-          "value": 5,
-          "unit": "VARH",
-          "startDate": "1921-03-29T21:43:47.0Z",
-          "endDate": "1899-07-22T16:37:54.0Z"
+          "value": 8.25,
+          "unit": "KVAR",
+          "startDate": "1910-01-15T15:44:02.0Z",
+          "endDate": "1948-08-14T07:31:31.0Z"
         }
       },
       "contactPerson": {
         "boType": "CONTACT_PERSON",
         "structureVersion": "1",
-        "lastName": "Gutowicz",
-        "eMailAddress": "Abby92@hotmail.com",
+        "lastName": "Förster",
+        "eMailAddress": "Nelson_Backer@yahoo.com",
         "phoneNumbers": [
           {
-            "numberType": "COLLECTIVE_PHONE",
-            "phoneNumber": "+49-3274-34984258"
+            "numberType": "DEPARTMENT_PHONE",
+            "phoneNumber": "(0953) 021383883"
           }
         ]
       },
-      "timeSeriesVersion": "commodo non eu adipisicing magna",
-      "balancingStart": "1945-01-25T08:36:37.0Z"
+      "timeSeriesVersion": "aliquip ad consectetur irure adipisicing",
+      "balancingStart": "1901-11-18T01:21:55.0Z"
     }
   ]
 }

@@ -1,182 +1,182 @@
 {
   "boType": "METER",
   "structureVersion": "1",
-  "meterNumber": "ZAEHLER_011011",
-  "sector": "LOCAL_HEATING",
+  "meterNumber": "ZAEHLER_010000",
+  "sector": "WATER",
   "meterCharacteristic": "SINGLE_DIRECTION_METER",
-  "meterType": "ROTARY_PISTON_METER",
+  "meterType": "VORTEX_GAS_METER",
   "tariffType": "SMART_METER",
-  "meterConstant": 27,
-  "calibrationUntil": "6691",
+  "meterConstant": 29,
+  "calibrationUntil": "5668",
   "meterManufacturer": {
     "boType": "BUSINESS_PARTNER",
     "structureVersion": "1",
-    "salutation": "Herr",
-    "name1": "Nicolay",
-    "name2": "Lea",
-    "name3": "culpa officia",
-    "name4": "quis in id est",
-    "vatId": "DE010110001",
-    "creditorId": "018422",
-    "emailAddress": "Liliana56@gmail.com",
-    "website": "https://unbandig-urknall.info",
-    "commercialClassification": true,
-    "commercialRegisterNumber": "929007",
-    "courtOfRegistration": "Richardstadt",
+    "salutation": "Frau",
+    "name1": "Gilde",
+    "name2": "Fabienne",
+    "name3": "id cillum magna",
+    "name4": "Duis sit officia ut",
+    "vatId": "DE111111110",
+    "creditorId": "949552",
+    "emailAddress": "Celina90@hotmail.com",
+    "website": "https://ergiebig-hitze.info",
+    "commercialClassification": false,
+    "commercialRegisterNumber": "826311",
+    "courtOfRegistration": "Heilbronn",
     "partnerAddress": {
-      "postalCode": "50959",
-      "city": "Neu Eleonora",
-      "street": "Sperberweg",
-      "houseNumber": "54b",
-      "poBox": "elit velit",
-      "addressSupplement": "in",
-      "coSupplement": "consequat aute aliquip",
-      "countryCode": "VG",
-      "district": "Eberhardtstadt",
+      "postalCode": "02737",
+      "city": "Süd Clarastadt",
+      "street": "Bergische Landstr.",
+      "houseNumber": "92a",
+      "poBox": "Ut enim",
+      "addressSupplement": "reprehenderit nostrud",
+      "coSupplement": "nisi nulla",
+      "countryCode": "SZ",
+      "district": "Kettescheid",
       "additionalInformation": {
-        "supplement1": "eiusmod esse non elit in",
-        "supplement2": "pariatur",
-        "supplement3": "sint",
-        "supplement4": "labore occaecat",
-        "supplement5": "tempor amet eu laboris sed"
+        "supplement1": "in aute",
+        "supplement2": "dolor",
+        "supplement3": "cupidatat tempor consectetur",
+        "supplement4": "sit sunt pariatur voluptate deserunt",
+        "supplement5": "dolore"
       }
     },
-    "externalCustomerNumberSupplier": "983504",
+    "externalCustomerNumberSupplier": "229792",
     "externalReferences": [
       {
         "externalReferenceName": "Kundennummer beim Lieferanten",
-        "externalReferenceValue": "7307383815"
+        "externalReferenceValue": "6372828315"
       }
     ],
     "businessPartnerRole": [
-      "MARKET_PARTNER"
+      "PROSPECT"
     ],
     "contactChannel": [
-      "FAX"
+      "PHONE_CALL"
     ],
     "contactPerson": {
       "boType": "CONTACT_PERSON",
       "structureVersion": "1",
-      "lastName": "Knetsch",
-      "eMailAddress": "Sami.Hentel45@yahoo.com",
+      "lastName": "Jungbluth",
+      "eMailAddress": "Marko.Fenner@hotmail.com",
       "phoneNumbers": [
         {
-          "numberType": "COLLECTIVE_FAX",
-          "phoneNumber": "(01041) 9327992"
+          "numberType": "PHONE_CENTRAL",
+          "phoneNumber": "(0147) 019183542"
         }
       ]
     }
   },
-  "gateway": "GATEWAY_100011",
-  "remoteSwitch": "NOT_PRESENT",
+  "gateway": "GATEWAY_010110",
+  "remoteSwitch": "PRESENT",
   "measurementValueCapture": "REMOTE_READABLE",
   "meterTypeSpecification": "OTHER_EHZ",
   "mountingType": "THREE_POINT",
-  "meterSize": "GAS_G12500",
-  "quantityConverterType": "STATE_QUANTITY_CONVERTER",
+  "meterSize": "GAS_G16",
+  "quantityConverterType": "DENSITY_QUANTITY_CONVERTER",
   "volumeCapture": "CREEP_QUANTITY_SUPPRESSION",
-  "serialNumber": "9098285533",
+  "serialNumber": "2451665878",
   "serialNumbers": [
-    "1826369715"
+    "4093463977"
   ],
-  "deviceAttribute": "TEMPERATURE_QUANTITY_CONVERTER_UNIT",
-  "manufacturingDate": "0845",
-  "yearOfConstruction": "8864",
-  "meteringLocationId": "270590545351379829702438450389295",
-  "marketLocationId": "82254196835",
+  "deviceAttribute": "WATER_VWZ10",
+  "manufacturingDate": "9575",
+  "yearOfConstruction": "8368",
+  "meteringLocationId": "775146993899215812853038819289174",
+  "marketLocationId": "44966800172",
   "devices": [
     {
-      "deviceType": "COMMUNICATION_DEVICE",
-      "designation": "officia",
-      "deviceNumber": "44005",
-      "deviceReference": "REF_100011",
+      "deviceType": "MOUNTING_DEVICE",
+      "designation": "eiusmod quis",
+      "deviceNumber": "47519",
+      "deviceReference": "REF_011010",
       "deviceProperties": {
-        "deviceType": "FLAT_RATE_SYSTEM",
-        "deviceAttribute": "GAS_G6500",
-        "volumeCapture": "CREEP_QUANTITY_SUPPRESSION",
-        "serialNumber": "6494537065",
+        "deviceType": "THREE_PHASE_METER",
+        "deviceAttribute": "GAS_G65",
+        "volumeCapture": "HIGH_FREQUENCY_PROBE",
+        "serialNumber": "2370932828",
         "serialNumbers": [
-          "6169842485"
+          "1614555012"
         ],
-        "manufacturingDate": "6262",
-        "yearOfConstruction": "4198",
-        "calibrationUntil": "0629",
-        "factor": 2.75,
-        "firmwareVersion": "FW_0100",
-        "manufacturerTypeDesignation": "TYP_101001",
-        "simCardNumber": "84999628885607841352",
-        "modemIdentifierIMSI": "902785170083757",
-        "telecommunicationsProvider": "TK_0110",
-        "ipVersion": "9"
+        "manufacturingDate": "1340",
+        "yearOfConstruction": "1025",
+        "calibrationUntil": "8317",
+        "factor": 3,
+        "firmwareVersion": "FW_0110",
+        "manufacturerTypeDesignation": "TYP_001000",
+        "simCardNumber": "25723330066693901357",
+        "modemIdentifierIMSI": "294267762658339",
+        "telecommunicationsProvider": "TK_0101",
+        "ipVersion": "1"
       },
       "volumeCapture": "CREEP_QUANTITY_SUPPRESSION",
       "additionalDeviceNumbers": [
-        "89962"
+        "22263"
       ]
     }
   ],
   "meterRegisters": [
     {
-      "meterRegisterId": "163111111",
-      "designation": "tempor proident aute",
-      "direction": "FEED_OUT",
-      "obisCode": "dolor dolor",
-      "transformerFactor": 4,
-      "unit": "CUBIC_METER",
+      "meterRegisterId": "504771195",
+      "designation": "do veniam in est",
+      "direction": "FEED_IN",
+      "obisCode": "nostrud minim Ut",
+      "transformerFactor": 2,
+      "unit": "W",
       "offPeakCapable": "OFF_PEAK_CAPABLE",
       "consumptionType": [
-        "WK"
+        "SW"
       ],
       "interruptibility": "UV",
-      "heatUsage": "HEAT_PUMP_HEATING",
+      "heatUsage": "HEAT_PUMP_COOLING",
       "concessionFee": {
-        "rate": "TS",
-        "costs": -93698049.61101308,
-        "category": "nulla cillum consectetur Excepteur"
+        "rate": "SA",
+        "costs": 33373778.188187048,
+        "category": "consequat non minim"
       },
       "taxExempt": true,
-      "integerDigits": 3,
-      "decimalPlaces": 1,
+      "integerDigits": 1,
+      "decimalPlaces": 6,
       "billingRelevant": true,
       "numberOfReadings": 8,
       "meteringTimes": {
-        "register": "do consectetur",
-        "meteringTimeDefinition": "dolor laboris deserunt",
+        "register": "ullamco",
+        "meteringTimeDefinition": "do culpa sunt ex magna",
         "offPeakCapable": "OFF_PEAK_CAPABLE"
       },
-      "configuration": "eiusmod aute non ex",
-      "meteringProduct": "Excepteur labore ex nostrud consequat",
-      "valueGranularity": "MONTHLY",
-      "necessitySecondMeasurement": "NOT_PRESENT",
+      "configuration": "dolor anim laborum quis exercitation",
+      "meteringProduct": "quis esse",
+      "valueGranularity": "ANNUAL",
+      "necessitySecondMeasurement": "PRESENT",
       "valueTransmissionPurpose": "PRESENT",
       "typeElectricMobility": "LS",
-      "configurationProduct": "sit ut",
+      "configurationProduct": "elit",
       "noConfigurationProduct": false,
-      "loadCurveDefinition": "proident sit",
+      "loadCurveDefinition": "nostrud aliqua qui",
       "purposesOfUse": [
         {
-          "marketRole": "CUSTOMER_SELF_NN",
+          "marketRole": "LF",
           "purpose": [
-            "GRID_ACCESS_BILLING"
+            "DETERMINATION_OF_BALANCING_GROUP_BALANCE"
           ]
         }
       ],
-      "usagePurposeNB": "Ut aute",
-      "usagePurposeLF": "qui",
-      "usagePurposeUENB": "est eu magna",
+      "usagePurposeNB": "deserunt labore adipisicing",
+      "usagePurposeLF": "ex ipsum dolor veniam culpa",
+      "usagePurposeUENB": "Excepteur voluptate amet cupidatat",
       "noProduct": false
     }
   ],
-  "dataQuality": "NO_DATA",
+  "dataQuality": "DIFFERENCE_EXPECTED_DATA",
   "validityPeriod": {
     "timeUnit": "QUARTER_HOUR",
-    "duration": 7,
-    "startDate": "1899-10-21T18:42:09.0Z",
-    "endDate": "1894-10-17T07:03:24.0Z",
-    "unit": "DAY",
-    "readingPeriod": "196780",
-    "billingPeriod": "781888",
-    "periodText": "ipsum commodo",
-    "periodId": 2
+    "duration": 0,
+    "startDate": "1966-06-06T12:10:27.0Z",
+    "endDate": "1906-08-23T07:12:21.0Z",
+    "unit": "QUARTER",
+    "readingPeriod": "859442",
+    "billingPeriod": "887572",
+    "periodText": "cupidatat dolore",
+    "periodId": 9
   }
 }

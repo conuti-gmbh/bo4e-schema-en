@@ -1,0 +1,5 @@
+components:
+  schemas:
+    optimizationShare:
+      $ref: >-
+        ../../../com/OptimizationShare.yaml#/components/schemas/OptimizationShare

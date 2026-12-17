@@ -1,117 +1,117 @@
 {
   "boType": "COMMUNICATION_DATA",
   "structureVersion": "1",
-  "validity": "1947-02-14T11:02:43.0Z",
-  "communicationDataSheetInactive": true,
+  "validity": "1968-10-15T12:03:36.0Z",
+  "communicationDataSheetInactive": false,
   "marketParticipant": {
     "boType": "MARKET_PARTICIPANT",
     "structureVersion": "1",
-    "businessPartnerRole": "CORRESPONDENCE_RECIPIENT",
-    "salutation": "Frau",
-    "name1": "Abel",
-    "name2": "Mara",
-    "name3": "laboris",
-    "name4": "id voluptate dolore sit",
+    "businessPartnerRole": "OWNER",
+    "salutation": "Herr",
+    "name1": "Steinecke",
+    "name2": "Santino",
+    "name3": "dolore cupidatat cillum non",
+    "name4": "sit cillum eu nisi",
     "partnerAddress": {
-      "postalCode": "58154",
-      "city": "Köln",
-      "street": "Schlebuscher Str.",
-      "houseNumber": "65",
-      "poBox": "ut occaecat tempor",
-      "addressSupplement": "laborum",
-      "coSupplement": "sunt irure eiusmod dolor",
-      "countryCode": "TG",
-      "district": "Bad Homburg vor der Höhe",
+      "postalCode": "96946",
+      "city": "Ost Falkdorf",
+      "street": "Dünenweg",
+      "houseNumber": "2",
+      "poBox": "occaecat aliqua est ut",
+      "addressSupplement": "reprehenderit minim sed",
+      "coSupplement": "nisi do quis",
+      "countryCode": "MH",
+      "district": "Gera",
       "additionalInformation": {
-        "supplement1": "dolore laboris",
-        "supplement2": "amet dolor officia cillum adipisicing",
-        "supplement3": "nisi voluptate",
-        "supplement4": "amet magna",
-        "supplement5": "cillum ipsum"
+        "supplement1": "tempor enim",
+        "supplement2": "pariatur fugiat eu",
+        "supplement3": "commodo dolore Duis nostrud",
+        "supplement4": "nostrud eiusmod Lorem",
+        "supplement5": "adipisicing"
       }
     },
     "commercialClassification": false,
-    "externalCustomerNumberSupplier": "esse reprehenderit velit non",
-    "marketRole": "MDL",
-    "roleCodeNumber": "938745630",
-    "roleCodeType": "BDEW",
-    "vatId": "DE111110111",
-    "taxNumber": "137791474",
+    "externalCustomerNumberSupplier": "officia qui eiusmod veniam deserunt",
+    "marketRole": "LF",
+    "roleCodeNumber": "351530901",
+    "roleCodeType": "GS1",
+    "vatId": "DE110100111",
+    "taxNumber": "919573694",
     "contactPerson": {
       "boType": "CONTACT_PERSON",
       "structureVersion": "1",
-      "lastName": "Abraham",
-      "eMailAddress": "Jared94@yahoo.com",
+      "lastName": "Schwarzer",
+      "eMailAddress": "Aaliyah94@hotmail.com",
       "phoneNumbers": [
         {
-          "numberType": "FAX_CENTRAL",
-          "phoneNumber": "(0723) 931908064"
+          "numberType": "DEPARTMENT_FAX",
+          "phoneNumber": "+49-3233-18572438"
         }
       ]
     },
-    "makoAddress": "dolore reprehenderit",
-    "certificateDownloadLink": "https://enigmatisch-fluss.de/",
-    "courtOfRegistration": "West Julienneland",
-    "commercialRegisterNumber": "502749",
-    "website": "https://fursorglich-staatsmann.net/",
-    "faxNumber": "(05445) 0148832",
-    "communicationRole": "TRANSACTION_DATA",
+    "makoAddress": "amet sit qui adipisicing dolor",
+    "certificateDownloadLink": "https://bekraftigend-blume.com/",
+    "courtOfRegistration": "Ravensburg",
+    "commercialRegisterNumber": "962127",
+    "website": "https://tadellos-beruf.de",
+    "faxNumber": "+49-911-3020421",
+    "communicationRole": "BILLING_PROCESSES",
     "subContracted": true,
     "communicationParameters": {
       "targetAddress": {
-        "targetAddress1": "non ullamco enim ea",
-        "targetAddress2": "dolor",
-        "targetAddress3": "enim incididunt in",
-        "targetAddress4": "nostrud",
-        "targetAddress5": "dolore dolor proident"
+        "targetAddress1": "in sunt",
+        "targetAddress2": "Excepteur sed sint eu",
+        "targetAddress3": "et ipsum quis",
+        "targetAddress4": "voluptate",
+        "targetAddress5": "sit laborum id"
       },
       "certificateIssuer": {
-        "certificateIssuer1": "anim reprehenderit occaecat",
-        "certificateIssuer2": "sunt aute",
-        "certificateIssuer3": "voluptate Lorem ex",
-        "certificateIssuer4": "non officia dolore ipsum ut",
-        "certificateIssuer5": "pariatur"
+        "certificateIssuer1": "nisi",
+        "certificateIssuer2": "sunt",
+        "certificateIssuer3": "consectetur irure mollit do",
+        "certificateIssuer4": "aute voluptate deserunt est",
+        "certificateIssuer5": "amet"
       },
       "certificateUser": {
-        "certificateUser1": "reprehenderit",
-        "certificateUser2": "in nostrud in minim",
-        "certificateUser3": "in et tempor",
-        "certificateUser4": "fugiat id Duis amet",
-        "certificateUser5": "incididunt ipsum"
+        "certificateUser1": "in",
+        "certificateUser2": "nostrud Duis mollit amet elit",
+        "certificateUser3": "Excepteur",
+        "certificateUser4": "fugiat dolore sint",
+        "certificateUser5": "sed in consectetur occaecat"
       }
     },
     "meteringPointOperatorAttribute": "FALLBACK_METERING_POINT_OPERATOR",
     "bankAccount": [
       {
-        "purposeOfUse": "BV_PAYMENT_MSB_BILLING",
-        "iban": "SI87803570094062990",
-        "accountHolder": "Jamila Jegorov",
-        "bic": "IMEHCLR6",
-        "creditInstitution": "Klauder Gruppe"
+        "purposeOfUse": "BV_OTHER",
+        "iban": "MC665001025560609269L2UJ427",
+        "accountHolder": "Christin Rodehau",
+        "bic": "VABOVGWI",
+        "creditInstitution": "Hönig, Feuerbach und Lohse"
       }
     ],
     "reachability": [
       {
-        "availability": "THURSDAY",
-        "time": "veniam esse exercitation commodo"
+        "availability": "BREAK",
+        "time": "non"
       }
     ],
-    "ipAddress": "236.24.189.244",
+    "ipAddress": "45.137.121.204",
     "ipRange": {
-      "lowerLimit": "40e3:ab53:b505:e7ff:72ea:b8af:c67b:bad8",
-      "upperLimit": "84.255.65.66"
+      "lowerLimit": "126.13.75.246",
+      "upperLimit": "189.16.98.167"
     },
-    "assignmentFrom": "1893-05-01T22:10:55.0Z",
-    "assignmentTo": "1937-07-31T06:26:49.0Z",
-    "balancingGroup": "officia incididunt sunt",
-    "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_EEG",
+    "assignmentFrom": "1923-09-20T18:03:39.0Z",
+    "assignmentTo": "1903-12-29T06:12:32.0Z",
+    "balancingGroup": "ut est",
+    "balancingGroupPurpose": "OTHER_GENERATING_MARKET_LOCATION",
     "balancingGroups": [
       {
         "boType": "BALANCING_GROUP",
         "structureVersion": "1",
-        "designation": "laboris aliquip",
+        "designation": "consequat non aliquip officia dolore",
         "priority": 10,
-        "balancingGroupPurpose": "CONSUMING_MARKET_LOCATION"
+        "balancingGroupPurpose": "OTHER_GENERATING_MARKET_LOCATION"
       }
     ]
   },
@@ -119,111 +119,111 @@
     {
       "boType": "MARKET_PARTICIPANT",
       "structureVersion": "1",
-      "businessPartnerRole": "OWNER",
-      "salutation": "Herr",
-      "name1": "Trautmann",
-      "name2": "Valentino",
-      "name3": "officia",
-      "name4": "eiusmod nulla",
+      "businessPartnerRole": "CORRESPONDENCE_RECIPIENT",
+      "salutation": "Frau",
+      "name1": "Lippe",
+      "name2": "Juliane",
+      "name3": "incididunt",
+      "name4": "in ullamco nulla",
       "partnerAddress": {
-        "postalCode": "58795",
-        "city": "Ost Jerome",
-        "street": "Zauberkuhle",
-        "houseNumber": "108",
-        "poBox": "culpa",
-        "addressSupplement": "Duis",
-        "coSupplement": "dolore deserunt ullamco proident in",
-        "countryCode": "IN",
-        "district": "Ost Arvid",
+        "postalCode": "15167",
+        "city": "Gatzkaburg",
+        "street": "Im Bruch",
+        "houseNumber": "96a",
+        "poBox": "nisi incididunt fugiat",
+        "addressSupplement": "officia velit in magna",
+        "coSupplement": "id",
+        "countryCode": "SG",
+        "district": "Gangnusburg",
         "additionalInformation": {
-          "supplement1": "aute irure",
-          "supplement2": "commodo adipisicing ex",
-          "supplement3": "dolor labore",
-          "supplement4": "ex ut",
-          "supplement5": "amet mollit commodo labore eu"
+          "supplement1": "veniam tempor ut in adipisicing",
+          "supplement2": "ex",
+          "supplement3": "consequat in irure",
+          "supplement4": "id ut ut laboris dolore",
+          "supplement5": "Lorem ut dolor commodo"
         }
       },
       "commercialClassification": true,
-      "externalCustomerNumberSupplier": "Lorem Ut",
-      "marketRole": "CUSTOMER",
-      "roleCodeNumber": "169772027",
-      "roleCodeType": "BDEW",
-      "vatId": "DE001010001",
-      "taxNumber": "398730910",
+      "externalCustomerNumberSupplier": "dolor proident ex",
+      "marketRole": "LF",
+      "roleCodeNumber": "140458492",
+      "roleCodeType": "GLN",
+      "vatId": "DE001111100",
+      "taxNumber": "056709406",
       "contactPerson": {
         "boType": "CONTACT_PERSON",
         "structureVersion": "1",
         "lastName": "Poehn",
-        "eMailAddress": "Romy52@yahoo.com",
+        "eMailAddress": "Catharina.Umbach@yahoo.com",
         "phoneNumbers": [
           {
-            "numberType": "FAX_CENTRAL",
-            "phoneNumber": "+49-5991-40137238"
+            "numberType": "COLLECTIVE_PHONE",
+            "phoneNumber": "(07870) 3223758"
           }
         ]
       },
-      "makoAddress": "consequat voluptate quis",
-      "certificateDownloadLink": "https://hochinteressant-bein.de/",
-      "courtOfRegistration": "Bremerscheid",
-      "commercialRegisterNumber": "180703",
-      "website": "https://voll-neptun.name",
-      "faxNumber": "(01958) 3035894",
-      "communicationRole": "DATA_EXCHANGE",
-      "subContracted": true,
+      "makoAddress": "do cupidatat tempor pariatur",
+      "certificateDownloadLink": "https://vorbildlich-erfinder.org/",
+      "courtOfRegistration": "Geeseburg",
+      "commercialRegisterNumber": "385188",
+      "website": "https://auffallend-land.org/",
+      "faxNumber": "(03464) 4996990",
+      "communicationRole": "MASTER_DATA_PROCESSES",
+      "subContracted": false,
       "communicationParameters": {
         "targetAddress": {
-          "targetAddress1": "quis",
-          "targetAddress2": "aute",
-          "targetAddress3": "ullamco consectetur ipsum",
-          "targetAddress4": "eiusmod",
-          "targetAddress5": "eiusmod"
+          "targetAddress1": "deserunt Duis ea ipsum",
+          "targetAddress2": "nostrud est",
+          "targetAddress3": "nulla",
+          "targetAddress4": "voluptate",
+          "targetAddress5": "et eiusmod"
         },
         "certificateIssuer": {
-          "certificateIssuer1": "nulla do",
-          "certificateIssuer2": "sed in et",
-          "certificateIssuer3": "ex amet consequat",
-          "certificateIssuer4": "velit",
-          "certificateIssuer5": "labore"
+          "certificateIssuer1": "aliqua sint dolore commodo irure",
+          "certificateIssuer2": "velit nostrud officia",
+          "certificateIssuer3": "laborum consequat magna Excepteur",
+          "certificateIssuer4": "ullamco ad Lorem Ut",
+          "certificateIssuer5": "occaecat tempor"
         },
         "certificateUser": {
-          "certificateUser1": "ex exercitation qui et anim",
-          "certificateUser2": "ut eiusmod est elit",
-          "certificateUser3": "eiusmod proident",
-          "certificateUser4": "laboris et amet nostrud",
-          "certificateUser5": "mollit ad sed"
+          "certificateUser1": "anim consectetur velit",
+          "certificateUser2": "ut occaecat",
+          "certificateUser3": "dolore Duis aute",
+          "certificateUser4": "reprehenderit Duis incididunt sint anim",
+          "certificateUser5": "ullamco eiusmod"
         }
       },
-      "meteringPointOperatorAttribute": "COMPETITIVE_METERING_POINT_OPERATOR",
+      "meteringPointOperatorAttribute": "DEFAULT_METERING_POINT_OPERATOR",
       "bankAccount": [
         {
           "purposeOfUse": "BV_PAYMENT_MMMA",
-          "iban": "LB14945606HBG4201913B3769K04",
-          "accountHolder": "Andre Huhn",
-          "bic": "OREOTWIZXXX",
-          "creditInstitution": "Steffny-Gruszecki"
+          "iban": "GE32VF0015104442357007",
+          "accountHolder": "Ben Allgeyer",
+          "bic": "RUCUTJEXXXX",
+          "creditInstitution": "Delonge, Crews und Haack"
         }
       ],
       "reachability": [
         {
-          "availability": "TUESDAY",
-          "time": "enim"
+          "availability": "MONDAY",
+          "time": "aute eu exercitation"
         }
       ],
-      "ipAddress": "106.209.110.15",
+      "ipAddress": "b8ff:2a51:91d7:baae:36cc:3713:59ff:a147",
       "ipRange": {
-        "lowerLimit": "190.17.27.56",
-        "upperLimit": "236.162.139.2"
+        "lowerLimit": "155.167.104.253",
+        "upperLimit": "99.17.19.0"
       },
-      "assignmentFrom": "1923-11-05T20:47:51.0Z",
-      "assignmentTo": "1933-12-02T17:39:48.0Z",
-      "balancingGroup": "qui",
+      "assignmentFrom": "1899-08-10T06:47:05.0Z",
+      "assignmentTo": "1907-10-24T01:29:28.0Z",
+      "balancingGroup": "sint",
       "balancingGroupPurpose": "CONSUMING_MARKET_LOCATION",
       "balancingGroups": [
         {
           "boType": "BALANCING_GROUP",
           "structureVersion": "1",
-          "designation": "labore nostrud sit tempor eiusmod",
-          "priority": 7,
+          "designation": "anim sit ex mollit magna",
+          "priority": 5,
           "balancingGroupPurpose": "OTHER_GENERATING_MARKET_LOCATION"
         }
       ]

@@ -1,0 +1,24 @@
+components:
+  schemas:
+    NominationLocationData:
+      title: NominationLocationData
+      type: object
+      properties:
+        locationId:
+          $ref: >-
+            ../fields/com/NominationLocationData/locationId.yaml#/components/schemas/locationId
+        locationType:
+          $ref: >-
+            ../fields/com/NominationLocationData/locationType.yaml#/components/schemas/locationType
+        roleCodeType:
+          $ref: >-
+            ../fields/com/NominationLocationData/roleCodeType.yaml#/components/schemas/roleCodeType
+        startDate:
+          $ref: >-
+            ../fields/com/NominationLocationData/startDate.yaml#/components/schemas/startDate
+        endDate:
+          $ref: >-
+            ../fields/com/NominationLocationData/endDate.yaml#/components/schemas/endDate
+        quantityData:
+          $ref: >-
+            ../fields/com/NominationLocationData/quantityData.yaml#/components/schemas/quantityData

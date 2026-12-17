@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema-en/main/schemas/v1/com/NominationPositionData.schema.json",
+  "title": "NominationPositionData",
+  "type": "object",
+  "properties": {
+    "positionNumber": {
+      "type": "integer"
+    },
+    "deliveryPositionCharacterization": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "../enum/DeliveryPositionCharacterization.schema.json"
+      }
+    },
+    "capacityProduct": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "../enum/CapacityProduct.schema.json"
+      }
+    },
+    "locationData": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "../com/NominationLocationData.schema.json"
+      }
+    },
+    "identification": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "../com/Identification.schema.json"
+      }
+    }
+  }
+}

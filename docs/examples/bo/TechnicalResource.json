@@ -1,50 +1,50 @@
 {
   "boType": "TECHNICAL_RESOURCE",
   "structureVersion": "1",
-  "resourceId": "80606526700",
-  "sector": "GAS",
+  "resourceId": "81763924591",
+  "sector": "ELECTRICITY",
   "locationAssignment": "UNCHANGED",
-  "referenceMeteringLocation": "801760886048330825323994682217373",
-  "referenceMarketLocation": "96065891606",
-  "referenceGridLocation": "09647896270",
-  "referenceControllableResource": "92345094912",
-  "referenceTranche": "87691273381",
+  "referenceMeteringLocation": "328517351075231455076466609037147",
+  "referenceMarketLocation": "29825623209",
+  "referenceGridLocation": "08182951764",
+  "referenceControllableResource": "35633198461",
+  "referenceTranche": "32493147105",
   "ratedPower": {
-    "intake": 25.5,
-    "levy": 18
+    "intake": 29.5,
+    "levy": 29
   },
-  "storageCapacity": 34.75,
+  "storageCapacity": 25.25,
   "consumptionType": [
-    "KL"
+    "WK"
   ],
-  "heatUsage": "HEAT_PUMP_HEATING_COOLING",
-  "typeElectricMobility": "WB",
-  "generationType": "WIND",
-  "storageType": "BATTERY_STORAGE",
+  "heatUsage": "HEAT_PUMP",
+  "typeElectricMobility": "LP",
+  "generationType": "COAL",
+  "storageType": "HYDROGEN_STORAGE",
   "enwg": false,
   "commissioningDate": "COMMISSIONING_BEFORE_2024",
-  "classification": "CHANGE_WAS_CARRIED_OUT",
+  "classification": "CHANGE_OPTION_ONCE_STILL_POSSIBLE",
   "additionalFacility": false,
-  "kind": "ELECTRICITY_CONSUMPTION",
-  "dataQuality": "INFORMATIVE_DATA",
+  "kind": "STORAGE",
+  "dataQuality": "DATA_PRESENT_IN_SYSTEM",
   "validityPeriod": {
-    "timeUnit": "MINUTE",
-    "duration": 8,
-    "startDate": "1897-11-26T12:55:13.0Z",
-    "endDate": "1915-03-16T05:21:01.0Z",
+    "timeUnit": "QUARTER_HOUR",
+    "duration": 5,
+    "startDate": "1932-02-02T04:48:46.0Z",
+    "endDate": "1921-03-21T08:24:56.0Z",
     "unit": "DAY",
-    "readingPeriod": "228102",
-    "billingPeriod": "937257",
-    "periodText": "est",
-    "periodId": 2
+    "readingPeriod": "183658",
+    "billingPeriod": "411338",
+    "periodText": "veniam reprehenderit irure",
+    "periodId": 6
   },
   "requiredProducts": [
     {
-      "productCode": "CODE_101111",
-      "productAttributeCode": "CODE_000010",
-      "valueDetails": "897447"
+      "productCode": "CODE_100111",
+      "productAttributeCode": "CODE_111110",
+      "valueDetails": "889030"
     }
   ],
-  "remoteControllability": false,
-  "remunerationObligation": true
+  "remoteControllability": true,
+  "remunerationObligation": false
 }

@@ -1,66 +1,66 @@
 {
   "boType": "CALCULATION_FORMULA",
   "structureVersion": "1",
-  "beginDate": "1926-01-16T15:21:39.0Z",
-  "necessity": "CALCULATION_FORMULA_NECESSARY",
-  "deliveryDirection": "FEED_IN",
-  "calculationStepId": 2,
+  "beginDate": "1949-12-27T21:58:10.0Z",
+  "necessity": "CALCULATION_FORMULA_NOT_NECESSARY",
+  "deliveryDirection": "FEED_OUT",
+  "calculationStepId": 9,
   "calculationStep": {
-    "calculationStepComponentId": 2,
-    "referenceCalculationStepId": 7,
-    "operation": "POSITIVE_VALUE",
-    "lossFactorTransformer": 3.75,
-    "lossFactorLine": 2.25,
-    "allocationFactorEnergyQuantity": 3,
-    "meteringLocationId": "833533717482880310647383229428565",
-    "marketLocationId": "13270438199",
+    "calculationStepComponentId": 1,
+    "referenceCalculationStepId": 8,
+    "operation": "MULTIPLICATION",
+    "lossFactorTransformer": 5,
+    "lossFactorLine": 6.75,
+    "allocationFactorEnergyQuantity": 6.25,
+    "meteringLocationId": "872799927780278778035115166115195",
+    "marketLocationId": "35920442486",
     "energyFlowDirection": "FEED_OUT",
-    "designationOperands": "ut non sit"
+    "designationOperands": "labore incididunt dolor sint"
   },
   "calculationSteps": [
     {
-      "calculationStepComponentId": 6,
+      "calculationStepComponentId": 8,
       "referenceCalculationStepId": 5,
-      "operation": "SUBTRACTION",
-      "lossFactorTransformer": 3.75,
-      "lossFactorLine": 8.5,
-      "allocationFactorEnergyQuantity": 6.25,
-      "meteringLocationId": "788700700642390575059101562162735",
-      "marketLocationId": "33918437322",
+      "operation": "MULTIPLICATION",
+      "lossFactorTransformer": 3.25,
+      "lossFactorLine": 3,
+      "allocationFactorEnergyQuantity": 2.75,
+      "meteringLocationId": "066723070135303203415513657235114",
+      "marketLocationId": "82897702373",
       "energyFlowDirection": "FEED_IN",
-      "designationOperands": "in quis velit aliquip aliqua"
+      "designationOperands": "deserunt Excepteur ut Lorem do"
     }
   ],
   "purposeOfUse": [
     {
-      "marketRole": "MSB",
+      "marketRole": "LF",
       "purpose": [
-        "END_CUSTOMER_BILLING"
+        "REACTIVE_ENERGY_BILLING"
       ]
     }
   ],
   "validityPeriod": {
-    "timeUnit": "HALF_YEAR",
-    "duration": 8,
-    "startDate": "1940-11-21T14:20:34.0Z",
-    "endDate": "1909-07-15T11:40:30.0Z",
-    "unit": "SECOND",
-    "readingPeriod": "087326",
-    "billingPeriod": "169841",
-    "periodText": "occaecat",
-    "periodId": 3
+    "timeUnit": "MONTH",
+    "duration": 2,
+    "startDate": "1946-09-19T08:15:49.0Z",
+    "endDate": "1932-05-17T12:09:09.0Z",
+    "unit": "DAY",
+    "readingPeriod": "311848",
+    "billingPeriod": "054589",
+    "periodText": "veniam fugiat velit voluptate eiusmod",
+    "periodId": 9
   },
-  "locationId": "77526047174",
-  "locationType": "MABIS_METERING_POINT",
-  "calculationFormula": "nulla ipsum qui in",
-  "dataQuality": "NO_DATA_EXPECTED",
+  "locationId": "73187474498",
+  "locationType": "NKP",
+  "calculationFormula": "ad",
+  "dataQuality": "DATA_PRESENT_IN_SYSTEM",
   "parameterIds": [
-    "Architecto autem deleniti officiis consequuntur."
+    "Illum molestiae illum vel occaecati."
   ],
   "allocationFactors": [
     {
-      "designationAllocationFactor": "in eu ea voluptate",
-      "factor": 4.5
+      "designationAllocationFactor": "dolore ullamco ut culpa",
+      "factor": 6
     }
   ]
 }

@@ -1,0 +1,7 @@
+components:
+  schemas:
+    BALANCING_QUANTITY:
+      type: array
+      items:
+        $ref: >-
+          ../../../bo/BalancingQuantity.yaml#/components/schemas/BalancingQuantity

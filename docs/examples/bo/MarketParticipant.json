@@ -1,112 +1,112 @@
 {
   "boType": "MARKET_PARTICIPANT",
   "structureVersion": "1",
-  "businessPartnerRole": "OWNER",
+  "businessPartnerRole": "PROSPECT",
   "salutation": "Prof. Dr.",
-  "name1": "Niedermeier",
-  "name2": "Joseph",
-  "name3": "commodo dolor est sed",
-  "name4": "non",
+  "name1": "Voelkel",
+  "name2": "Klaas",
+  "name3": "eiusmod amet enim",
+  "name4": "et incididunt",
   "partnerAddress": {
-    "postalCode": "63782",
-    "city": "Neumünster",
-    "street": "Kämper Weg",
-    "houseNumber": "76b",
-    "poBox": "mollit eu cillum deserunt laboris",
-    "addressSupplement": "esse laboris proident amet",
-    "coSupplement": "irure reprehenderit qui nostrud",
-    "countryCode": "LC",
-    "district": "Alt Fine",
+    "postalCode": "30425",
+    "city": "Roschinskyscheid",
+    "street": "Jacob-Fröhlen-Str.",
+    "houseNumber": "7",
+    "poBox": "enim",
+    "addressSupplement": "Duis ad est aliqua irure",
+    "coSupplement": "nulla sunt",
+    "countryCode": "PK",
+    "district": "Bad Lillystadt",
     "additionalInformation": {
-      "supplement1": "amet in veniam",
-      "supplement2": "dolor id eiusmod qui",
-      "supplement3": "velit exercitation tempor",
-      "supplement4": "in eiusmod enim",
-      "supplement5": "nostrud veniam ullamco exercitation"
+      "supplement1": "anim in cillum veniam",
+      "supplement2": "ut consectetur",
+      "supplement3": "aliquip fugiat",
+      "supplement4": "anim",
+      "supplement5": "tempor consequat"
     }
   },
   "commercialClassification": true,
-  "externalCustomerNumberSupplier": "nostrud est esse",
-  "marketRole": "NB",
-  "roleCodeNumber": "120915261",
+  "externalCustomerNumberSupplier": "pariatur ad id",
+  "marketRole": "PROSPECT",
+  "roleCodeNumber": "051868807",
   "roleCodeType": "GS1",
-  "vatId": "DE110001011",
-  "taxNumber": "314310327",
+  "vatId": "DE100011001",
+  "taxNumber": "185752077",
   "contactPerson": {
     "boType": "CONTACT_PERSON",
     "structureVersion": "1",
-    "lastName": "Illing",
-    "eMailAddress": "Mads.Helpling41@hotmail.com",
+    "lastName": "Lübke",
+    "eMailAddress": "Ilias_Bohm33@hotmail.com",
     "phoneNumbers": [
       {
         "numberType": "FAX_CENTRAL",
-        "phoneNumber": "(0240) 907673487"
+        "phoneNumber": "+49-016-3947419"
       }
     ]
   },
-  "makoAddress": "id commodo",
-  "certificateDownloadLink": "https://wunderhubsch-virus.org/",
-  "courtOfRegistration": "Süd Iven",
-  "commercialRegisterNumber": "772273",
-  "website": "https://spritzig-elefant.name/",
-  "faxNumber": "+49-5273-73095345",
+  "makoAddress": "esse et",
+  "certificateDownloadLink": "https://hochwertig-lampe.com/",
+  "courtOfRegistration": "Zarastadt",
+  "commercialRegisterNumber": "331834",
+  "website": "https://verwegen-stahl.org/",
+  "faxNumber": "+49-4771-38910188",
   "communicationRole": "BILLING_PROCESSES",
   "subContracted": false,
   "communicationParameters": {
     "targetAddress": {
-      "targetAddress1": "occaecat ullamco cupidatat exercitation Ut",
-      "targetAddress2": "voluptate ex",
-      "targetAddress3": "Lorem dolor enim",
-      "targetAddress4": "nisi officia",
-      "targetAddress5": "in aliqua irure"
+      "targetAddress1": "dolor magna",
+      "targetAddress2": "dolore",
+      "targetAddress3": "irure",
+      "targetAddress4": "sint",
+      "targetAddress5": "est in"
     },
     "certificateIssuer": {
-      "certificateIssuer1": "proident Ut veniam",
-      "certificateIssuer2": "minim ut",
-      "certificateIssuer3": "sit est",
-      "certificateIssuer4": "ea in enim voluptate",
-      "certificateIssuer5": "esse eu et cillum"
+      "certificateIssuer1": "ut pariatur anim adipisicing",
+      "certificateIssuer2": "incididunt ad ut culpa exercitation",
+      "certificateIssuer3": "labore deserunt fugiat",
+      "certificateIssuer4": "est ea",
+      "certificateIssuer5": "tempor"
     },
     "certificateUser": {
-      "certificateUser1": "irure tempor",
-      "certificateUser2": "nisi ullamco consectetur Duis in",
-      "certificateUser3": "Ut magna elit dolore",
-      "certificateUser4": "velit sint",
-      "certificateUser5": "est dolor aliqua cillum"
+      "certificateUser1": "est labore enim velit occaecat",
+      "certificateUser2": "eiusmod veniam culpa elit",
+      "certificateUser3": "ad",
+      "certificateUser4": "velit",
+      "certificateUser5": "sunt esse est"
     }
   },
-  "meteringPointOperatorAttribute": "DEFAULT_METERING_POINT_OPERATOR",
+  "meteringPointOperatorAttribute": "FALLBACK_METERING_POINT_OPERATOR",
   "bankAccount": [
     {
-      "purposeOfUse": "BV_PAYMENT_MMMA",
-      "iban": "GT219296845A4122535042A1087R",
-      "accountHolder": "Frau Janne Frey",
-      "bic": "EYAVPFJMXXX",
-      "creditInstitution": "Kampf Gruppe"
+      "purposeOfUse": "BV_PAYMENT_NNA",
+      "iban": "IL720033516375496090819",
+      "accountHolder": "Rosalie Kustermann",
+      "bic": "TUZRHRK2QMZ",
+      "creditInstitution": "Marner, Schondelmaier und Neumair"
     }
   ],
   "reachability": [
     {
       "availability": "THURSDAY",
-      "time": "et adipisicing"
+      "time": "in aute magna Duis"
     }
   ],
-  "ipAddress": "38.253.21.31",
+  "ipAddress": "4130:bdf7:dc77:f21a:4a0c:eded:52d8:abaa",
   "ipRange": {
-    "lowerLimit": "edaa:ba87:bf4d:b5ea:fda7:ee3e:4c6c:8736",
-    "upperLimit": "da42:6665:2d2e:20be:f4b0:cddc:1e36:b7b8"
+    "lowerLimit": "39.152.115.232",
+    "upperLimit": "26.113.114.148"
   },
-  "assignmentFrom": "1894-04-15T10:42:51.0Z",
-  "assignmentTo": "1915-10-04T21:18:17.0Z",
-  "balancingGroup": "do fugiat",
-  "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_CHP",
+  "assignmentFrom": "1931-08-23T02:43:27.0Z",
+  "assignmentTo": "1938-08-26T06:51:08.0Z",
+  "balancingGroup": "sed minim",
+  "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_EEG",
   "balancingGroups": [
     {
       "boType": "BALANCING_GROUP",
       "structureVersion": "1",
-      "designation": "magna fugiat aliquip eu",
-      "priority": 4,
-      "balancingGroupPurpose": "CONSUMING_MARKET_LOCATION"
+      "designation": "nostrud laborum",
+      "priority": 6,
+      "balancingGroupPurpose": "GENERATING_MARKET_LOCATION_CHP"
     }
   ]
 }

@@ -11,3 +11,5 @@ components:
         - CONTROLLABLE_RESOURCE
         - TRANCHE
         - MABIS_METERING_POINT
+        - MARKET_AREA
+        - NKP

@@ -1,0 +1,5 @@
+components:
+  schemas:
+    identificationType:
+      $ref: >-
+        ../../../enum/IdentificationType.yaml#/components/schemas/IdentificationType

@@ -1,23 +1,23 @@
 {
   "boType": "LOAD_CURVE_DEFINITION",
   "structureVersion": "1",
-  "beginDate": "1922-01-12T02:27:31.0Z",
-  "closingDate": "1891-05-29T19:58:18.0Z",
-  "version": "1938-07-07T21:51:05.0Z",
-  "code": "CODE_0010",
+  "beginDate": "1933-02-21T14:05:02.0Z",
+  "closingDate": "1895-03-22T18:39:37.0Z",
+  "version": "1914-11-28T15:05:15.0Z",
+  "code": "CODE_0110",
   "necessity": "DEFINITIONS_USED",
   "loadCurves": [
     {
-      "code": "CODE_0111",
-      "changeTimestamp": "1920-11-12T07:51:42.0Z",
-      "frequency": "ANNUAL",
-      "transmissibility": "ELECTRONIC",
+      "code": "CODE_1100",
+      "changeTimestamp": "1908-03-25T12:18:53.0Z",
+      "frequency": "ONE_TIME",
+      "transmissibility": "NON_ELECTRONIC",
       "threshold": {
-        "upperThreshold": 15.5,
-        "lowerThreshold": 6.5,
-        "configurationProduct": "KONF_1100"
+        "upperThreshold": 13.5,
+        "lowerThreshold": 1,
+        "configurationProduct": "KONF_0101"
       },
-      "configurationProduct": "KONF_0001"
+      "configurationProduct": "KONF_0110"
     }
   ]
 }

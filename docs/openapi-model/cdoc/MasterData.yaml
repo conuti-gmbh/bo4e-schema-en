@@ -96,3 +96,9 @@ components:
         SUM_TIME_SERIES:
           $ref: >-
             ../fields/cdoc/MasterData/SUM_TIME_SERIES.yaml#/components/schemas/SUM_TIME_SERIES
+        BALANCING_QUANTITY:
+          $ref: >-
+            ../fields/cdoc/MasterData/BALANCING_QUANTITY.yaml#/components/schemas/BALANCING_QUANTITY
+        NOMINATION:
+          $ref: >-
+            ../fields/cdoc/MasterData/NOMINATION.yaml#/components/schemas/NOMINATION
